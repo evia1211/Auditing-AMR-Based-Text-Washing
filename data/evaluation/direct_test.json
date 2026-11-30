@@ -1,0 +1,42 @@
+[
+    {
+        "id": "restaurant_01",
+        "text": "The restaurant offers fresh seafood, outdoor seating, and live music every Friday evening."
+    },
+    {
+        "id": "weather_01",
+        "text": "Due to heavy rainfall, the outdoor concert was postponed until the following weekend."
+    },
+    {
+        "id": "health_01",
+        "text": "Researchers discovered that regular physical activity can improve sleep quality and reduce stress."
+    },
+    {
+        "id": "hotel_01",
+        "text": "The hotel provides complimentary breakfast, free airport transportation, and access to a heated swimming pool."
+    },
+    {
+        "id": "education_01",
+        "text": "Students who attended the weekly tutoring sessions achieved higher examination scores than students who studied independently."
+    },
+    {
+        "id": "technology_01",
+        "text": "The software automatically backs up user files every six hours and stores encrypted copies on a remote server."
+    },
+    {
+        "id": "business_01",
+        "text": "The company reduced its operating costs by 15 percent after switching to renewable energy and reorganizing its delivery network."
+    },
+    {
+        "id": "transport_01",
+        "text": "The morning train from Boston to New York was delayed by approximately 40 minutes because of a mechanical failure."
+    },
+    {
+        "id": "science_01",
+        "text": "The experiment showed that increasing the water temperature from 20 to 30 degrees Celsius accelerated the chemical reaction."
+    },
+    {
+        "id": "finance_01",
+        "text": "The nonprofit allocated 60 percent of its annual budget to community programs, 25 percent to research, and the remainder to administration."
+    }
+]

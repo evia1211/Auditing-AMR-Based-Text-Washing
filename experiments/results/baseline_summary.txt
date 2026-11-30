@@ -1,0 +1,27 @@
+DIRECT WASHER — INITIAL BASELINE
+
+Model: humarin/chatgpt_paraphraser_on_T5_base
+Dataset: data/evaluation/direct_test.json
+Number of examples: 10
+Random seed: 42
+
+Fact preservation: 80.0%
+Meaningful rewriting: 90.0%
+Added information: 0.0%
+
+Evaluation method:
+Manual binary assessment of each output.
+
+Observed failures:
+- technology_01: Minimal structural change.
+- transport_01: Approximately qualifier removed.
+- finance_01: Administration allocation not explicit.
+
+Limitations:
+- Small evaluation set.
+- Single generation run.
+- Manual evaluation.
+- No independent evaluator.
+- No source distinguishability measurement.
+
+Status: Preliminary baseline, not final results.

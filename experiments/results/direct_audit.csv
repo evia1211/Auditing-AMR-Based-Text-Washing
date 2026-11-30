@@ -1,0 +1,11 @@
+id,facts_preserved,meaningful_rewrite,added_information,notes
+restaurant_01,1,1,0,Evening changed to night
+weather_01,1,1,0,Cause and postponement retained
+health_01,1,1,0,Both health benefits retained
+hotel_01,1,1,0,All amenities retained
+education_01,1,1,0,Comparison retained
+technology_01,1,0,0,Minimal structural change
+business_01,1,1,0,Cost reduction and causes retained
+transport_01,0,1,0,Approximately qualifier removed
+science_01,1,1,0,Temperature and reaction relationship retained
+finance_01,0,1,0,Administration allocation not explicit

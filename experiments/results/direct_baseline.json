@@ -1,0 +1,66 @@
+{
+  "model": "humarin/chatgpt_paraphraser_on_T5_base",
+  "seed": 42,
+  "settings": {
+    "model_name": "humarin/chatgpt_paraphraser_on_T5_base",
+    "max_input_length": 512,
+    "max_output_length": 256,
+    "num_beams": 5,
+    "do_sample": true,
+    "temperature": 0.9,
+    "top_p": 0.9,
+    "device": "auto"
+  },
+  "results": [
+    {
+      "id": "restaurant_01",
+      "original": "The restaurant offers fresh seafood, outdoor seating, and live music every Friday evening.",
+      "rewritten": "Fresh seafood, outdoor seating, and live music are available every Friday night at the restaurant."
+    },
+    {
+      "id": "weather_01",
+      "original": "Due to heavy rainfall, the outdoor concert was postponed until the following weekend.",
+      "rewritten": "The outdoor concert was postponed until the following weekend due to heavy rain."
+    },
+    {
+      "id": "health_01",
+      "original": "Researchers discovered that regular physical activity can improve sleep quality and reduce stress.",
+      "rewritten": "Regular physical activity has been shown by researchers to be beneficial for both improving sleep quality and reducing stress."
+    },
+    {
+      "id": "hotel_01",
+      "original": "The hotel provides complimentary breakfast, free airport transportation, and access to a heated swimming pool.",
+      "rewritten": "Free breakfast, complimentary airport transfers, and a heated swimming pool are all available at the hotel."
+    },
+    {
+      "id": "education_01",
+      "original": "Students who attended the weekly tutoring sessions achieved higher examination scores than students who studied independently.",
+      "rewritten": "Students who received weekly tutoring were able to score better on their exams than those who studied independently."
+    },
+    {
+      "id": "technology_01",
+      "original": "The software automatically backs up user files every six hours and stores encrypted copies on a remote server.",
+      "rewritten": "Every six hours, the software backs up user files automatically and stores encrypted copies on a remote server."
+    },
+    {
+      "id": "business_01",
+      "original": "The company reduced its operating costs by 15 percent after switching to renewable energy and reorganizing its delivery network.",
+      "rewritten": "By transitioning to renewable energy and reorganizing its delivery network, the company saved 15 percent on operating costs."
+    },
+    {
+      "id": "transport_01",
+      "original": "The morning train from Boston to New York was delayed by approximately 40 minutes because of a mechanical failure.",
+      "rewritten": "A mechanical failure caused a 40-minute delay for the morning train from Boston to New York."
+    },
+    {
+      "id": "science_01",
+      "original": "The experiment showed that increasing the water temperature from 20 to 30 degrees Celsius accelerated the chemical reaction.",
+      "rewritten": "The chemical reaction was found to be faster when the water temperature was increased from 20 to 30 degrees Celsius in the experiment."
+    },
+    {
+      "id": "finance_01",
+      "original": "The nonprofit allocated 60 percent of its annual budget to community programs, 25 percent to research, and the remainder to administration.",
+      "rewritten": "The nonprofit's annual budget was divided among three parts: community programs, research, and administration, which accounted for 60 percent and 25 percent, respectively."
+    }
+  ]
+}
