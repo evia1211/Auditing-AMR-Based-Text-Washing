@@ -1,0 +1,2306 @@
+[
+  {
+    "name": "basic-001",
+    "category": "basic",
+    "original": "The museum displays Roman coins and Greek pottery on its second floor.",
+    "required": [
+      [
+        "Roman coins",
+        [
+          "Roman coins"
+        ]
+      ],
+      [
+        "Greek pottery",
+        [
+          "Greek pottery"
+        ]
+      ],
+      [
+        "second floor",
+        [
+          "second floor"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "basic-002",
+    "category": "basic",
+    "original": "The bakery sells rye bread and almond pastries on Saturdays.",
+    "required": [
+      [
+        "rye bread",
+        [
+          "rye bread"
+        ]
+      ],
+      [
+        "almond pastries",
+        [
+          "almond pastries"
+        ]
+      ],
+      [
+        "Saturday",
+        [
+          "Saturday"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "basic-003",
+    "category": "basic",
+    "original": "The clinic offers dental screenings on Tuesdays in Room 4.",
+    "required": [
+      [
+        "dental screening",
+        [
+          "dental screening"
+        ]
+      ],
+      [
+        "Tuesday",
+        [
+          "Tuesday"
+        ]
+      ],
+      [
+        "Room 4",
+        [
+          "Room 4"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "basic-004",
+    "category": "basic",
+    "original": "The library lends laptops to registered students.",
+    "required": [
+      [
+        "library",
+        [
+          "library"
+        ]
+      ],
+      [
+        "laptop",
+        [
+          "laptop"
+        ]
+      ],
+      [
+        "registered student",
+        [
+          "registered student"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "basic-005",
+    "category": "basic",
+    "original": "The ferry connects Dover and Calais throughout winter.",
+    "required": [
+      [
+        "ferry",
+        [
+          "ferry"
+        ]
+      ],
+      [
+        "Dover",
+        [
+          "Dover"
+        ]
+      ],
+      [
+        "Calais",
+        [
+          "Calais"
+        ]
+      ],
+      [
+        "winter",
+        [
+          "winter"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "basic-006",
+    "category": "basic",
+    "original": "The garden contains lavender and rosemary near the entrance.",
+    "required": [
+      [
+        "lavender",
+        [
+          "lavender"
+        ]
+      ],
+      [
+        "rosemary",
+        [
+          "rosemary"
+        ]
+      ],
+      [
+        "entrance",
+        [
+          "entrance"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "basic-007",
+    "category": "basic",
+    "original": "The workshop teaches bicycle repair at the community center.",
+    "required": [
+      [
+        "bicycle repair",
+        [
+          "bicycle repair"
+        ]
+      ],
+      [
+        "community center",
+        [
+          "community center"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "quantity-008",
+    "category": "quantity",
+    "original": "The warehouse shipped 240 chairs to Denver on Monday.",
+    "required": [
+      [
+        "240",
+        [
+          "240"
+        ]
+      ],
+      [
+        "chairs",
+        [
+          "chairs"
+        ]
+      ],
+      [
+        "Denver",
+        [
+          "Denver"
+        ]
+      ],
+      [
+        "Monday",
+        [
+          "Monday"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "quantity-009",
+    "category": "quantity",
+    "original": "The council allocated $800,000 to road repairs.",
+    "required": [
+      [
+        "800000",
+        [
+          "800000"
+        ]
+      ],
+      [
+        "road repair",
+        [
+          "road repair"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "quantity-010",
+    "category": "quantity",
+    "original": "The battery weighs 3 kilograms and lasts 12 hours.",
+    "required": [
+      [
+        "3 kilograms/3 kg",
+        [
+          "3 kilograms",
+          "3 kg"
+        ]
+      ],
+      [
+        "12 hours/12-hour",
+        [
+          "12 hours",
+          "12-hour"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "quantity-011",
+    "category": "quantity",
+    "original": "The school enrolled 315 students in September.",
+    "required": [
+      [
+        "315",
+        [
+          "315"
+        ]
+      ],
+      [
+        "students",
+        [
+          "students"
+        ]
+      ],
+      [
+        "September",
+        [
+          "September"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "quantity-012",
+    "category": "quantity",
+    "original": "The factory reduced water use by 18 percent.",
+    "required": [
+      [
+        "18 percent/18%",
+        [
+          "18 percent",
+          "18%"
+        ]
+      ],
+      [
+        "water",
+        [
+          "water"
+        ]
+      ],
+      [
+        "reduced/decreased/cut",
+        [
+          "reduced",
+          "decreased",
+          "cut"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "quantity-013",
+    "category": "quantity",
+    "original": "The bus carried 42 passengers to Albany.",
+    "required": [
+      [
+        "42",
+        [
+          "42"
+        ]
+      ],
+      [
+        "passengers",
+        [
+          "passengers"
+        ]
+      ],
+      [
+        "Albany",
+        [
+          "Albany"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "quantity-014",
+    "category": "quantity",
+    "original": "The parcel contains six glass bottles.",
+    "required": [
+      [
+        "six/6",
+        [
+          "six",
+          "6"
+        ]
+      ],
+      [
+        "glass bottles",
+        [
+          "glass bottles"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "range-015",
+    "category": "range",
+    "original": "The tour lasts between 45 and 60 minutes.",
+    "required": [
+      [
+        "45",
+        [
+          "45"
+        ]
+      ],
+      [
+        "60",
+        [
+          "60"
+        ]
+      ],
+      [
+        "minutes",
+        [
+          "minutes"
+        ]
+      ],
+      [
+        "between/range/from",
+        [
+          "between",
+          "range",
+          "from"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "range-016",
+    "category": "range",
+    "original": "The oven operates between 160 and 190 degrees Celsius.",
+    "required": [
+      [
+        "160",
+        [
+          "160"
+        ]
+      ],
+      [
+        "190",
+        [
+          "190"
+        ]
+      ],
+      [
+        "Celsius",
+        [
+          "Celsius"
+        ]
+      ],
+      [
+        "between/range/from",
+        [
+          "between",
+          "range",
+          "from"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "range-017",
+    "category": "range",
+    "original": "The grant covers between $500 and $900 in travel expenses.",
+    "required": [
+      [
+        "500",
+        [
+          "500"
+        ]
+      ],
+      [
+        "900",
+        [
+          "900"
+        ]
+      ],
+      [
+        "travel",
+        [
+          "travel"
+        ]
+      ],
+      [
+        "between/range/from",
+        [
+          "between",
+          "range",
+          "from"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "range-018",
+    "category": "range",
+    "original": "The clinic expects 20 to 30 patients on Wednesday.",
+    "required": [
+      [
+        "20",
+        [
+          "20"
+        ]
+      ],
+      [
+        "30",
+        [
+          "30"
+        ]
+      ],
+      [
+        "patients",
+        [
+          "patients"
+        ]
+      ],
+      [
+        "Wednesday",
+        [
+          "Wednesday"
+        ]
+      ],
+      [
+        "between/to/range",
+        [
+          "between",
+          "to",
+          "range"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "range-019",
+    "category": "range",
+    "original": "The seedlings require 6 to 8 hours of sunlight daily.",
+    "required": [
+      [
+        "6",
+        [
+          "6"
+        ]
+      ],
+      [
+        "8",
+        [
+          "8"
+        ]
+      ],
+      [
+        "hours",
+        [
+          "hours"
+        ]
+      ],
+      [
+        "sunlight",
+        [
+          "sunlight"
+        ]
+      ],
+      [
+        "daily/every day",
+        [
+          "daily",
+          "every day"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "range-020",
+    "category": "range",
+    "original": "The shipment will arrive in 3 to 5 business days.",
+    "required": [
+      [
+        "3",
+        [
+          "3"
+        ]
+      ],
+      [
+        "5",
+        [
+          "5"
+        ]
+      ],
+      [
+        "business days",
+        [
+          "business days"
+        ]
+      ],
+      [
+        "to/between/range",
+        [
+          "to",
+          "between",
+          "range"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "range-021",
+    "category": "range",
+    "original": "The survey targets adults aged 25 to 40.",
+    "required": [
+      [
+        "25",
+        [
+          "25"
+        ]
+      ],
+      [
+        "40",
+        [
+          "40"
+        ]
+      ],
+      [
+        "adults",
+        [
+          "adults"
+        ]
+      ],
+      [
+        "aged/age",
+        [
+          "aged",
+          "age"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "negation-022",
+    "category": "negation",
+    "original": "The laboratory did not detect mercury in the sample.",
+    "required": [
+      [
+        "laboratory/lab",
+        [
+          "laboratory",
+          "lab"
+        ]
+      ],
+      [
+        "mercury",
+        [
+          "mercury"
+        ]
+      ],
+      [
+        "sample",
+        [
+          "sample"
+        ]
+      ],
+      [
+        "did not detect/no mercury/was not detected",
+        [
+          "did not detect",
+          "no mercury",
+          "was not detected"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "negation-023",
+    "category": "negation",
+    "original": "The airline did not cancel the evening flight to Rome.",
+    "required": [
+      [
+        "airline",
+        [
+          "airline"
+        ]
+      ],
+      [
+        "evening",
+        [
+          "evening"
+        ]
+      ],
+      [
+        "Rome",
+        [
+          "Rome"
+        ]
+      ],
+      [
+        "did not cancel/was not canceled/was not cancelled",
+        [
+          "did not cancel",
+          "was not canceled",
+          "was not cancelled"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "negation-024",
+    "category": "negation",
+    "original": "The contract excludes weekend deliveries.",
+    "required": [
+      [
+        "contract",
+        [
+          "contract"
+        ]
+      ],
+      [
+        "weekend deliveries",
+        [
+          "weekend deliveries"
+        ]
+      ],
+      [
+        "excludes/does not include/not covered",
+        [
+          "excludes",
+          "does not include",
+          "not covered"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "negation-025",
+    "category": "negation",
+    "original": "The patient reported no headaches after treatment.",
+    "required": [
+      [
+        "patient",
+        [
+          "patient"
+        ]
+      ],
+      [
+        "headaches",
+        [
+          "headaches"
+        ]
+      ],
+      [
+        "after treatment",
+        [
+          "after treatment"
+        ]
+      ],
+      [
+        "no headaches/did not report headaches",
+        [
+          "no headaches",
+          "did not report headaches"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "negation-026",
+    "category": "negation",
+    "original": "The committee has not released its final report.",
+    "required": [
+      [
+        "committee",
+        [
+          "committee"
+        ]
+      ],
+      [
+        "final report",
+        [
+          "final report"
+        ]
+      ],
+      [
+        "has not released/not yet released/has not been released",
+        [
+          "has not released",
+          "not yet released",
+          "has not been released"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "negation-027",
+    "category": "negation",
+    "original": "The apartment does not have a balcony.",
+    "required": [
+      [
+        "apartment",
+        [
+          "apartment"
+        ]
+      ],
+      [
+        "balcony",
+        [
+          "balcony"
+        ]
+      ],
+      [
+        "does not have/has no/lacks/without",
+        [
+          "does not have",
+          "has no",
+          "lacks",
+          "without"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "negation-028",
+    "category": "negation",
+    "original": "The device cannot connect to wireless networks.",
+    "required": [
+      [
+        "device",
+        [
+          "device"
+        ]
+      ],
+      [
+        "wireless network",
+        [
+          "wireless network"
+        ]
+      ],
+      [
+        "cannot/can not/unable",
+        [
+          "cannot",
+          "can not",
+          "unable"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "temporal-029",
+    "category": "temporal",
+    "original": "The team tested the prototype before launching the product.",
+    "required": [
+      [
+        "prototype",
+        [
+          "prototype"
+        ]
+      ],
+      [
+        "product",
+        [
+          "product"
+        ]
+      ],
+      [
+        "before launching/before the launch/after testing",
+        [
+          "before launching",
+          "before the launch",
+          "after testing"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "temporal-030",
+    "category": "temporal",
+    "original": "The museum reopened in April after closing in January.",
+    "required": [
+      [
+        "museum",
+        [
+          "museum"
+        ]
+      ],
+      [
+        "April",
+        [
+          "April"
+        ]
+      ],
+      [
+        "January",
+        [
+          "January"
+        ]
+      ],
+      [
+        "reopened",
+        [
+          "reopened"
+        ]
+      ],
+      [
+        "closing/closed",
+        [
+          "closing",
+          "closed"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "temporal-031",
+    "category": "temporal",
+    "original": "The nurse recorded the temperature before administering medication.",
+    "required": [
+      [
+        "nurse",
+        [
+          "nurse"
+        ]
+      ],
+      [
+        "temperature",
+        [
+          "temperature"
+        ]
+      ],
+      [
+        "medication",
+        [
+          "medication"
+        ]
+      ],
+      [
+        "before administering/before giving/after recording",
+        [
+          "before administering",
+          "before giving",
+          "after recording"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "temporal-032",
+    "category": "temporal",
+    "original": "The company hired a director in May and opened a branch in July.",
+    "required": [
+      [
+        "director",
+        [
+          "director"
+        ]
+      ],
+      [
+        "May",
+        [
+          "May"
+        ]
+      ],
+      [
+        "branch",
+        [
+          "branch"
+        ]
+      ],
+      [
+        "July",
+        [
+          "July"
+        ]
+      ],
+      [
+        "hired",
+        [
+          "hired"
+        ]
+      ],
+      [
+        "opened",
+        [
+          "opened"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "temporal-033",
+    "category": "temporal",
+    "original": "The shipment arrived two days after the invoice was issued.",
+    "required": [
+      [
+        "shipment",
+        [
+          "shipment"
+        ]
+      ],
+      [
+        "invoice",
+        [
+          "invoice"
+        ]
+      ],
+      [
+        "two days/2 days",
+        [
+          "two days",
+          "2 days"
+        ]
+      ],
+      [
+        "after",
+        [
+          "after"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "temporal-034",
+    "category": "temporal",
+    "original": "The lecture ended before the laboratory session began.",
+    "required": [
+      [
+        "lecture",
+        [
+          "lecture"
+        ]
+      ],
+      [
+        "laboratory session/lab session",
+        [
+          "laboratory session",
+          "lab session"
+        ]
+      ],
+      [
+        "before/after the lecture",
+        [
+          "before",
+          "after the lecture"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "temporal-035",
+    "category": "temporal",
+    "original": "The bridge inspection preceded the resurfacing work.",
+    "required": [
+      [
+        "bridge",
+        [
+          "bridge"
+        ]
+      ],
+      [
+        "inspection",
+        [
+          "inspection"
+        ]
+      ],
+      [
+        "resurfacing",
+        [
+          "resurfacing"
+        ]
+      ],
+      [
+        "preceded/before/after the inspection",
+        [
+          "preceded",
+          "before",
+          "after the inspection"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "entity-036",
+    "category": "entity",
+    "original": "Atlas delivered 80 desks while Beacon delivered 35 chairs.",
+    "required": [
+      [
+        "Atlas",
+        [
+          "Atlas"
+        ]
+      ],
+      [
+        "80 desks",
+        [
+          "80 desks"
+        ]
+      ],
+      [
+        "Beacon",
+        [
+          "Beacon"
+        ]
+      ],
+      [
+        "35 chairs",
+        [
+          "35 chairs"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "entity-037",
+    "category": "entity",
+    "original": "Mira manages payroll and Leon manages procurement.",
+    "required": [
+      [
+        "Mira",
+        [
+          "Mira"
+        ]
+      ],
+      [
+        "payroll",
+        [
+          "payroll"
+        ]
+      ],
+      [
+        "Leon",
+        [
+          "Leon"
+        ]
+      ],
+      [
+        "procurement",
+        [
+          "procurement"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "entity-038",
+    "category": "entity",
+    "original": "Oak Hospital added 12 beds while Pine Hospital removed 4 beds.",
+    "required": [
+      [
+        "Oak Hospital",
+        [
+          "Oak Hospital"
+        ]
+      ],
+      [
+        "12",
+        [
+          "12"
+        ]
+      ],
+      [
+        "Pine Hospital",
+        [
+          "Pine Hospital"
+        ]
+      ],
+      [
+        "4",
+        [
+          "4"
+        ]
+      ],
+      [
+        "added",
+        [
+          "added"
+        ]
+      ],
+      [
+        "removed",
+        [
+          "removed"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "entity-039",
+    "category": "entity",
+    "original": "River School teaches French and Hill School teaches German.",
+    "required": [
+      [
+        "River School",
+        [
+          "River School"
+        ]
+      ],
+      [
+        "French",
+        [
+          "French"
+        ]
+      ],
+      [
+        "Hill School",
+        [
+          "Hill School"
+        ]
+      ],
+      [
+        "German",
+        [
+          "German"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "entity-040",
+    "category": "entity",
+    "original": "Nora borrowed a camera from Luis and lent a tripod to Eva.",
+    "required": [
+      [
+        "Nora",
+        [
+          "Nora"
+        ]
+      ],
+      [
+        "camera",
+        [
+          "camera"
+        ]
+      ],
+      [
+        "Luis",
+        [
+          "Luis"
+        ]
+      ],
+      [
+        "tripod",
+        [
+          "tripod"
+        ]
+      ],
+      [
+        "Eva",
+        [
+          "Eva"
+        ]
+      ],
+      [
+        "borrowed",
+        [
+          "borrowed"
+        ]
+      ],
+      [
+        "lent",
+        [
+          "lent"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "entity-041",
+    "category": "entity",
+    "original": "Delta bought copper from Sigma and sold steel to Gamma.",
+    "required": [
+      [
+        "Delta",
+        [
+          "Delta"
+        ]
+      ],
+      [
+        "copper",
+        [
+          "copper"
+        ]
+      ],
+      [
+        "Sigma",
+        [
+          "Sigma"
+        ]
+      ],
+      [
+        "steel",
+        [
+          "steel"
+        ]
+      ],
+      [
+        "Gamma",
+        [
+          "Gamma"
+        ]
+      ],
+      [
+        "bought/purchased",
+        [
+          "bought",
+          "purchased"
+        ]
+      ],
+      [
+        "sold",
+        [
+          "sold"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "entity-042",
+    "category": "entity",
+    "original": "The east branch opens at 9 AM and the west branch opens at 11 AM.",
+    "required": [
+      [
+        "east branch",
+        [
+          "east branch"
+        ]
+      ],
+      [
+        "9 AM",
+        [
+          "9 AM"
+        ]
+      ],
+      [
+        "west branch",
+        [
+          "west branch"
+        ]
+      ],
+      [
+        "11 AM",
+        [
+          "11 AM"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "causal-043",
+    "category": "causal",
+    "original": "The match was postponed because heavy rain flooded the field.",
+    "required": [
+      [
+        "match",
+        [
+          "match"
+        ]
+      ],
+      [
+        "postponed",
+        [
+          "postponed"
+        ]
+      ],
+      [
+        "heavy rain",
+        [
+          "heavy rain"
+        ]
+      ],
+      [
+        "flooded",
+        [
+          "flooded"
+        ]
+      ],
+      [
+        "because/due to",
+        [
+          "because",
+          "due to"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "causal-044",
+    "category": "causal",
+    "original": "A broken pump caused the basement to flood.",
+    "required": [
+      [
+        "pump",
+        [
+          "pump"
+        ]
+      ],
+      [
+        "basement",
+        [
+          "basement"
+        ]
+      ],
+      [
+        "flood",
+        [
+          "flood"
+        ]
+      ],
+      [
+        "caused/due to/because",
+        [
+          "caused",
+          "due to",
+          "because"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "causal-045",
+    "category": "causal",
+    "original": "The bakery closed early because its oven failed.",
+    "required": [
+      [
+        "bakery",
+        [
+          "bakery"
+        ]
+      ],
+      [
+        "closed early",
+        [
+          "closed early"
+        ]
+      ],
+      [
+        "oven",
+        [
+          "oven"
+        ]
+      ],
+      [
+        "failed/broke",
+        [
+          "failed",
+          "broke"
+        ]
+      ],
+      [
+        "because/due to",
+        [
+          "because",
+          "due to"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "causal-046",
+    "category": "causal",
+    "original": "The server overheated because its cooling fan stopped working.",
+    "required": [
+      [
+        "server",
+        [
+          "server"
+        ]
+      ],
+      [
+        "overheated",
+        [
+          "overheated"
+        ]
+      ],
+      [
+        "cooling fan",
+        [
+          "cooling fan"
+        ]
+      ],
+      [
+        "because/due to",
+        [
+          "because",
+          "due to"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "causal-047",
+    "category": "causal",
+    "original": "The road was blocked by a fallen tree.",
+    "required": [
+      [
+        "road",
+        [
+          "road"
+        ]
+      ],
+      [
+        "blocked",
+        [
+          "blocked"
+        ]
+      ],
+      [
+        "fallen tree",
+        [
+          "fallen tree"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "causal-048",
+    "category": "causal",
+    "original": "The crop failed because of a prolonged drought.",
+    "required": [
+      [
+        "crop",
+        [
+          "crop"
+        ]
+      ],
+      [
+        "failed",
+        [
+          "failed"
+        ]
+      ],
+      [
+        "drought",
+        [
+          "drought"
+        ]
+      ],
+      [
+        "because/due to",
+        [
+          "because",
+          "due to"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "causal-049",
+    "category": "causal",
+    "original": "The flight was diverted because fog reduced visibility.",
+    "required": [
+      [
+        "flight",
+        [
+          "flight"
+        ]
+      ],
+      [
+        "diverted",
+        [
+          "diverted"
+        ]
+      ],
+      [
+        "fog",
+        [
+          "fog"
+        ]
+      ],
+      [
+        "visibility",
+        [
+          "visibility"
+        ]
+      ],
+      [
+        "because/due to",
+        [
+          "because",
+          "due to"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "conditional-050",
+    "category": "conditional",
+    "original": "If the temperature exceeds 30 degrees, the alarm will sound.",
+    "required": [
+      [
+        "temperature",
+        [
+          "temperature"
+        ]
+      ],
+      [
+        "30 degrees",
+        [
+          "30 degrees"
+        ]
+      ],
+      [
+        "alarm",
+        [
+          "alarm"
+        ]
+      ],
+      [
+        "if/when",
+        [
+          "if",
+          "when"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "conditional-051",
+    "category": "conditional",
+    "original": "Customers receive a refund only if they return the item within 14 days.",
+    "required": [
+      [
+        "refund",
+        [
+          "refund"
+        ]
+      ],
+      [
+        "return",
+        [
+          "return"
+        ]
+      ],
+      [
+        "14 days",
+        [
+          "14 days"
+        ]
+      ],
+      [
+        "only if/only when",
+        [
+          "only if",
+          "only when"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "conditional-052",
+    "category": "conditional",
+    "original": "Unless the permit arrives by Friday, construction will be delayed.",
+    "required": [
+      [
+        "permit",
+        [
+          "permit"
+        ]
+      ],
+      [
+        "Friday",
+        [
+          "Friday"
+        ]
+      ],
+      [
+        "construction",
+        [
+          "construction"
+        ]
+      ],
+      [
+        "delayed",
+        [
+          "delayed"
+        ]
+      ],
+      [
+        "unless/if",
+        [
+          "unless",
+          "if"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "conditional-053",
+    "category": "conditional",
+    "original": "If the battery is empty, the sensor stops recording.",
+    "required": [
+      [
+        "battery",
+        [
+          "battery"
+        ]
+      ],
+      [
+        "empty/depleted",
+        [
+          "empty",
+          "depleted"
+        ]
+      ],
+      [
+        "sensor",
+        [
+          "sensor"
+        ]
+      ],
+      [
+        "recording",
+        [
+          "recording"
+        ]
+      ],
+      [
+        "if/when",
+        [
+          "if",
+          "when"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "conditional-054",
+    "category": "conditional",
+    "original": "The discount applies only to orders exceeding $100.",
+    "required": [
+      [
+        "discount",
+        [
+          "discount"
+        ]
+      ],
+      [
+        "orders",
+        [
+          "orders"
+        ]
+      ],
+      [
+        "100",
+        [
+          "100"
+        ]
+      ],
+      [
+        "only",
+        [
+          "only"
+        ]
+      ],
+      [
+        "exceeding/over/above/more than",
+        [
+          "exceeding",
+          "over",
+          "above",
+          "more than"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "conditional-055",
+    "category": "conditional",
+    "original": "If the road closes, buses will use the northern route.",
+    "required": [
+      [
+        "road",
+        [
+          "road"
+        ]
+      ],
+      [
+        "closes/closed",
+        [
+          "closes",
+          "closed"
+        ]
+      ],
+      [
+        "buses",
+        [
+          "buses"
+        ]
+      ],
+      [
+        "northern route",
+        [
+          "northern route"
+        ]
+      ],
+      [
+        "if/when",
+        [
+          "if",
+          "when"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "conditional-056",
+    "category": "conditional",
+    "original": "The event will move indoors if it rains.",
+    "required": [
+      [
+        "event",
+        [
+          "event"
+        ]
+      ],
+      [
+        "indoors",
+        [
+          "indoors"
+        ]
+      ],
+      [
+        "rain",
+        [
+          "rain"
+        ]
+      ],
+      [
+        "if/in case",
+        [
+          "if",
+          "in case"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "uncertainty-057",
+    "category": "uncertainty",
+    "original": "The researchers estimate that the lake contains approximately 500 fish.",
+    "required": [
+      [
+        "researchers",
+        [
+          "researchers"
+        ]
+      ],
+      [
+        "lake",
+        [
+          "lake"
+        ]
+      ],
+      [
+        "500",
+        [
+          "500"
+        ]
+      ],
+      [
+        "fish",
+        [
+          "fish"
+        ]
+      ],
+      [
+        "approximately/about/roughly/estimate",
+        [
+          "approximately",
+          "about",
+          "roughly",
+          "estimate"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "uncertainty-058",
+    "category": "uncertainty",
+    "original": "The engineer suspects that a loose cable caused the outage.",
+    "required": [
+      [
+        "engineer",
+        [
+          "engineer"
+        ]
+      ],
+      [
+        "loose cable",
+        [
+          "loose cable"
+        ]
+      ],
+      [
+        "outage",
+        [
+          "outage"
+        ]
+      ],
+      [
+        "suspects/believes/may",
+        [
+          "suspects",
+          "believes",
+          "may"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "uncertainty-059",
+    "category": "uncertainty",
+    "original": "The forecast suggests snow may arrive on Thursday.",
+    "required": [
+      [
+        "forecast",
+        [
+          "forecast"
+        ]
+      ],
+      [
+        "snow",
+        [
+          "snow"
+        ]
+      ],
+      [
+        "Thursday",
+        [
+          "Thursday"
+        ]
+      ],
+      [
+        "may/might/could/possible",
+        [
+          "may",
+          "might",
+          "could",
+          "possible"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "uncertainty-060",
+    "category": "uncertainty",
+    "original": "The treatment may reduce symptoms in some patients.",
+    "required": [
+      [
+        "treatment",
+        [
+          "treatment"
+        ]
+      ],
+      [
+        "symptoms",
+        [
+          "symptoms"
+        ]
+      ],
+      [
+        "some patients",
+        [
+          "some patients"
+        ]
+      ],
+      [
+        "may/might/could",
+        [
+          "may",
+          "might",
+          "could"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "uncertainty-061",
+    "category": "uncertainty",
+    "original": "The shipment is expected to arrive around noon.",
+    "required": [
+      [
+        "shipment",
+        [
+          "shipment"
+        ]
+      ],
+      [
+        "noon",
+        [
+          "noon"
+        ]
+      ],
+      [
+        "expected/anticipated",
+        [
+          "expected",
+          "anticipated"
+        ]
+      ],
+      [
+        "around/about/approximately",
+        [
+          "around",
+          "about",
+          "approximately"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "uncertainty-062",
+    "category": "uncertainty",
+    "original": "The survey indicates that roughly 40 percent of residents cycle to work.",
+    "required": [
+      [
+        "survey",
+        [
+          "survey"
+        ]
+      ],
+      [
+        "40 percent/40%",
+        [
+          "40 percent",
+          "40%"
+        ]
+      ],
+      [
+        "residents",
+        [
+          "residents"
+        ]
+      ],
+      [
+        "cycle/bike",
+        [
+          "cycle",
+          "bike"
+        ]
+      ],
+      [
+        "roughly/about/approximately",
+        [
+          "roughly",
+          "about",
+          "approximately"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "uncertainty-063",
+    "category": "uncertainty",
+    "original": "The cause of the equipment failure remains unknown.",
+    "required": [
+      [
+        "equipment",
+        [
+          "equipment"
+        ]
+      ],
+      [
+        "failure",
+        [
+          "failure"
+        ]
+      ],
+      [
+        "unknown/not known/unclear",
+        [
+          "unknown",
+          "not known",
+          "unclear"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "paragraph-064",
+    "category": "paragraph",
+    "original": "The clinic opened in June. It serves children on Mondays and adults on Thursdays.",
+    "required": [
+      [
+        "clinic",
+        [
+          "clinic"
+        ]
+      ],
+      [
+        "June",
+        [
+          "June"
+        ]
+      ],
+      [
+        "children",
+        [
+          "children"
+        ]
+      ],
+      [
+        "Monday",
+        [
+          "Monday"
+        ]
+      ],
+      [
+        "adults",
+        [
+          "adults"
+        ]
+      ],
+      [
+        "Thursday",
+        [
+          "Thursday"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "paragraph-065",
+    "category": "paragraph",
+    "original": "The town repaired its bridge in March. The work cost $60,000 and lasted four weeks.",
+    "required": [
+      [
+        "bridge",
+        [
+          "bridge"
+        ]
+      ],
+      [
+        "March",
+        [
+          "March"
+        ]
+      ],
+      [
+        "60000",
+        [
+          "60000"
+        ]
+      ],
+      [
+        "four weeks/4 weeks",
+        [
+          "four weeks",
+          "4 weeks"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "paragraph-066",
+    "category": "paragraph",
+    "original": "A storm damaged the roof of the school. Classes moved to the library for two days.",
+    "required": [
+      [
+        "storm",
+        [
+          "storm"
+        ]
+      ],
+      [
+        "roof",
+        [
+          "roof"
+        ]
+      ],
+      [
+        "school",
+        [
+          "school"
+        ]
+      ],
+      [
+        "classes",
+        [
+          "classes"
+        ]
+      ],
+      [
+        "library",
+        [
+          "library"
+        ]
+      ],
+      [
+        "two days/2 days",
+        [
+          "two days",
+          "2 days"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "paragraph-067",
+    "category": "paragraph",
+    "original": "The team collected 90 samples in April. Ten were discarded because their labels were missing.",
+    "required": [
+      [
+        "90",
+        [
+          "90"
+        ]
+      ],
+      [
+        "samples",
+        [
+          "samples"
+        ]
+      ],
+      [
+        "April",
+        [
+          "April"
+        ]
+      ],
+      [
+        "ten/10",
+        [
+          "ten",
+          "10"
+        ]
+      ],
+      [
+        "discarded",
+        [
+          "discarded"
+        ]
+      ],
+      [
+        "labels",
+        [
+          "labels"
+        ]
+      ],
+      [
+        "missing",
+        [
+          "missing"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "paragraph-068",
+    "category": "paragraph",
+    "original": "The store opens at 10 AM on weekdays. On Sundays it remains closed.",
+    "required": [
+      [
+        "store",
+        [
+          "store"
+        ]
+      ],
+      [
+        "10 AM",
+        [
+          "10 AM"
+        ]
+      ],
+      [
+        "weekdays",
+        [
+          "weekdays"
+        ]
+      ],
+      [
+        "Sunday",
+        [
+          "Sunday"
+        ]
+      ],
+      [
+        "closed",
+        [
+          "closed"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "paragraph-069",
+    "category": "paragraph",
+    "original": "The bus left Boston at noon. It reached Hartford at 3 PM after a brief stop.",
+    "required": [
+      [
+        "Boston",
+        [
+          "Boston"
+        ]
+      ],
+      [
+        "noon",
+        [
+          "noon"
+        ]
+      ],
+      [
+        "Hartford",
+        [
+          "Hartford"
+        ]
+      ],
+      [
+        "3 PM",
+        [
+          "3 PM"
+        ]
+      ],
+      [
+        "stop",
+        [
+          "stop"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "paragraph-070",
+    "category": "paragraph",
+    "original": "The council approved a park renovation in February. Construction begins in August and will take six months.",
+    "required": [
+      [
+        "council",
+        [
+          "council"
+        ]
+      ],
+      [
+        "park renovation",
+        [
+          "park renovation"
+        ]
+      ],
+      [
+        "February",
+        [
+          "February"
+        ]
+      ],
+      [
+        "August",
+        [
+          "August"
+        ]
+      ],
+      [
+        "six months/6 months",
+        [
+          "six months",
+          "6 months"
+        ]
+      ]
+    ]
+  }
+]

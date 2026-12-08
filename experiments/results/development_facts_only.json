@@ -1,0 +1,1799 @@
+{
+  "facts_only": {
+    "washer": "facts_only",
+    "examples": 70,
+    "fact_checks_passed": 263,
+    "fact_checks_total": 288,
+    "fact_preservation_percent": 91.32,
+    "meaningful_rewrites": 68,
+    "meaningful_rewrite_rate_percent": 97.14,
+    "exact_fallbacks": 2,
+    "exact_fallback_rate_percent": 2.86,
+    "outputs_with_unsupported_terms": 0,
+    "unsupported_term_rate_percent": 0.0,
+    "results": [
+      {
+        "name": "basic-001",
+        "original": "The museum displays Roman coins and Greek pottery on its second floor.",
+        "rewritten": "The museum exhibits Roman coins and Greek pottery on its second floor.",
+        "fact_checks": [
+          {
+            "name": "Roman coins",
+            "passed": true
+          },
+          {
+            "name": "Greek pottery",
+            "passed": true
+          },
+          {
+            "name": "second floor",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "basic-002",
+        "original": "The bakery sells rye bread and almond pastries on Saturdays.",
+        "rewritten": "On Saturdays, the bakery sells rye bread and almond pastries.",
+        "fact_checks": [
+          {
+            "name": "rye bread",
+            "passed": true
+          },
+          {
+            "name": "almond pastries",
+            "passed": true
+          },
+          {
+            "name": "Saturday",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "basic-003",
+        "original": "The clinic offers dental screenings on Tuesdays in Room 4.",
+        "rewritten": "On Tuesdays, the clinic provides dental screenings in Room 4.",
+        "fact_checks": [
+          {
+            "name": "dental screening",
+            "passed": true
+          },
+          {
+            "name": "Tuesday",
+            "passed": true
+          },
+          {
+            "name": "Room 4",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "basic-004",
+        "original": "The library lends laptops to registered students.",
+        "rewritten": "Registered students can borrow laptops from the library.",
+        "fact_checks": [
+          {
+            "name": "library",
+            "passed": true
+          },
+          {
+            "name": "laptop",
+            "passed": true
+          },
+          {
+            "name": "registered student",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "basic-005",
+        "original": "The ferry connects Dover and Calais throughout winter.",
+        "rewritten": "Throughout winter, the ferry connects Dover and Calais.",
+        "fact_checks": [
+          {
+            "name": "ferry",
+            "passed": true
+          },
+          {
+            "name": "Dover",
+            "passed": true
+          },
+          {
+            "name": "Calais",
+            "passed": true
+          },
+          {
+            "name": "winter",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "basic-006",
+        "original": "The garden contains lavender and rosemary near the entrance.",
+        "rewritten": "In the garden, lavender and rosemary are located near the entrance.",
+        "fact_checks": [
+          {
+            "name": "lavender",
+            "passed": true
+          },
+          {
+            "name": "rosemary",
+            "passed": true
+          },
+          {
+            "name": "entrance",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "basic-007",
+        "original": "The workshop teaches bicycle repair at the community center.",
+        "rewritten": "At the community center, the workshop teaches bicycle repair.",
+        "fact_checks": [
+          {
+            "name": "bicycle repair",
+            "passed": true
+          },
+          {
+            "name": "community center",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "quantity-008",
+        "original": "The warehouse shipped 240 chairs to Denver on Monday.",
+        "rewritten": "On Monday, the warehouse dispatched 240 chairs to Denver.",
+        "fact_checks": [
+          {
+            "name": "240",
+            "passed": true
+          },
+          {
+            "name": "chairs",
+            "passed": true
+          },
+          {
+            "name": "Denver",
+            "passed": true
+          },
+          {
+            "name": "Monday",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "quantity-009",
+        "original": "The council allocated $800,000 to road repairs.",
+        "rewritten": "The council provided $800,000 for road repairs.",
+        "fact_checks": [
+          {
+            "name": "800000",
+            "passed": true
+          },
+          {
+            "name": "road repair",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "quantity-010",
+        "original": "The battery weighs 3 kilograms and lasts 12 hours.",
+        "rewritten": "The battery weighs 3 kilograms and lasts for 12 hours.",
+        "fact_checks": [
+          {
+            "name": "3 kilograms/3 kg",
+            "passed": true
+          },
+          {
+            "name": "12 hours/12-hour",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "quantity-011",
+        "original": "The school enrolled 315 students in September.",
+        "rewritten": "In September, the school enrolled 315 students.",
+        "fact_checks": [
+          {
+            "name": "315",
+            "passed": true
+          },
+          {
+            "name": "students",
+            "passed": true
+          },
+          {
+            "name": "September",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "quantity-012",
+        "original": "The factory reduced water use by 18 percent.",
+        "rewritten": "The factory decreased water usage by 18 percent.",
+        "fact_checks": [
+          {
+            "name": "18 percent/18%",
+            "passed": true
+          },
+          {
+            "name": "water",
+            "passed": true
+          },
+          {
+            "name": "reduced/decreased/cut",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "quantity-013",
+        "original": "The bus carried 42 passengers to Albany.",
+        "rewritten": "The bus transported 42 passengers to Albany.",
+        "fact_checks": [
+          {
+            "name": "42",
+            "passed": true
+          },
+          {
+            "name": "passengers",
+            "passed": true
+          },
+          {
+            "name": "Albany",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "quantity-014",
+        "original": "The parcel contains six glass bottles.",
+        "rewritten": "The parcel consists of six glass bottles.",
+        "fact_checks": [
+          {
+            "name": "six/6",
+            "passed": true
+          },
+          {
+            "name": "glass bottles",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-015",
+        "original": "The tour lasts between 45 and 60 minutes.",
+        "rewritten": "The tour duration is between 45 and 60 minutes.",
+        "fact_checks": [
+          {
+            "name": "45",
+            "passed": true
+          },
+          {
+            "name": "60",
+            "passed": true
+          },
+          {
+            "name": "minutes",
+            "passed": true
+          },
+          {
+            "name": "between/range/from",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-016",
+        "original": "The oven operates between 160 and 190 degrees Celsius.",
+        "rewritten": "The oven maintains a temperature between 160 and 190 degrees Celsius.",
+        "fact_checks": [
+          {
+            "name": "160",
+            "passed": true
+          },
+          {
+            "name": "190",
+            "passed": true
+          },
+          {
+            "name": "Celsius",
+            "passed": true
+          },
+          {
+            "name": "between/range/from",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-017",
+        "original": "The grant covers between $500 and $900 in travel expenses.",
+        "rewritten": "The grant allocates between $500 and $900 for travel expenses.",
+        "fact_checks": [
+          {
+            "name": "500",
+            "passed": true
+          },
+          {
+            "name": "900",
+            "passed": true
+          },
+          {
+            "name": "travel",
+            "passed": true
+          },
+          {
+            "name": "between/range/from",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-018",
+        "original": "The clinic expects 20 to 30 patients on Wednesday.",
+        "rewritten": "On Wednesday, the clinic anticipates serving 20 to 30 patients.",
+        "fact_checks": [
+          {
+            "name": "20",
+            "passed": true
+          },
+          {
+            "name": "30",
+            "passed": true
+          },
+          {
+            "name": "patients",
+            "passed": true
+          },
+          {
+            "name": "Wednesday",
+            "passed": true
+          },
+          {
+            "name": "between/to/range",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-019",
+        "original": "The seedlings require 6 to 8 hours of sunlight daily.",
+        "rewritten": "The seedlings need 6 to 8 hours of sunlight daily.",
+        "fact_checks": [
+          {
+            "name": "6",
+            "passed": true
+          },
+          {
+            "name": "8",
+            "passed": true
+          },
+          {
+            "name": "hours",
+            "passed": true
+          },
+          {
+            "name": "sunlight",
+            "passed": true
+          },
+          {
+            "name": "daily/every day",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-020",
+        "original": "The shipment will arrive in 3 to 5 business days.",
+        "rewritten": "In 3 to 5 business days, the shipment will arrive.",
+        "fact_checks": [
+          {
+            "name": "3",
+            "passed": true
+          },
+          {
+            "name": "5",
+            "passed": true
+          },
+          {
+            "name": "business days",
+            "passed": true
+          },
+          {
+            "name": "to/between/range",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-021",
+        "original": "The survey targets adults aged 25 to 40.",
+        "rewritten": "The survey focuses on adults aged 25 to 40.",
+        "fact_checks": [
+          {
+            "name": "25",
+            "passed": true
+          },
+          {
+            "name": "40",
+            "passed": true
+          },
+          {
+            "name": "adults",
+            "passed": true
+          },
+          {
+            "name": "aged/age",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-022",
+        "original": "The laboratory did not detect mercury in the sample.",
+        "rewritten": "The laboratory failed to detect mercury in the sample.",
+        "fact_checks": [
+          {
+            "name": "laboratory/lab",
+            "passed": true
+          },
+          {
+            "name": "mercury",
+            "passed": true
+          },
+          {
+            "name": "sample",
+            "passed": true
+          },
+          {
+            "name": "did not detect/no mercury/was not detected",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-023",
+        "original": "The airline did not cancel the evening flight to Rome.",
+        "rewritten": "The evening flight to Rome was not canceled by the airline.",
+        "fact_checks": [
+          {
+            "name": "airline",
+            "passed": true
+          },
+          {
+            "name": "evening",
+            "passed": true
+          },
+          {
+            "name": "Rome",
+            "passed": true
+          },
+          {
+            "name": "did not cancel/was not canceled/was not cancelled",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-024",
+        "original": "The contract excludes weekend deliveries.",
+        "rewritten": "The contract does not include weekend deliveries.",
+        "fact_checks": [
+          {
+            "name": "contract",
+            "passed": true
+          },
+          {
+            "name": "weekend deliveries",
+            "passed": true
+          },
+          {
+            "name": "excludes/does not include/not covered",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-025",
+        "original": "The patient reported no headaches after treatment.",
+        "rewritten": "After treatment, the patient reported no headaches.",
+        "fact_checks": [
+          {
+            "name": "patient",
+            "passed": true
+          },
+          {
+            "name": "headaches",
+            "passed": true
+          },
+          {
+            "name": "after treatment",
+            "passed": true
+          },
+          {
+            "name": "no headaches/did not report headaches",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-026",
+        "original": "The committee has not released its final report.",
+        "rewritten": "The committee has withheld its final report.",
+        "fact_checks": [
+          {
+            "name": "committee",
+            "passed": true
+          },
+          {
+            "name": "final report",
+            "passed": true
+          },
+          {
+            "name": "has not released/not yet released/has not been released",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-027",
+        "original": "The apartment does not have a balcony.",
+        "rewritten": "The apartment lacks a balcony.",
+        "fact_checks": [
+          {
+            "name": "apartment",
+            "passed": true
+          },
+          {
+            "name": "balcony",
+            "passed": true
+          },
+          {
+            "name": "does not have/has no/lacks/without",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-028",
+        "original": "The device cannot connect to wireless networks.",
+        "rewritten": "The device is unable to establish a connection to wireless networks.",
+        "fact_checks": [
+          {
+            "name": "device",
+            "passed": true
+          },
+          {
+            "name": "wireless network",
+            "passed": true
+          },
+          {
+            "name": "cannot/can not/unable",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-029",
+        "original": "The team tested the prototype before launching the product.",
+        "rewritten": "The team conducted a test on the prototype prior to launching the product.",
+        "fact_checks": [
+          {
+            "name": "prototype",
+            "passed": true
+          },
+          {
+            "name": "product",
+            "passed": true
+          },
+          {
+            "name": "before launching/before the launch/after testing",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-030",
+        "original": "The museum reopened in April after closing in January.",
+        "rewritten": "The museum reopened in April following its closure in January.",
+        "fact_checks": [
+          {
+            "name": "museum",
+            "passed": true
+          },
+          {
+            "name": "April",
+            "passed": true
+          },
+          {
+            "name": "January",
+            "passed": true
+          },
+          {
+            "name": "reopened",
+            "passed": true
+          },
+          {
+            "name": "closing/closed",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-031",
+        "original": "The nurse recorded the temperature before administering medication.",
+        "rewritten": "The nurse documented the temperature prior to dispensing the medication.",
+        "fact_checks": [
+          {
+            "name": "nurse",
+            "passed": true
+          },
+          {
+            "name": "temperature",
+            "passed": true
+          },
+          {
+            "name": "medication",
+            "passed": true
+          },
+          {
+            "name": "before administering/before giving/after recording",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-032",
+        "original": "The company hired a director in May and opened a branch in July.",
+        "rewritten": "In May, the company hired a director, and in July, it opened a branch.",
+        "fact_checks": [
+          {
+            "name": "director",
+            "passed": true
+          },
+          {
+            "name": "May",
+            "passed": true
+          },
+          {
+            "name": "branch",
+            "passed": true
+          },
+          {
+            "name": "July",
+            "passed": true
+          },
+          {
+            "name": "hired",
+            "passed": true
+          },
+          {
+            "name": "opened",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-033",
+        "original": "The shipment arrived two days after the invoice was issued.",
+        "rewritten": "Two days after the invoice was issued, the shipment arrived.",
+        "fact_checks": [
+          {
+            "name": "shipment",
+            "passed": true
+          },
+          {
+            "name": "invoice",
+            "passed": true
+          },
+          {
+            "name": "two days/2 days",
+            "passed": true
+          },
+          {
+            "name": "after",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-034",
+        "original": "The lecture ended before the laboratory session began.",
+        "rewritten": "The laboratory session began before the lecture concluded.",
+        "fact_checks": [
+          {
+            "name": "lecture",
+            "passed": true
+          },
+          {
+            "name": "laboratory session/lab session",
+            "passed": true
+          },
+          {
+            "name": "before/after the lecture",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-035",
+        "original": "The bridge inspection preceded the resurfacing work.",
+        "rewritten": "Prior to the resurfacing work, the bridge was inspected.",
+        "fact_checks": [
+          {
+            "name": "bridge",
+            "passed": true
+          },
+          {
+            "name": "inspection",
+            "passed": false
+          },
+          {
+            "name": "resurfacing",
+            "passed": true
+          },
+          {
+            "name": "preceded/before/after the inspection",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-036",
+        "original": "Atlas delivered 80 desks while Beacon delivered 35 chairs.",
+        "rewritten": "Atlas delivered 80 desks, and Beacon delivered 35 chairs.",
+        "fact_checks": [
+          {
+            "name": "Atlas",
+            "passed": true
+          },
+          {
+            "name": "80 desks",
+            "passed": true
+          },
+          {
+            "name": "Beacon",
+            "passed": true
+          },
+          {
+            "name": "35 chairs",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-037",
+        "original": "Mira manages payroll and Leon manages procurement.",
+        "rewritten": "Mira oversees payroll, and Leon handles procurement.",
+        "fact_checks": [
+          {
+            "name": "Mira",
+            "passed": true
+          },
+          {
+            "name": "payroll",
+            "passed": true
+          },
+          {
+            "name": "Leon",
+            "passed": true
+          },
+          {
+            "name": "procurement",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-038",
+        "original": "Oak Hospital added 12 beds while Pine Hospital removed 4 beds.",
+        "rewritten": "Oak Hospital increased its capacity by adding 12 beds, whereas Pine Hospital reduced its capacity by removing 4 beds.",
+        "fact_checks": [
+          {
+            "name": "Oak Hospital",
+            "passed": true
+          },
+          {
+            "name": "12",
+            "passed": true
+          },
+          {
+            "name": "Pine Hospital",
+            "passed": true
+          },
+          {
+            "name": "4",
+            "passed": true
+          },
+          {
+            "name": "added",
+            "passed": false
+          },
+          {
+            "name": "removed",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-039",
+        "original": "River School teaches French and Hill School teaches German.",
+        "rewritten": "River School teaches French, and Hill School teaches German.",
+        "fact_checks": [
+          {
+            "name": "River School",
+            "passed": true
+          },
+          {
+            "name": "French",
+            "passed": true
+          },
+          {
+            "name": "Hill School",
+            "passed": true
+          },
+          {
+            "name": "German",
+            "passed": true
+          }
+        ],
+        "exact_fallback": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-040",
+        "original": "Nora borrowed a camera from Luis and lent a tripod to Eva.",
+        "rewritten": "Nora borrowed a camera from Luis, and Luis lent a tripod to Eva.",
+        "fact_checks": [
+          {
+            "name": "Nora",
+            "passed": true
+          },
+          {
+            "name": "camera",
+            "passed": true
+          },
+          {
+            "name": "Luis",
+            "passed": true
+          },
+          {
+            "name": "tripod",
+            "passed": true
+          },
+          {
+            "name": "Eva",
+            "passed": true
+          },
+          {
+            "name": "borrowed",
+            "passed": true
+          },
+          {
+            "name": "lent",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-041",
+        "original": "Delta bought copper from Sigma and sold steel to Gamma.",
+        "rewritten": "Delta purchased copper from Sigma and sold steel to Gamma.",
+        "fact_checks": [
+          {
+            "name": "Delta",
+            "passed": true
+          },
+          {
+            "name": "copper",
+            "passed": true
+          },
+          {
+            "name": "Sigma",
+            "passed": true
+          },
+          {
+            "name": "steel",
+            "passed": true
+          },
+          {
+            "name": "Gamma",
+            "passed": true
+          },
+          {
+            "name": "bought/purchased",
+            "passed": true
+          },
+          {
+            "name": "sold",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-042",
+        "original": "The east branch opens at 9 AM and the west branch opens at 11 AM.",
+        "rewritten": "The east branch opens at 9 AM, and the west branch opens at 11 AM.",
+        "fact_checks": [
+          {
+            "name": "east branch",
+            "passed": true
+          },
+          {
+            "name": "9 AM",
+            "passed": true
+          },
+          {
+            "name": "west branch",
+            "passed": true
+          },
+          {
+            "name": "11 AM",
+            "passed": true
+          }
+        ],
+        "exact_fallback": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-043",
+        "original": "The match was postponed because heavy rain flooded the field.",
+        "rewritten": "Due to heavy rain, the match was postponed and the field was flooded.",
+        "fact_checks": [
+          {
+            "name": "match",
+            "passed": true
+          },
+          {
+            "name": "postponed",
+            "passed": true
+          },
+          {
+            "name": "heavy rain",
+            "passed": true
+          },
+          {
+            "name": "flooded",
+            "passed": true
+          },
+          {
+            "name": "because/due to",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-044",
+        "original": "A broken pump caused the basement to flood.",
+        "rewritten": "A malfunctioning pump led to the flooding of the basement.",
+        "fact_checks": [
+          {
+            "name": "pump",
+            "passed": true
+          },
+          {
+            "name": "basement",
+            "passed": true
+          },
+          {
+            "name": "flood",
+            "passed": true
+          },
+          {
+            "name": "caused/due to/because",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-045",
+        "original": "The bakery closed early because its oven failed.",
+        "rewritten": "The bakery closed early due to the failure of its oven.",
+        "fact_checks": [
+          {
+            "name": "bakery",
+            "passed": true
+          },
+          {
+            "name": "closed early",
+            "passed": true
+          },
+          {
+            "name": "oven",
+            "passed": true
+          },
+          {
+            "name": "failed/broke",
+            "passed": false
+          },
+          {
+            "name": "because/due to",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-046",
+        "original": "The server overheated because its cooling fan stopped working.",
+        "rewritten": "The cooling fan of the server malfunctioned, causing it to overheat.",
+        "fact_checks": [
+          {
+            "name": "server",
+            "passed": true
+          },
+          {
+            "name": "overheated",
+            "passed": false
+          },
+          {
+            "name": "cooling fan",
+            "passed": true
+          },
+          {
+            "name": "because/due to",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-047",
+        "original": "The road was blocked by a fallen tree.",
+        "rewritten": "A fallen tree obstructed the road.",
+        "fact_checks": [
+          {
+            "name": "road",
+            "passed": true
+          },
+          {
+            "name": "blocked",
+            "passed": false
+          },
+          {
+            "name": "fallen tree",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-048",
+        "original": "The crop failed because of a prolonged drought.",
+        "rewritten": "Due to a prolonged drought, the crop failed.",
+        "fact_checks": [
+          {
+            "name": "crop",
+            "passed": true
+          },
+          {
+            "name": "failed",
+            "passed": true
+          },
+          {
+            "name": "drought",
+            "passed": true
+          },
+          {
+            "name": "because/due to",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-049",
+        "original": "The flight was diverted because fog reduced visibility.",
+        "rewritten": "Due to reduced visibility caused by fog, the flight was redirected.",
+        "fact_checks": [
+          {
+            "name": "flight",
+            "passed": true
+          },
+          {
+            "name": "diverted",
+            "passed": false
+          },
+          {
+            "name": "fog",
+            "passed": true
+          },
+          {
+            "name": "visibility",
+            "passed": true
+          },
+          {
+            "name": "because/due to",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-050",
+        "original": "If the temperature exceeds 30 degrees, the alarm will sound.",
+        "rewritten": "When the temperature rises above 30 degrees, the alarm will activate.",
+        "fact_checks": [
+          {
+            "name": "temperature",
+            "passed": true
+          },
+          {
+            "name": "30 degrees",
+            "passed": true
+          },
+          {
+            "name": "alarm",
+            "passed": true
+          },
+          {
+            "name": "if/when",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-051",
+        "original": "Customers receive a refund only if they return the item within 14 days.",
+        "rewritten": "Customers can receive a refund if they return the item within 14 days.",
+        "fact_checks": [
+          {
+            "name": "refund",
+            "passed": true
+          },
+          {
+            "name": "return",
+            "passed": true
+          },
+          {
+            "name": "14 days",
+            "passed": true
+          },
+          {
+            "name": "only if/only when",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-052",
+        "original": "Unless the permit arrives by Friday, construction will be delayed.",
+        "rewritten": "If the permit does not arrive by Friday, construction will be delayed.",
+        "fact_checks": [
+          {
+            "name": "permit",
+            "passed": true
+          },
+          {
+            "name": "Friday",
+            "passed": true
+          },
+          {
+            "name": "construction",
+            "passed": true
+          },
+          {
+            "name": "delayed",
+            "passed": true
+          },
+          {
+            "name": "unless/if",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-053",
+        "original": "If the battery is empty, the sensor stops recording.",
+        "rewritten": "When the battery is depleted, the sensor ceases to function.",
+        "fact_checks": [
+          {
+            "name": "battery",
+            "passed": true
+          },
+          {
+            "name": "empty/depleted",
+            "passed": true
+          },
+          {
+            "name": "sensor",
+            "passed": true
+          },
+          {
+            "name": "recording",
+            "passed": false
+          },
+          {
+            "name": "if/when",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-054",
+        "original": "The discount applies only to orders exceeding $100.",
+        "rewritten": "Discounts are applied exclusively to orders that exceed $100.",
+        "fact_checks": [
+          {
+            "name": "discount",
+            "passed": true
+          },
+          {
+            "name": "orders",
+            "passed": true
+          },
+          {
+            "name": "100",
+            "passed": true
+          },
+          {
+            "name": "only",
+            "passed": false
+          },
+          {
+            "name": "exceeding/over/above/more than",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-055",
+        "original": "If the road closes, buses will use the northern route.",
+        "rewritten": "If the road closes, buses will switch to the northern route.",
+        "fact_checks": [
+          {
+            "name": "road",
+            "passed": true
+          },
+          {
+            "name": "closes/closed",
+            "passed": true
+          },
+          {
+            "name": "buses",
+            "passed": true
+          },
+          {
+            "name": "northern route",
+            "passed": true
+          },
+          {
+            "name": "if/when",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-056",
+        "original": "The event will move indoors if it rains.",
+        "rewritten": "If it rains, the event will be moved indoors.",
+        "fact_checks": [
+          {
+            "name": "event",
+            "passed": true
+          },
+          {
+            "name": "indoors",
+            "passed": true
+          },
+          {
+            "name": "rain",
+            "passed": true
+          },
+          {
+            "name": "if/in case",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-057",
+        "original": "The researchers estimate that the lake contains approximately 500 fish.",
+        "rewritten": "The lake is estimated to contain approximately 500 fish.",
+        "fact_checks": [
+          {
+            "name": "researchers",
+            "passed": false
+          },
+          {
+            "name": "lake",
+            "passed": true
+          },
+          {
+            "name": "500",
+            "passed": true
+          },
+          {
+            "name": "fish",
+            "passed": true
+          },
+          {
+            "name": "approximately/about/roughly/estimate",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-058",
+        "original": "The engineer suspects that a loose cable caused the outage.",
+        "rewritten": "An engineer suspects that a loose cable led to the outage.",
+        "fact_checks": [
+          {
+            "name": "engineer",
+            "passed": true
+          },
+          {
+            "name": "loose cable",
+            "passed": true
+          },
+          {
+            "name": "outage",
+            "passed": true
+          },
+          {
+            "name": "suspects/believes/may",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-059",
+        "original": "The forecast suggests snow may arrive on Thursday.",
+        "rewritten": "The forecast indicates a possibility of snow falling on Thursday.",
+        "fact_checks": [
+          {
+            "name": "forecast",
+            "passed": true
+          },
+          {
+            "name": "snow",
+            "passed": true
+          },
+          {
+            "name": "Thursday",
+            "passed": true
+          },
+          {
+            "name": "may/might/could/possible",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-060",
+        "original": "The treatment may reduce symptoms in some patients.",
+        "rewritten": "Some patients may experience a reduction in symptoms as a result of the treatment.",
+        "fact_checks": [
+          {
+            "name": "treatment",
+            "passed": true
+          },
+          {
+            "name": "symptoms",
+            "passed": true
+          },
+          {
+            "name": "some patients",
+            "passed": true
+          },
+          {
+            "name": "may/might/could",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-061",
+        "original": "The shipment is expected to arrive around noon.",
+        "rewritten": "Around noon, the shipment is anticipated to reach its destination.",
+        "fact_checks": [
+          {
+            "name": "shipment",
+            "passed": true
+          },
+          {
+            "name": "noon",
+            "passed": true
+          },
+          {
+            "name": "expected/anticipated",
+            "passed": true
+          },
+          {
+            "name": "around/about/approximately",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-062",
+        "original": "The survey indicates that roughly 40 percent of residents cycle to work.",
+        "rewritten": "A survey reveals that approximately 40 percent of residents cycle to work.",
+        "fact_checks": [
+          {
+            "name": "survey",
+            "passed": true
+          },
+          {
+            "name": "40 percent/40%",
+            "passed": true
+          },
+          {
+            "name": "residents",
+            "passed": true
+          },
+          {
+            "name": "cycle/bike",
+            "passed": true
+          },
+          {
+            "name": "roughly/about/approximately",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-063",
+        "original": "The cause of the equipment failure remains unknown.",
+        "rewritten": "The cause of the equipment failure remains unexplained.",
+        "fact_checks": [
+          {
+            "name": "equipment",
+            "passed": true
+          },
+          {
+            "name": "failure",
+            "passed": true
+          },
+          {
+            "name": "unknown/not known/unclear",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-064",
+        "original": "The clinic opened in June. It serves children on Mondays and adults on Thursdays.",
+        "rewritten": "In June, the clinic provides services to children on Mondays and to adults on Thursdays.",
+        "fact_checks": [
+          {
+            "name": "clinic",
+            "passed": true
+          },
+          {
+            "name": "June",
+            "passed": true
+          },
+          {
+            "name": "children",
+            "passed": true
+          },
+          {
+            "name": "Monday",
+            "passed": true
+          },
+          {
+            "name": "adults",
+            "passed": true
+          },
+          {
+            "name": "Thursday",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-065",
+        "original": "The town repaired its bridge in March. The work cost $60,000 and lasted four weeks.",
+        "rewritten": "In March, the town repaired its bridge, which cost $60,000 and lasted four weeks.",
+        "fact_checks": [
+          {
+            "name": "bridge",
+            "passed": true
+          },
+          {
+            "name": "March",
+            "passed": true
+          },
+          {
+            "name": "60000",
+            "passed": true
+          },
+          {
+            "name": "four weeks/4 weeks",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-066",
+        "original": "A storm damaged the roof of the school. Classes moved to the library for two days.",
+        "rewritten": "A storm damaged the roof of the school, necessitating the relocation of classes to the library for two days.",
+        "fact_checks": [
+          {
+            "name": "storm",
+            "passed": true
+          },
+          {
+            "name": "roof",
+            "passed": true
+          },
+          {
+            "name": "school",
+            "passed": true
+          },
+          {
+            "name": "classes",
+            "passed": true
+          },
+          {
+            "name": "library",
+            "passed": true
+          },
+          {
+            "name": "two days/2 days",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-067",
+        "original": "The team collected 90 samples in April. Ten were discarded because their labels were missing.",
+        "rewritten": "In April, the team collected 90 samples, but ten were discarded due to missing labels.",
+        "fact_checks": [
+          {
+            "name": "90",
+            "passed": true
+          },
+          {
+            "name": "samples",
+            "passed": true
+          },
+          {
+            "name": "April",
+            "passed": true
+          },
+          {
+            "name": "ten/10",
+            "passed": true
+          },
+          {
+            "name": "discarded",
+            "passed": true
+          },
+          {
+            "name": "labels",
+            "passed": true
+          },
+          {
+            "name": "missing",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-068",
+        "original": "The store opens at 10 AM on weekdays. On Sundays it remains closed.",
+        "rewritten": "On weekdays, the store opens at 10 AM. However, on Sundays, the store remains closed.",
+        "fact_checks": [
+          {
+            "name": "store",
+            "passed": true
+          },
+          {
+            "name": "10 AM",
+            "passed": true
+          },
+          {
+            "name": "weekdays",
+            "passed": true
+          },
+          {
+            "name": "Sunday",
+            "passed": true
+          },
+          {
+            "name": "closed",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-069",
+        "original": "The bus left Boston at noon. It reached Hartford at 3 PM after a brief stop.",
+        "rewritten": "At noon, the bus departed from Boston. Shortly thereafter, it arrived in Hartford at 3 PM, having made a brief stop along the way.",
+        "fact_checks": [
+          {
+            "name": "Boston",
+            "passed": true
+          },
+          {
+            "name": "noon",
+            "passed": true
+          },
+          {
+            "name": "Hartford",
+            "passed": true
+          },
+          {
+            "name": "3 PM",
+            "passed": true
+          },
+          {
+            "name": "stop",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-070",
+        "original": "The council approved a park renovation in February. Construction begins in August and will take six months.",
+        "rewritten": "In February, the council approved a park renovation. Construction commenced in August and was completed by December.",
+        "fact_checks": [
+          {
+            "name": "council",
+            "passed": true
+          },
+          {
+            "name": "park renovation",
+            "passed": true
+          },
+          {
+            "name": "February",
+            "passed": true
+          },
+          {
+            "name": "August",
+            "passed": true
+          },
+          {
+            "name": "six months/6 months",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      }
+    ]
+  }
+}
