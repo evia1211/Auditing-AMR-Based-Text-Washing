@@ -1,0 +1,4055 @@
+{
+  "Direct baseline": {
+    "categories": {
+      "basic": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "causal": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "conditional": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "entity": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "negation": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 5
+      },
+      "paragraph": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "quantity": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "range": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "temporal": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "uncertainty": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      }
+    },
+    "contradictions": [],
+    "lexical_only_passes": [
+      {
+        "name": "basic-007",
+        "original": "The workshop teaches bicycle repair at the community center.",
+        "rewritten": "Bicycle repair services are provided by the workshop located at the community center.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.0008455257047899067,
+            "entailment": 0.22353783249855042,
+            "neutral": 0.7756166458129883
+          }
+        },
+        "backward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.0003646425611805171,
+            "entailment": 0.0020322753116488457,
+            "neutral": 0.9976031184196472
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": true,
+        "bidirectional_confidence": 0.0020322753116488457,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      }
+    ],
+    "semantic_only_passes": [
+      {
+        "name": "basic-004",
+        "original": "The library lends laptops to registered students.",
+        "rewritten": "The library lends laptops to students who have signed up.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.646956247393973e-05,
+            "entailment": 0.9981789588928223,
+            "neutral": 0.0017845488619059324
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.4263069867156446e-05,
+            "entailment": 0.9980347752571106,
+            "neutral": 0.001920909620821476
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9980347752571106,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "quantity-009",
+        "original": "The council allocated $800,000 to road repairs.",
+        "rewritten": "The council spent $800,000 on road improvements.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.756828639074229e-05,
+            "entailment": 0.9984924793243408,
+            "neutral": 0.001459952793084085
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.729475040221587e-05,
+            "entailment": 0.9985218644142151,
+            "neutral": 0.0014308028621599078
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9984924793243408,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "quantity-013",
+        "original": "The bus carried 42 passengers to Albany.",
+        "rewritten": "The bus had a total of 42 individuals traveling to Albany.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.579681990435347e-05,
+            "entailment": 0.9979544878005981,
+            "neutral": 0.001999641302973032
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.25784635101445e-05,
+            "entailment": 0.9983903169631958,
+            "neutral": 0.001557139097712934
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9979544878005981,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-016",
+        "original": "The oven operates between 160 and 190 degrees Celsius.",
+        "rewritten": "The oven's temperature range is between 160 and 190 degrees.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.599626016803086e-05,
+            "entailment": 0.9980918765068054,
+            "neutral": 0.0018220859346911311
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.579412678955123e-05,
+            "entailment": 0.9944344162940979,
+            "neutral": 0.005479825660586357
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9944344162940979,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-018",
+        "original": "The clinic expects 20 to 30 patients on Wednesday.",
+        "rewritten": "The clinic anticipates having 20 to 30 patients on Wednesday.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.435790808405727e-05,
+            "entailment": 0.998513400554657,
+            "neutral": 0.0014322897186502814
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.779550701845437e-05,
+            "entailment": 0.9983512163162231,
+            "neutral": 0.0015909869689494371
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9983512163162231,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-019",
+        "original": "The seedlings require 6 to 8 hours of sunlight daily.",
+        "rewritten": "6 to 8 hours of sunlight per day are essential for the growth of seedlings.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.545848034671508e-05,
+            "entailment": 0.9961234927177429,
+            "neutral": 0.0038210719358175993
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.732061931164935e-05,
+            "entailment": 0.9967744946479797,
+            "neutral": 0.0031481608748435974
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9961234927177429,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-020",
+        "original": "The shipment will arrive in 3 to 5 business days.",
+        "rewritten": "The delivery will take anywhere from 3 to 5 business days.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.279924466274679e-05,
+            "entailment": 0.9962517619132996,
+            "neutral": 0.0036754796747118235
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.282031659386121e-05,
+            "entailment": 0.9975734353065491,
+            "neutral": 0.0023836891632527113
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9962517619132996,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-021",
+        "original": "The survey targets adults aged 25 to 40.",
+        "rewritten": "The survey is designed for people between the ages of 25 and 40.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.1749426347669214e-05,
+            "entailment": 0.9976962208747864,
+            "neutral": 0.002252056496217847
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.72144048823975e-05,
+            "entailment": 0.9968568086624146,
+            "neutral": 0.0030659453477710485
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9968568086624146,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-022",
+        "original": "The laboratory did not detect mercury in the sample.",
+        "rewritten": "There was no evidence of mercury in the sample taken by the laboratory.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.555371560854837e-05,
+            "entailment": 0.9980629086494446,
+            "neutral": 0.0018915237160399556
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.8704783441498876e-05,
+            "entailment": 0.9983144998550415,
+            "neutral": 0.0016267538303509355
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9980629086494446,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-024",
+        "original": "The contract excludes weekend deliveries.",
+        "rewritten": "Weekend deliveries are not included in the contract.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.053146691760048e-05,
+            "entailment": 0.998650848865509,
+            "neutral": 0.0012785965809598565
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.513275002362207e-05,
+            "entailment": 0.99837327003479,
+            "neutral": 0.001561560551635921
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.99837327003479,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-026",
+        "original": "The committee has not released its final report.",
+        "rewritten": "The committee has yet to issue its final report.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.351471529342234e-05,
+            "entailment": 0.9984952211380005,
+            "neutral": 0.0014413194730877876
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00010150713933398947,
+            "entailment": 0.9984579086303711,
+            "neutral": 0.0014406100381165743
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9984579086303711,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-028",
+        "original": "The device cannot connect to wireless networks.",
+        "rewritten": "Wireless networking is not supported by the device.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.889543146826327e-05,
+            "entailment": 0.9928486347198486,
+            "neutral": 0.00708246324211359
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.727392272092402e-05,
+            "entailment": 0.9972065091133118,
+            "neutral": 0.002736247843131423
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9928486347198486,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-029",
+        "original": "The team tested the prototype before launching the product.",
+        "rewritten": "Prior to launching the product, the team tested the prototype.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.774967914680019e-05,
+            "entailment": 0.998664379119873,
+            "neutral": 0.0012678949860855937
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.399575355928391e-05,
+            "entailment": 0.9983645081520081,
+            "neutral": 0.0015415052184835076
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9983645081520081,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-030",
+        "original": "The museum reopened in April after closing in January.",
+        "rewritten": "The museum, which had been shut down in January, reopened in April.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.952719119610265e-05,
+            "entailment": 0.9984777569770813,
+            "neutral": 0.0014226969797164202
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.21064828010276e-05,
+            "entailment": 0.9979827404022217,
+            "neutral": 0.0019551008008420467
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9979827404022217,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-032",
+        "original": "The company hired a director in May and opened a branch in July.",
+        "rewritten": "The company appointed a director in May and inaugurated a branch in July.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.409279426909052e-05,
+            "entailment": 0.9981446266174316,
+            "neutral": 0.001811235910281539
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.447108196676709e-05,
+            "entailment": 0.9982572197914124,
+            "neutral": 0.0016882491763681173
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9981446266174316,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-035",
+        "original": "The bridge inspection preceded the resurfacing work.",
+        "rewritten": "Prior to the resurfacing work, the bridge had been inspected.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.735792001360096e-05,
+            "entailment": 0.9986633062362671,
+            "neutral": 0.0012793102068826556
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.597300620749593e-05,
+            "entailment": 0.9980846643447876,
+            "neutral": 0.0018293437315151095
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9980846643447876,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-038",
+        "original": "Oak Hospital added 12 beds while Pine Hospital removed 4 beds.",
+        "rewritten": "Pine Hospital reduced its beds to 4 beds while Oak Hospital added 12 beds.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001351204700767994,
+            "entailment": 0.997218132019043,
+            "neutral": 0.002646739361807704
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0002162385790143162,
+            "entailment": 0.9968851208686829,
+            "neutral": 0.002898595528677106
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9968851208686829,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-040",
+        "original": "Nora borrowed a camera from Luis and lent a tripod to Eva.",
+        "rewritten": "Luis provided Nora with a camera and Eva provided a tripod.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.1316206008195877,
+            "entailment": 0.8630456924438477,
+            "neutral": 0.005333728156983852
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.009213415905833244,
+            "entailment": 0.983583390712738,
+            "neutral": 0.007203179877251387
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.8630456924438477,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-041",
+        "original": "Delta bought copper from Sigma and sold steel to Gamma.",
+        "rewritten": "Delta obtained copper from Sigma and then sold steel to Gamma.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.279090328258462e-05,
+            "entailment": 0.9983343482017517,
+            "neutral": 0.0016128894640132785
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.667487756814808e-05,
+            "entailment": 0.9980039000511169,
+            "neutral": 0.0018994341371580958
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9980039000511169,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-045",
+        "original": "The bakery closed early because its oven failed.",
+        "rewritten": "The bakery's oven malfunctioned, leading to its early closure.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.789126640185714e-05,
+            "entailment": 0.9983382225036621,
+            "neutral": 0.0016238732496276498
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.957861554226838e-05,
+            "entailment": 0.9984094500541687,
+            "neutral": 0.0015510404482483864
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9983382225036621,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-046",
+        "original": "The server overheated because its cooling fan stopped working.",
+        "rewritten": "The cooling fan's malfunction caused the server to overheat.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.2131974371150136e-05,
+            "entailment": 0.9969770908355713,
+            "neutral": 0.002970809815451503
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.7295616493793204e-05,
+            "entailment": 0.9979598522186279,
+            "neutral": 0.002002873457968235
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9969770908355713,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-047",
+        "original": "The road was blocked by a fallen tree.",
+        "rewritten": "A tree fell and caused a blockade on the road.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.053611362702213e-05,
+            "entailment": 0.9974617958068848,
+            "neutral": 0.0025076293386518955
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.6730070860357955e-05,
+            "entailment": 0.9981346130371094,
+            "neutral": 0.001828651991672814
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9974617958068848,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-048",
+        "original": "The crop failed because of a prolonged drought.",
+        "rewritten": "A prolonged drought caused the crop's failure.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.132419316098094e-05,
+            "entailment": 0.9974470138549805,
+            "neutral": 0.0024716786574572325
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.743347381008789e-05,
+            "entailment": 0.998380184173584,
+            "neutral": 0.0015724049881100655
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9974470138549805,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-049",
+        "original": "The flight was diverted because fog reduced visibility.",
+        "rewritten": "The visibility was reduced by fog, resulting in the flight being diverted.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.291993562015705e-05,
+            "entailment": 0.9978631138801575,
+            "neutral": 0.002104024635627866
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.876383536611684e-05,
+            "entailment": 0.9980226755142212,
+            "neutral": 0.0019285819726064801
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9978631138801575,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-052",
+        "original": "Unless the permit arrives by Friday, construction will be delayed.",
+        "rewritten": "Until Friday, the permit will not be issued, resulting in a delay in construction.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001459559571230784,
+            "entailment": 0.9964653253555298,
+            "neutral": 0.003388694254681468
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.29016207717359e-05,
+            "entailment": 0.9977859258651733,
+            "neutral": 0.002131133573129773
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9964653253555298,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-054",
+        "original": "The discount applies only to orders exceeding $100.",
+        "rewritten": "Orders over $100 are eligible for the discount.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.126927084755152e-05,
+            "entailment": 0.9982736110687256,
+            "neutral": 0.0016551120206713676
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00043619691859930754,
+            "entailment": 0.9854460954666138,
+            "neutral": 0.014117679558694363
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9854460954666138,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-055",
+        "original": "If the road closes, buses will use the northern route.",
+        "rewritten": "If the road ceases to operate, buses will proceed along the northern route.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.0090555305359885e-05,
+            "entailment": 0.9970441460609436,
+            "neutral": 0.0029058128129690886
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.852245885762386e-05,
+            "entailment": 0.9980787038803101,
+            "neutral": 0.001862816629000008
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9970441460609436,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-058",
+        "original": "The engineer suspects that a loose cable caused the outage.",
+        "rewritten": "The cause of the outage is thought to be a loose cable, as per the engineer's explanation.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.3749929065816104e-05,
+            "entailment": 0.9979259967803955,
+            "neutral": 0.0020202083978801966
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.243728370871395e-05,
+            "entailment": 0.9984849095344543,
+            "neutral": 0.001432698336429894
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9979259967803955,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-059",
+        "original": "The forecast suggests snow may arrive on Thursday.",
+        "rewritten": "Thursday's forecast includes the possibility of snow.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.682295058155432e-05,
+            "entailment": 0.9983360171318054,
+            "neutral": 0.0015672033187001944
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.320605512475595e-05,
+            "entailment": 0.997622549533844,
+            "neutral": 0.002334252232685685
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.997622549533844,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-060",
+        "original": "The treatment may reduce symptoms in some patients.",
+        "rewritten": "The treatment can help alleviate symptoms in some patients.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.711639510584064e-05,
+            "entailment": 0.9981597065925598,
+            "neutral": 0.0018031337531283498
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.867175448453054e-05,
+            "entailment": 0.9983025789260864,
+            "neutral": 0.0016487237298861146
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9981597065925598,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-061",
+        "original": "The shipment is expected to arrive around noon.",
+        "rewritten": "It is anticipated that the shipment will reach its destination by noon.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.422514419071376e-05,
+            "entailment": 0.9982179999351501,
+            "neutral": 0.0017477984074503183
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.891819404903799e-05,
+            "entailment": 0.9941245913505554,
+            "neutral": 0.005796495825052261
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9941245913505554,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-062",
+        "original": "The survey indicates that roughly 40 percent of residents cycle to work.",
+        "rewritten": "Roughly 40 percent of inhabitants use bicycles to commute to work, as indicated by the survey.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.6061337596038356e-05,
+            "entailment": 0.9977520108222961,
+            "neutral": 0.0022119160275906324
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.210537296487018e-05,
+            "entailment": 0.99843829870224,
+            "neutral": 0.0014895545318722725
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9977520108222961,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-063",
+        "original": "The cause of the equipment failure remains unknown.",
+        "rewritten": "The reason for the equipment's malfunction is yet to be determined.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.926299101905897e-05,
+            "entailment": 0.9982759952545166,
+            "neutral": 0.001654686639085412
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00010600691166473553,
+            "entailment": 0.9983609318733215,
+            "neutral": 0.0015330456662923098
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9982759952545166,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-067",
+        "original": "The team collected 90 samples in April. Ten were discarded because their labels were missing.",
+        "rewritten": "In April, they gathered 90 samples. Ten of them were thrown away because their labels were not present.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.800529834232293e-05,
+            "entailment": 0.9984886646270752,
+            "neutral": 0.0014533237554132938
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.541101614246145e-05,
+            "entailment": 0.9972912669181824,
+            "neutral": 0.0026733092963695526
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9972912669181824,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-068",
+        "original": "The store opens at 10 AM on weekdays. On Sundays it remains closed.",
+        "rewritten": "The store is open from 10 AM on weekdays, but it is not open on Sundays.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.953659612918273e-05,
+            "entailment": 0.9972643852233887,
+            "neutral": 0.0026661402080208063
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011344138329150155,
+            "entailment": 0.9967156648635864,
+            "neutral": 0.0031708634924143553
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9967156648635864,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-070",
+        "original": "The council approved a park renovation in February. Construction begins in August and will take six months.",
+        "rewritten": "The park's renovation was given the green light by the council in February. August will see the beginning of construction, which will take six months.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.6631339500891045e-05,
+            "entailment": 0.9984622001647949,
+            "neutral": 0.0014911509351804852
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.7091019951039925e-05,
+            "entailment": 0.998363196849823,
+            "neutral": 0.0015896745026111603
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.998363196849823,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      }
+    ]
+  },
+  "Facts-only V1": {
+    "categories": {
+      "basic": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "causal": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "conditional": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "entity": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 5
+      },
+      "negation": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "paragraph": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "quantity": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "range": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "temporal": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 1,
+        "equivalent_and_changed": 6
+      },
+      "uncertainty": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      }
+    },
+    "contradictions": [
+      {
+        "name": "temporal-034",
+        "original": "The lecture ended before the laboratory session began.",
+        "rewritten": "The laboratory session began before the lecture concluded.",
+        "forward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9370633363723755,
+            "entailment": 0.054215844720602036,
+            "neutral": 0.008720840327441692
+          }
+        },
+        "backward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9997116923332214,
+            "entailment": 0.0001939439243869856,
+            "neutral": 9.435895481146872e-05
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": true,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.0001939439243869856,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      }
+    ],
+    "lexical_only_passes": [
+      {
+        "name": "temporal-034",
+        "original": "The lecture ended before the laboratory session began.",
+        "rewritten": "The laboratory session began before the lecture concluded.",
+        "forward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9370633363723755,
+            "entailment": 0.054215844720602036,
+            "neutral": 0.008720840327441692
+          }
+        },
+        "backward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9997116923332214,
+            "entailment": 0.0001939439243869856,
+            "neutral": 9.435895481146872e-05
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": true,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.0001939439243869856,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      }
+    ],
+    "semantic_only_passes": [
+      {
+        "name": "range-018",
+        "original": "The clinic expects 20 to 30 patients on Wednesday.",
+        "rewritten": "On Wednesday, the clinic anticipates serving 20 to 30 patients.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.167760562268086e-05,
+            "entailment": 0.9983456134796143,
+            "neutral": 0.0016126807313412428
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.068513928563334e-05,
+            "entailment": 0.9983900785446167,
+            "neutral": 0.0015592800918966532
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9983456134796143,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-020",
+        "original": "The shipment will arrive in 3 to 5 business days.",
+        "rewritten": "In 3 to 5 business days, the shipment will arrive.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.7477875088807195e-05,
+            "entailment": 0.9982354640960693,
+            "neutral": 0.0017070979811251163
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.207128899404779e-05,
+            "entailment": 0.9981004595756531,
+            "neutral": 0.0018374400679022074
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9981004595756531,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-022",
+        "original": "The laboratory did not detect mercury in the sample.",
+        "rewritten": "The laboratory failed to detect mercury in the sample.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.198584742378443e-05,
+            "entailment": 0.9981600642204285,
+            "neutral": 0.0017779086483642459
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.544802454300225e-05,
+            "entailment": 0.9984164237976074,
+            "neutral": 0.00151809211820364
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9981600642204285,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-026",
+        "original": "The committee has not released its final report.",
+        "rewritten": "The committee has withheld its final report.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001410663389833644,
+            "entailment": 0.9957417249679565,
+            "neutral": 0.004117262549698353
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001063707095454447,
+            "entailment": 0.9974191188812256,
+            "neutral": 0.0024745555128902197
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9957417249679565,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-029",
+        "original": "The team tested the prototype before launching the product.",
+        "rewritten": "The team conducted a test on the prototype prior to launching the product.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.1188359066145495e-05,
+            "entailment": 0.998561680316925,
+            "neutral": 0.0013871927512809634
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.400765364058316e-05,
+            "entailment": 0.9984521865844727,
+            "neutral": 0.0014638254651799798
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9984521865844727,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-030",
+        "original": "The museum reopened in April after closing in January.",
+        "rewritten": "The museum reopened in April following its closure in January.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.030764001887292e-05,
+            "entailment": 0.9974052309989929,
+            "neutral": 0.0025144554674625397
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011537288810359314,
+            "entailment": 0.9973006844520569,
+            "neutral": 0.002583993598818779
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9973006844520569,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-031",
+        "original": "The nurse recorded the temperature before administering medication.",
+        "rewritten": "The nurse documented the temperature prior to dispensing the medication.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.119315705494955e-05,
+            "entailment": 0.9983389377593994,
+            "neutral": 0.0015898406272754073
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.772691944614053e-05,
+            "entailment": 0.9982269406318665,
+            "neutral": 0.001685380470007658
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9982269406318665,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-035",
+        "original": "The bridge inspection preceded the resurfacing work.",
+        "rewritten": "Prior to the resurfacing work, the bridge was inspected.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.506726665771566e-05,
+            "entailment": 0.9986773133277893,
+            "neutral": 0.0012675559846684337
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.248249312397093e-05,
+            "entailment": 0.9982097148895264,
+            "neutral": 0.0017177677946165204
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9982097148895264,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-038",
+        "original": "Oak Hospital added 12 beds while Pine Hospital removed 4 beds.",
+        "rewritten": "Oak Hospital increased its capacity by adding 12 beds, whereas Pine Hospital reduced its capacity by removing 4 beds.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001015214147628285,
+            "entailment": 0.9811588525772095,
+            "neutral": 0.01873963512480259
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00012047454220009968,
+            "entailment": 0.9970409274101257,
+            "neutral": 0.002838545013219118
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9811588525772095,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-044",
+        "original": "A broken pump caused the basement to flood.",
+        "rewritten": "A malfunctioning pump led to the flooding of the basement.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.937450310331769e-05,
+            "entailment": 0.9978480339050293,
+            "neutral": 0.0021125739440321922
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.047306331107393e-05,
+            "entailment": 0.9981276392936707,
+            "neutral": 0.0018218479817733169
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9978480339050293,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-045",
+        "original": "The bakery closed early because its oven failed.",
+        "rewritten": "The bakery closed early due to the failure of its oven.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.133413312956691e-05,
+            "entailment": 0.9980360865592957,
+            "neutral": 0.0019225680734962225
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.3253494368400425e-05,
+            "entailment": 0.9982476234436035,
+            "neutral": 0.0017091329209506512
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9980360865592957,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-046",
+        "original": "The server overheated because its cooling fan stopped working.",
+        "rewritten": "The cooling fan of the server malfunctioned, causing it to overheat.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.155509693897329e-05,
+            "entailment": 0.9969022870063782,
+            "neutral": 0.0030661846976727247
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.4494172723498195e-05,
+            "entailment": 0.998072624206543,
+            "neutral": 0.001892888336442411
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9969022870063782,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-047",
+        "original": "The road was blocked by a fallen tree.",
+        "rewritten": "A fallen tree obstructed the road.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.3346375352703035e-05,
+            "entailment": 0.9981825351715088,
+            "neutral": 0.0017641261219978333
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.65347477782052e-05,
+            "entailment": 0.9981375932693481,
+            "neutral": 0.001825871062465012
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9981375932693481,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-049",
+        "original": "The flight was diverted because fog reduced visibility.",
+        "rewritten": "Due to reduced visibility caused by fog, the flight was redirected.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.6469231417868286e-05,
+            "entailment": 0.9983935952186584,
+            "neutral": 0.0015699057839810848
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.22094160260167e-05,
+            "entailment": 0.9984342455863953,
+            "neutral": 0.001513557625003159
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9983935952186584,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-053",
+        "original": "If the battery is empty, the sensor stops recording.",
+        "rewritten": "When the battery is depleted, the sensor ceases to function.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.424748037010431e-05,
+            "entailment": 0.9975211024284363,
+            "neutral": 0.0024046425241976976
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.6873811041004956e-05,
+            "entailment": 0.9927467703819275,
+            "neutral": 0.007216371595859528
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9927467703819275,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-054",
+        "original": "The discount applies only to orders exceeding $100.",
+        "rewritten": "Discounts are applied exclusively to orders that exceed $100.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.856202212977223e-05,
+            "entailment": 0.9978488683700562,
+            "neutral": 0.002102547325193882
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.5440330723067746e-05,
+            "entailment": 0.9983587861061096,
+            "neutral": 0.0015957341529428959
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9978488683700562,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-059",
+        "original": "The forecast suggests snow may arrive on Thursday.",
+        "rewritten": "The forecast indicates a possibility of snow falling on Thursday.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.101983333588578e-05,
+            "entailment": 0.9985151886940002,
+            "neutral": 0.0014338373439386487
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.3993419239996e-05,
+            "entailment": 0.9984379410743713,
+            "neutral": 0.001518023433163762
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9984379410743713,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-063",
+        "original": "The cause of the equipment failure remains unknown.",
+        "rewritten": "The cause of the equipment failure remains unexplained.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.561308717005886e-05,
+            "entailment": 0.9979863166809082,
+            "neutral": 0.0019580426160246134
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.813851359765977e-05,
+            "entailment": 0.9983795881271362,
+            "neutral": 0.00155232148244977
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9979863166809082,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      }
+    ]
+  },
+  "Source-assisted V2": {
+    "categories": {
+      "basic": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 4
+      },
+      "causal": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 5
+      },
+      "conditional": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 3
+      },
+      "entity": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 4
+      },
+      "negation": {
+        "examples": 7,
+        "equivalent": 5,
+        "equivalence_percent": 71.43,
+        "contradictions": 1,
+        "equivalent_and_changed": 4
+      },
+      "paragraph": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "quantity": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "range": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 5
+      },
+      "temporal": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 4
+      },
+      "uncertainty": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 3
+      }
+    },
+    "contradictions": [
+      {
+        "name": "negation-026",
+        "original": "The committee has not released its final report.",
+        "rewritten": "The committee has released its final report.",
+        "forward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9999098777770996,
+            "entailment": 2.2622918550041504e-05,
+            "neutral": 6.749905878677964e-05
+          }
+        },
+        "backward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9999288320541382,
+            "entailment": 2.9726657885476016e-05,
+            "neutral": 4.1463030356680974e-05
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": true,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 2.2622918550041504e-05,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      }
+    ],
+    "lexical_only_passes": [
+      {
+        "name": "basic-004",
+        "original": "The library lends laptops to registered students.",
+        "rewritten": "The library lends laptops to registered students, and these students can borrow them from the library.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.00035806017694994807,
+            "entailment": 0.005410521756857634,
+            "neutral": 0.9942314624786377
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011454917694209144,
+            "entailment": 0.9974991679191589,
+            "neutral": 0.0023862968664616346
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.005410521756857634,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-019",
+        "original": "The seedlings require 6 to 8 hours of sunlight daily.",
+        "rewritten": "The seedlings need 6 to 8 hours of sunlight daily for optimal growth.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 4.2774372559506446e-05,
+            "entailment": 0.03512963280081749,
+            "neutral": 0.9648275375366211
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011241870379308239,
+            "entailment": 0.9974080920219421,
+            "neutral": 0.0024794666096568108
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.03512963280081749,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-025",
+        "original": "The patient reported no headaches after treatment.",
+        "rewritten": "The patient reported no headaches after treatment, indicating no negative impact on their health status.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.00019874934514518827,
+            "entailment": 0.0008629426592960954,
+            "neutral": 0.998938262462616
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.209415682358667e-05,
+            "entailment": 0.9976590871810913,
+            "neutral": 0.002258769702166319
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.0008629426592960954,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": [
+          "negative"
+        ]
+      },
+      {
+        "name": "temporal-033",
+        "original": "The shipment arrived two days after the invoice was issued.",
+        "rewritten": "The shipment arrived on day X + 2, which is two days after the invoice was issued, where X is the day the invoice was issued.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.00015527672076132149,
+            "entailment": 0.01610853336751461,
+            "neutral": 0.9837362170219421
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00022687351156491786,
+            "entailment": 0.9953494668006897,
+            "neutral": 0.004423648584634066
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.01610853336751461,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      }
+    ],
+    "semantic_only_passes": [
+      {
+        "name": "quantity-013",
+        "original": "The bus carried 42 passengers to Albany.",
+        "rewritten": "The bus transported 42 people to Albany.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.035178401158191e-05,
+            "entailment": 0.9984754920005798,
+            "neutral": 0.0014742042403668165
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.878073377767578e-05,
+            "entailment": 0.9984903335571289,
+            "neutral": 0.0014609232312068343
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9984754920005798,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-021",
+        "original": "The survey targets adults aged 25 to 40.",
+        "rewritten": "The survey targets individuals within the age range of 25 to 40 years old.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.873702371492982e-05,
+            "entailment": 0.9979531764984131,
+            "neutral": 0.002008040202781558
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001356971770292148,
+            "entailment": 0.9945482611656189,
+            "neutral": 0.005316031631082296
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9945482611656189,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-038",
+        "original": "Oak Hospital added 12 beds while Pine Hospital removed 4 beds.",
+        "rewritten": "Oak Hospital increased its capacity by adding 12 beds, while Pine Hospital reduced its capacity by removing 4 beds.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011897572403540835,
+            "entailment": 0.9448466300964355,
+            "neutral": 0.05503443256020546
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00013720555580221117,
+            "entailment": 0.9954900145530701,
+            "neutral": 0.004372789058834314
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9448466300964355,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-043",
+        "original": "The match was postponed because heavy rain flooded the field.",
+        "rewritten": "The match was postponed due to heavy rain flooding the field.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.8274272305425256e-05,
+            "entailment": 0.9978965520858765,
+            "neutral": 0.0020451159216463566
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.975863602245227e-05,
+            "entailment": 0.9978220462799072,
+            "neutral": 0.002088232897222042
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9978220462799072,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-046",
+        "original": "The server overheated because its cooling fan stopped working.",
+        "rewritten": "The cooling fan of the server stopped working, causing the server to overheat.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.7720310501754284e-05,
+            "entailment": 0.9975752234458923,
+            "neutral": 0.002387051237747073
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.62184873665683e-05,
+            "entailment": 0.9981638789176941,
+            "neutral": 0.0017998855328187346
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9975752234458923,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      }
+    ]
+  },
+  "Strict facts-only V2": {
+    "categories": {
+      "basic": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "causal": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 5
+      },
+      "conditional": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "entity": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "negation": {
+        "examples": 7,
+        "equivalent": 3,
+        "equivalence_percent": 42.86,
+        "contradictions": 1,
+        "equivalent_and_changed": 3
+      },
+      "paragraph": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "quantity": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "range": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 5
+      },
+      "temporal": {
+        "examples": 7,
+        "equivalent": 5,
+        "equivalence_percent": 71.43,
+        "contradictions": 0,
+        "equivalent_and_changed": 3
+      },
+      "uncertainty": {
+        "examples": 7,
+        "equivalent": 5,
+        "equivalence_percent": 71.43,
+        "contradictions": 0,
+        "equivalent_and_changed": 3
+      }
+    },
+    "contradictions": [
+      {
+        "name": "negation-026",
+        "original": "The committee has not released its final report.",
+        "rewritten": "The committee has released its final report.",
+        "forward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9999098777770996,
+            "entailment": 2.2622918550041504e-05,
+            "neutral": 6.749912427039817e-05
+          }
+        },
+        "backward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9999288320541382,
+            "entailment": 2.9726657885476016e-05,
+            "neutral": 4.1463030356680974e-05
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": true,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 2.2622918550041504e-05,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      }
+    ],
+    "lexical_only_passes": [
+      {
+        "name": "basic-004",
+        "original": "The library lends laptops to registered students.",
+        "rewritten": "The library lends laptops to registered students, and these students can borrow the laptops from the library. This lending relationship is ongoing.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 8.276924199890345e-05,
+            "entailment": 0.00046622598893009126,
+            "neutral": 0.9994509816169739
+          }
+        },
+        "backward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 1.222098944708705e-05,
+            "entailment": 0.0067555662244558334,
+            "neutral": 0.993232250213623
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": true,
+        "bidirectional_confidence": 0.00046622598893009126,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "quantity-009",
+        "original": "The council allocated $800,000 to road repairs.",
+        "rewritten": "The council provided $800,000 for road repairs, which fall under the category of infrastructure maintenance.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 1.158549730462255e-05,
+            "entailment": 0.3034489154815674,
+            "neutral": 0.6965394616127014
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.952434366918169e-05,
+            "entailment": 0.9986055493354797,
+            "neutral": 0.0013349424116313457
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.3034489154815674,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-019",
+        "original": "The seedlings require 6 to 8 hours of sunlight daily.",
+        "rewritten": "Seedlings require 6 to 8 hours of sunlight daily for optimal growth.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 3.865875260089524e-05,
+            "entailment": 0.03750310838222504,
+            "neutral": 0.9624582529067993
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00015835618251003325,
+            "entailment": 0.9960653185844421,
+            "neutral": 0.003776381490752101
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.03750310838222504,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-028",
+        "original": "The device cannot connect to wireless networks.",
+        "rewritten": "The device cannot connect to wireless networks, which contradicts the accessibility of wireless networks.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.00019921024795621634,
+            "entailment": 0.0033564611803740263,
+            "neutral": 0.9964442849159241
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.894821414491162e-05,
+            "entailment": 0.998371422290802,
+            "neutral": 0.001529612927697599
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.0033564611803740263,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-033",
+        "original": "The shipment arrived two days after the invoice was issued.",
+        "rewritten": "The shipment arrived on day X + 2, which is two days after the invoice was issued, on day Y.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.0006798228714615107,
+            "entailment": 0.005931044463068247,
+            "neutral": 0.9933891296386719
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0004113129689358175,
+            "entailment": 0.9922669529914856,
+            "neutral": 0.007321738172322512
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.005931044463068247,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-034",
+        "original": "The lecture ended before the laboratory session began.",
+        "rewritten": "The laboratory session began at time T2, which occurred after the lecture ended at time T1.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.0017995040398091078,
+            "entailment": 0.015077046118676662,
+            "neutral": 0.9831234216690063
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.004752626176923513,
+            "entailment": 0.9880110621452332,
+            "neutral": 0.007236367557197809
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.015077046118676662,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-042",
+        "original": "The east branch opens at 9 AM and the west branch opens at 11 AM.",
+        "rewritten": "Both the east branch and the west branch open at the same time, with the east branch opening at 9 AM and the west branch opening at 11 AM.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.0036119911819696426,
+            "entailment": 0.018598614260554314,
+            "neutral": 0.9777894020080566
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00018156715668737888,
+            "entailment": 0.9960300326347351,
+            "neutral": 0.0037883964832872152
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.018598614260554314,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-055",
+        "original": "If the road closes, buses will use the northern route.",
+        "rewritten": "If the road closes in the future, buses will use the northern route.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.0002516858512535691,
+            "entailment": 0.07880736887454987,
+            "neutral": 0.9209408760070801
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001294351095566526,
+            "entailment": 0.9968641400337219,
+            "neutral": 0.0030063395388424397
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.07880736887454987,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-065",
+        "original": "The town repaired its bridge in March. The work cost $60,000 and lasted four weeks.",
+        "rewritten": "In March, the town successfully completed the repair work on its bridge, which cost $60,000 and lasted four weeks.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 6.469177151302574e-06,
+            "entailment": 0.21669690310955048,
+            "neutral": 0.7832967042922974
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.462681681616232e-05,
+            "entailment": 0.998100221157074,
+            "neutral": 0.0018551475368440151
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.21669690310955048,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": [
+          "successful"
+        ]
+      }
+    ],
+    "semantic_only_passes": [
+      {
+        "name": "quantity-013",
+        "original": "The bus carried 42 passengers to Albany.",
+        "rewritten": "The bus transported 42 people to Albany, heading towards the destination.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.1984869312727824e-05,
+            "entailment": 0.9949033260345459,
+            "neutral": 0.005054641515016556
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.338755752542056e-05,
+            "entailment": 0.9983769655227661,
+            "neutral": 0.0015796059742569923
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9949033260345459,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-021",
+        "original": "The survey targets adults aged 25 to 40.",
+        "rewritten": "The survey targets individuals aged 25 to 40.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.733641253551468e-05,
+            "entailment": 0.9969378709793091,
+            "neutral": 0.0030147593934088945
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00036983503377996385,
+            "entailment": 0.9514455199241638,
+            "neutral": 0.0481845997273922
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9514455199241638,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-038",
+        "original": "Oak Hospital added 12 beds while Pine Hospital removed 4 beds.",
+        "rewritten": "Oak Hospital increased its capacity by adding 12 beds, while Pine Hospital reduced its capacity by removing 4 beds.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011897581862285733,
+            "entailment": 0.944846510887146,
+            "neutral": 0.055034540593624115
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00013720555580221117,
+            "entailment": 0.9954900145530701,
+            "neutral": 0.004372789058834314
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.944846510887146,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "entity-040",
+        "original": "Nora borrowed a camera from Luis and lent a tripod to Eva.",
+        "rewritten": "Nora borrowed a camera from Luis, which led to Nora lending a tripod to Eva.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00015415821690112352,
+            "entailment": 0.992385983467102,
+            "neutral": 0.007459899876266718
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00012682389933615923,
+            "entailment": 0.9962462782859802,
+            "neutral": 0.0036268322728574276
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.992385983467102,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-043",
+        "original": "The match was postponed because heavy rain flooded the field.",
+        "rewritten": "The match was postponed due to heavy rain flooding the field.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.8274272305425256e-05,
+            "entailment": 0.9978965520858765,
+            "neutral": 0.002045114990323782
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.975846139946952e-05,
+            "entailment": 0.9978220462799072,
+            "neutral": 0.0020882319658994675
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9978220462799072,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-046",
+        "original": "The server overheated because its cooling fan stopped working.",
+        "rewritten": "The cooling fan stopped working, causing the server to overheat.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.0112823121016845e-05,
+            "entailment": 0.99774569272995,
+            "neutral": 0.002194128930568695
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.460167135926895e-05,
+            "entailment": 0.9979933500289917,
+            "neutral": 0.0019720166455954313
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.99774569272995,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-048",
+        "original": "The crop failed because of a prolonged drought.",
+        "rewritten": "A prolonged drought caused the crop to fail.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.9700665588025004e-05,
+            "entailment": 0.9978558421134949,
+            "neutral": 0.0020844375248998404
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.871980854659341e-05,
+            "entailment": 0.9982699155807495,
+            "neutral": 0.0016813625115901232
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9978558421134949,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-051",
+        "original": "Customers receive a refund only if they return the item within 14 days.",
+        "rewritten": "If a customer returns an item within 14 days, they will receive a refund.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.1997642003698274e-05,
+            "entailment": 0.9979678988456726,
+            "neutral": 0.0019801093731075525
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.131938713835552e-05,
+            "entailment": 0.993187427520752,
+            "neutral": 0.006721273995935917
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.993187427520752,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "conditional-054",
+        "original": "The discount applies only to orders exceeding $100.",
+        "rewritten": "The discount is only applied to orders that exceed $100.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.7960958909243345e-05,
+            "entailment": 0.9982604384422302,
+            "neutral": 0.0016915930900722742
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.4887481383048e-05,
+            "entailment": 0.9982041120529175,
+            "neutral": 0.0017410441068932414
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9982041120529175,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-058",
+        "original": "The engineer suspects that a loose cable caused the outage.",
+        "rewritten": "The engineer's suspicion that a loose cable caused the outage is based on the possibility that a loose cable could be a reason for the outage.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0002823702816385776,
+            "entailment": 0.7782005071640015,
+            "neutral": 0.22151705622673035
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00013485956878867,
+            "entailment": 0.9977027773857117,
+            "neutral": 0.002162384334951639
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.7782005071640015,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-059",
+        "original": "The forecast suggests snow may arrive on Thursday.",
+        "rewritten": "The forecast indicates there is a possibility of snow on Thursday.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.0889557314803824e-05,
+            "entailment": 0.998406708240509,
+            "neutral": 0.0015423777513206005
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.8069436413934454e-05,
+            "entailment": 0.9979812502861023,
+            "neutral": 0.0019807543139904737
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9979812502861023,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "paragraph-070",
+        "original": "The council approved a park renovation in February. Construction begins in August and will take six months.",
+        "rewritten": "In February, the council approved the renovation of the park. Construction of the renovation began in August and is expected to take six months.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.014402606524527e-05,
+            "entailment": 0.9983426332473755,
+            "neutral": 0.0015972049441188574
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.68398934067227e-05,
+            "entailment": 0.9961110949516296,
+            "neutral": 0.0038221199065446854
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9961110949516296,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      }
+    ]
+  },
+  "Source-assisted V3": {
+    "categories": {
+      "basic": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "causal": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "conditional": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "entity": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 2
+      },
+      "negation": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "paragraph": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "quantity": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "range": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "temporal": {
+        "examples": 7,
+        "equivalent": 5,
+        "equivalence_percent": 71.43,
+        "contradictions": 2,
+        "equivalent_and_changed": 4
+      },
+      "uncertainty": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      }
+    },
+    "contradictions": [
+      {
+        "name": "temporal-034",
+        "original": "The lecture ended before the laboratory session began.",
+        "rewritten": "The laboratory session began before the lecture ended.",
+        "forward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.993748664855957,
+            "entailment": 0.0029298802837729454,
+            "neutral": 0.003321464639157057
+          }
+        },
+        "backward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9995788931846619,
+            "entailment": 0.0002653706178534776,
+            "neutral": 0.00015570783580187708
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": true,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.0002653706178534776,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-035",
+        "original": "The bridge inspection preceded the resurfacing work.",
+        "rewritten": "The resurfacing work followed the bridge inspection.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.003917756024748087,
+            "entailment": 0.9875205755233765,
+            "neutral": 0.008561728522181511
+          }
+        },
+        "backward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9829241633415222,
+            "entailment": 0.010669061914086342,
+            "neutral": 0.006406879052519798
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": true,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.010669061914086342,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      }
+    ],
+    "lexical_only_passes": [
+      {
+        "name": "temporal-034",
+        "original": "The lecture ended before the laboratory session began.",
+        "rewritten": "The laboratory session began before the lecture ended.",
+        "forward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.993748664855957,
+            "entailment": 0.0029298802837729454,
+            "neutral": 0.003321464639157057
+          }
+        },
+        "backward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9995788931846619,
+            "entailment": 0.0002653706178534776,
+            "neutral": 0.00015570783580187708
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": true,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.0002653706178534776,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      }
+    ],
+    "semantic_only_passes": [
+      {
+        "name": "basic-005",
+        "original": "The ferry connects Dover and Calais throughout winter.",
+        "rewritten": "The ferry links Dover and Calais year-round.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.28308771410957e-05,
+            "entailment": 0.9978166818618774,
+            "neutral": 0.002120465273037553
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00013335997937247157,
+            "entailment": 0.9671789407730103,
+            "neutral": 0.03268767148256302
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9671789407730103,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-018",
+        "original": "The clinic expects 20 to 30 patients on Wednesday.",
+        "rewritten": "The clinic anticipates 20 to 30 patients on Wednesday.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.0506983572850004e-05,
+            "entailment": 0.9983739852905273,
+            "neutral": 0.0015655250754207373
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.788004247937351e-05,
+            "entailment": 0.9982355833053589,
+            "neutral": 0.0016964945243671536
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9982355833053589,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-022",
+        "original": "The laboratory did not detect mercury in the sample.",
+        "rewritten": "The laboratory did not find mercury in the sample.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.375027442118153e-05,
+            "entailment": 0.9985578656196594,
+            "neutral": 0.0013783395988866687
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.077617945265956e-05,
+            "entailment": 0.998542308807373,
+            "neutral": 0.0013969233259558678
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.998542308807373,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-025",
+        "original": "The patient reported no headaches after treatment.",
+        "rewritten": "The patient reported no headaches following treatment.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.5897613492561504e-05,
+            "entailment": 0.998205304145813,
+            "neutral": 0.0017387710977345705
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.446379120461643e-05,
+            "entailment": 0.99818354845047,
+            "neutral": 0.0017519708489999175
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.99818354845047,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-030",
+        "original": "The museum reopened in April after closing in January.",
+        "rewritten": "The museum reopened in April following its closure in January.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.030764001887292e-05,
+            "entailment": 0.9974052309989929,
+            "neutral": 0.0025144554674625397
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011537288810359314,
+            "entailment": 0.9973006844520569,
+            "neutral": 0.002583993598818779
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9973006844520569,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-033",
+        "original": "The shipment arrived two days after the invoice was issued.",
+        "rewritten": "The invoice was issued two days before the shipment arrived.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.005633203778415918,
+            "entailment": 0.9778623580932617,
+            "neutral": 0.01650444231927395
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0002841163950506598,
+            "entailment": 0.9880571365356445,
+            "neutral": 0.011658756993710995
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9778623580932617,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-043",
+        "original": "The match was postponed because heavy rain flooded the field.",
+        "rewritten": "The match was postponed due to heavy rain flooding the field.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.8274272305425256e-05,
+            "entailment": 0.9978965520858765,
+            "neutral": 0.0020451159216463566
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.975863602245227e-05,
+            "entailment": 0.9978220462799072,
+            "neutral": 0.002088232897222042
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9978220462799072,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-044",
+        "original": "A broken pump caused the basement to flood.",
+        "rewritten": "A broken pump led to the flooding of the basement.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.2161958592478186e-05,
+            "entailment": 0.9981966614723206,
+            "neutral": 0.0017512055346742272
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.58731408091262e-05,
+            "entailment": 0.9982280135154724,
+            "neutral": 0.0017161109717562795
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9981966614723206,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-045",
+        "original": "The bakery closed early because its oven failed.",
+        "rewritten": "The bakery closed early due to its oven failing.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.005342998425476e-05,
+            "entailment": 0.9980016350746155,
+            "neutral": 0.0019582894165068865
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.879257903667167e-05,
+            "entailment": 0.9982262253761292,
+            "neutral": 0.0017249536467716098
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9980016350746155,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-046",
+        "original": "The server overheated because its cooling fan stopped working.",
+        "rewritten": "The cooling fan stopped working, causing the server to overheat.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.0112823121016845e-05,
+            "entailment": 0.99774569272995,
+            "neutral": 0.002194128930568695
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.460167135926895e-05,
+            "entailment": 0.9979933500289917,
+            "neutral": 0.0019720178097486496
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.99774569272995,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-059",
+        "original": "The forecast suggests snow may arrive on Thursday.",
+        "rewritten": "The forecast predicts a possibility of snow arriving on Thursday.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.369323480408639e-05,
+            "entailment": 0.9985194802284241,
+            "neutral": 0.0014268883969634771
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.031788896303624e-05,
+            "entailment": 0.9985591769218445,
+            "neutral": 0.00139054364990443
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9985194802284241,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-061",
+        "original": "The shipment is expected to arrive around noon.",
+        "rewritten": "The shipment is expected to arrive by noon.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00023668580979574472,
+            "entailment": 0.9910743832588196,
+            "neutral": 0.008688926696777344
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0007168867741711438,
+            "entailment": 0.9410479664802551,
+            "neutral": 0.05823512002825737
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9410479664802551,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      }
+    ]
+  },
+  "Strict facts-only V3": {
+    "categories": {
+      "basic": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "causal": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 7
+      },
+      "conditional": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "entity": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 5
+      },
+      "negation": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 5
+      },
+      "paragraph": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "quantity": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "range": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      },
+      "temporal": {
+        "examples": 7,
+        "equivalent": 6,
+        "equivalence_percent": 85.71,
+        "contradictions": 1,
+        "equivalent_and_changed": 3
+      },
+      "uncertainty": {
+        "examples": 7,
+        "equivalent": 7,
+        "equivalence_percent": 100.0,
+        "contradictions": 0,
+        "equivalent_and_changed": 6
+      }
+    },
+    "contradictions": [
+      {
+        "name": "temporal-029",
+        "original": "The team tested the prototype before launching the product.",
+        "rewritten": "The team tested the prototype, which was launched after the testing phase.",
+        "forward": {
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.8949406743049622,
+            "entailment": 0.08137252926826477,
+            "neutral": 0.023686783388257027
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0008335522725246847,
+            "entailment": 0.9772729277610779,
+            "neutral": 0.02189354971051216
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": true,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.08137252926826477,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      }
+    ],
+    "lexical_only_passes": [
+      {
+        "name": "basic-007",
+        "original": "The workshop teaches bicycle repair at the community center.",
+        "rewritten": "The workshop provides bicycle repair services at the community center.",
+        "forward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.0038761463947594166,
+            "entailment": 0.0008568199700675905,
+            "neutral": 0.9952670335769653
+          }
+        },
+        "backward": {
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.006030914839357138,
+            "entailment": 0.00919237732887268,
+            "neutral": 0.9847767353057861
+          }
+        },
+        "semantic_equivalence": false,
+        "contradiction": false,
+        "possible_addition": true,
+        "possible_omission": true,
+        "bidirectional_confidence": 0.0008568199700675905,
+        "changed": true,
+        "equivalent_and_changed": false,
+        "all_lexical_checks_passed": true,
+        "unsupported_terms": []
+      }
+    ],
+    "semantic_only_passes": [
+      {
+        "name": "basic-005",
+        "original": "The ferry connects Dover and Calais throughout winter.",
+        "rewritten": "The ferry links Dover and Calais year-round.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.28308771410957e-05,
+            "entailment": 0.9978166818618774,
+            "neutral": 0.002120465273037553
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00013335997937247157,
+            "entailment": 0.9671789407730103,
+            "neutral": 0.03268767148256302
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9671789407730103,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "range-018",
+        "original": "The clinic expects 20 to 30 patients on Wednesday.",
+        "rewritten": "The clinic anticipates 20 to 30 patients on Wednesday.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.0506983572850004e-05,
+            "entailment": 0.9983739852905273,
+            "neutral": 0.0015655250754207373
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.788004247937351e-05,
+            "entailment": 0.9982355833053589,
+            "neutral": 0.0016964945243671536
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9982355833053589,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "negation-022",
+        "original": "The laboratory did not detect mercury in the sample.",
+        "rewritten": "The laboratory did not find mercury in the sample.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.375027442118153e-05,
+            "entailment": 0.9985578656196594,
+            "neutral": 0.0013783395988866687
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.077617945265956e-05,
+            "entailment": 0.998542308807373,
+            "neutral": 0.0013969233259558678
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.998542308807373,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "temporal-030",
+        "original": "The museum reopened in April after closing in January.",
+        "rewritten": "The museum reopened in April following its closure in January.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.030764001887292e-05,
+            "entailment": 0.9974052309989929,
+            "neutral": 0.0025144543033093214
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011537299724295735,
+            "entailment": 0.9973006844520569,
+            "neutral": 0.0025839984882622957
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9973006844520569,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-043",
+        "original": "The match was postponed because heavy rain flooded the field.",
+        "rewritten": "The match was postponed due to heavy rain flooding the field.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.8274272305425256e-05,
+            "entailment": 0.9978965520858765,
+            "neutral": 0.0020451159216463566
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.975863602245227e-05,
+            "entailment": 0.9978220462799072,
+            "neutral": 0.002088232897222042
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9978220462799072,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-044",
+        "original": "A broken pump caused the basement to flood.",
+        "rewritten": "A broken pump led to flooding in the basement.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.439060285221785e-05,
+            "entailment": 0.998190701007843,
+            "neutral": 0.0017649340443313122
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.41269218956586e-05,
+            "entailment": 0.9982465505599976,
+            "neutral": 0.0016993170138448477
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.998190701007843,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-045",
+        "original": "The bakery closed early because its oven failed.",
+        "rewritten": "The bakery closed early due to an oven failure.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.5294160625198856e-05,
+            "entailment": 0.9980353713035583,
+            "neutral": 0.001929334830492735
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.915687557309866e-05,
+            "entailment": 0.9978522062301636,
+            "neutral": 0.00210862560197711
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9978522062301636,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-046",
+        "original": "The server overheated because its cooling fan stopped working.",
+        "rewritten": "The cooling fan stopped working, causing the server to overheat.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.0112823121016845e-05,
+            "entailment": 0.99774569272995,
+            "neutral": 0.002194128930568695
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.460167135926895e-05,
+            "entailment": 0.9979933500289917,
+            "neutral": 0.0019720178097486496
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.99774569272995,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "causal-049",
+        "original": "The flight was diverted because fog reduced visibility.",
+        "rewritten": "The flight was redirected because of reduced visibility due to fog.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.0067912777885795e-05,
+            "entailment": 0.9982130527496338,
+            "neutral": 0.001746903988532722
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.620931915473193e-05,
+            "entailment": 0.9982377290725708,
+            "neutral": 0.0017060015816241503
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9982130527496338,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-059",
+        "original": "The forecast suggests snow may arrive on Thursday.",
+        "rewritten": "The forecast predicts a possibility of snow arriving on Thursday.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.369323480408639e-05,
+            "entailment": 0.9985194802284241,
+            "neutral": 0.0014268883969634771
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.031788896303624e-05,
+            "entailment": 0.9985591769218445,
+            "neutral": 0.00139054364990443
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9985194802284241,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-060",
+        "original": "The treatment may reduce symptoms in some patients.",
+        "rewritten": "The treatment can alleviate symptoms in some patients.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.200765397399664e-05,
+            "entailment": 0.9982781410217285,
+            "neutral": 0.001679905690252781
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.978246579412371e-05,
+            "entailment": 0.9983293414115906,
+            "neutral": 0.0016209081513807178
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9982781410217285,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-061",
+        "original": "The shipment is expected to arrive around noon.",
+        "rewritten": "The shipment is anticipated to arrive by noon.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.308227991918102e-05,
+            "entailment": 0.9978960752487183,
+            "neutral": 0.002050823997706175
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00016576269990764558,
+            "entailment": 0.9835935235023499,
+            "neutral": 0.016240719705820084
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9835935235023499,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "uncertainty-062",
+        "original": "The survey indicates that roughly 40 percent of residents cycle to work.",
+        "rewritten": "Forty percent of residents cycle to work as per the survey.",
+        "forward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.718148920801468e-05,
+            "entailment": 0.997882068157196,
+            "neutral": 0.002070687711238861
+          }
+        },
+        "backward": {
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.924854511045851e-05,
+            "entailment": 0.9949733018875122,
+            "neutral": 0.0049775028601288795
+          }
+        },
+        "semantic_equivalence": true,
+        "contradiction": false,
+        "possible_addition": false,
+        "possible_omission": false,
+        "bidirectional_confidence": 0.9949733018875122,
+        "changed": true,
+        "equivalent_and_changed": true,
+        "all_lexical_checks_passed": false,
+        "unsupported_terms": []
+      }
+    ]
+  }
+}
