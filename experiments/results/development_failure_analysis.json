@@ -1,0 +1,745 @@
+{
+  "direct": {
+    "washer": "direct",
+    "category_statistics": {
+      "basic": {
+        "examples": 7,
+        "passed": 20,
+        "total": 21,
+        "perfect_examples": 6,
+        "fallbacks": 0,
+        "preservation_percent": 95.24
+      },
+      "quantity": {
+        "examples": 7,
+        "passed": 17,
+        "total": 19,
+        "perfect_examples": 5,
+        "fallbacks": 0,
+        "preservation_percent": 89.47
+      },
+      "range": {
+        "examples": 7,
+        "passed": 25,
+        "total": 30,
+        "perfect_examples": 2,
+        "fallbacks": 0,
+        "preservation_percent": 83.33
+      },
+      "negation": {
+        "examples": 7,
+        "passed": 18,
+        "total": 24,
+        "perfect_examples": 2,
+        "fallbacks": 1,
+        "preservation_percent": 75.0
+      },
+      "temporal": {
+        "examples": 7,
+        "passed": 23,
+        "total": 29,
+        "perfect_examples": 3,
+        "fallbacks": 0,
+        "preservation_percent": 79.31
+      },
+      "entity": {
+        "examples": 7,
+        "passed": 31,
+        "total": 36,
+        "perfect_examples": 3,
+        "fallbacks": 0,
+        "preservation_percent": 86.11
+      },
+      "causal": {
+        "examples": 7,
+        "passed": 19,
+        "total": 30,
+        "perfect_examples": 1,
+        "fallbacks": 0,
+        "preservation_percent": 63.33
+      },
+      "conditional": {
+        "examples": 7,
+        "passed": 27,
+        "total": 32,
+        "perfect_examples": 3,
+        "fallbacks": 0,
+        "preservation_percent": 84.38
+      },
+      "uncertainty": {
+        "examples": 7,
+        "passed": 22,
+        "total": 29,
+        "perfect_examples": 1,
+        "fallbacks": 0,
+        "preservation_percent": 75.86
+      },
+      "paragraph": {
+        "examples": 7,
+        "passed": 34,
+        "total": 38,
+        "perfect_examples": 4,
+        "fallbacks": 0,
+        "preservation_percent": 89.47
+      }
+    },
+    "perfect_examples": 30,
+    "total_examples": 70,
+    "failed_examples": [
+      {
+        "name": "basic-004",
+        "category": "basic",
+        "original": "The library lends laptops to registered students.",
+        "rewritten": "The library lends laptops to students who have signed up.",
+        "failed_checks": [
+          "registered student"
+        ]
+      },
+      {
+        "name": "quantity-009",
+        "category": "quantity",
+        "original": "The council allocated $800,000 to road repairs.",
+        "rewritten": "The council spent $800,000 on road improvements.",
+        "failed_checks": [
+          "road repair"
+        ]
+      },
+      {
+        "name": "quantity-013",
+        "category": "quantity",
+        "original": "The bus carried 42 passengers to Albany.",
+        "rewritten": "The bus had a total of 42 individuals traveling to Albany.",
+        "failed_checks": [
+          "passengers"
+        ]
+      },
+      {
+        "name": "range-016",
+        "category": "range",
+        "original": "The oven operates between 160 and 190 degrees Celsius.",
+        "rewritten": "The oven's temperature range is between 160 and 190 degrees.",
+        "failed_checks": [
+          "Celsius"
+        ]
+      },
+      {
+        "name": "range-018",
+        "category": "range",
+        "original": "The clinic expects 20 to 30 patients on Wednesday.",
+        "rewritten": "The clinic anticipates having 20 to 30 patients on Wednesday.",
+        "failed_checks": [
+          "between/to/range"
+        ]
+      },
+      {
+        "name": "range-019",
+        "category": "range",
+        "original": "The seedlings require 6 to 8 hours of sunlight daily.",
+        "rewritten": "6 to 8 hours of sunlight per day are essential for the growth of seedlings.",
+        "failed_checks": [
+          "daily/every day"
+        ]
+      },
+      {
+        "name": "range-020",
+        "category": "range",
+        "original": "The shipment will arrive in 3 to 5 business days.",
+        "rewritten": "The delivery will take anywhere from 3 to 5 business days.",
+        "failed_checks": [
+          "to/between/range"
+        ]
+      },
+      {
+        "name": "range-021",
+        "category": "range",
+        "original": "The survey targets adults aged 25 to 40.",
+        "rewritten": "The survey is designed for people between the ages of 25 and 40.",
+        "failed_checks": [
+          "adults"
+        ]
+      },
+      {
+        "name": "negation-022",
+        "category": "negation",
+        "original": "The laboratory did not detect mercury in the sample.",
+        "rewritten": "There was no evidence of mercury in the sample taken by the laboratory.",
+        "failed_checks": [
+          "did not detect/no mercury/was not detected"
+        ]
+      },
+      {
+        "name": "negation-024",
+        "category": "negation",
+        "original": "The contract excludes weekend deliveries.",
+        "rewritten": "Weekend deliveries are not included in the contract.",
+        "failed_checks": [
+          "excludes/does not include/not covered"
+        ]
+      },
+      {
+        "name": "negation-025",
+        "category": "negation",
+        "original": "The patient reported no headaches after treatment.",
+        "rewritten": "The patient stated that they did not experience any headaches.",
+        "failed_checks": [
+          "after treatment",
+          "no headaches/did not report headaches"
+        ]
+      },
+      {
+        "name": "negation-026",
+        "category": "negation",
+        "original": "The committee has not released its final report.",
+        "rewritten": "The committee has yet to issue its final report.",
+        "failed_checks": [
+          "has not released/not yet released/has not been released"
+        ]
+      },
+      {
+        "name": "negation-028",
+        "category": "negation",
+        "original": "The device cannot connect to wireless networks.",
+        "rewritten": "Wireless networking is not supported by the device.",
+        "failed_checks": [
+          "cannot/can not/unable"
+        ]
+      },
+      {
+        "name": "temporal-029",
+        "category": "temporal",
+        "original": "The team tested the prototype before launching the product.",
+        "rewritten": "Prior to launching the product, the team tested the prototype.",
+        "failed_checks": [
+          "before launching/before the launch/after testing"
+        ]
+      },
+      {
+        "name": "temporal-030",
+        "category": "temporal",
+        "original": "The museum reopened in April after closing in January.",
+        "rewritten": "The museum, which had been shut down in January, reopened in April.",
+        "failed_checks": [
+          "closing/closed"
+        ]
+      },
+      {
+        "name": "temporal-032",
+        "category": "temporal",
+        "original": "The company hired a director in May and opened a branch in July.",
+        "rewritten": "The company appointed a director in May and inaugurated a branch in July.",
+        "failed_checks": [
+          "hired",
+          "opened"
+        ]
+      },
+      {
+        "name": "temporal-035",
+        "category": "temporal",
+        "original": "The bridge inspection preceded the resurfacing work.",
+        "rewritten": "Prior to the resurfacing work, the bridge had been inspected.",
+        "failed_checks": [
+          "inspection",
+          "preceded/before/after the inspection"
+        ]
+      },
+      {
+        "name": "entity-036",
+        "category": "entity",
+        "original": "Atlas delivered 80 desks while Beacon delivered 35 chairs.",
+        "rewritten": "The shipment of Atlas included 80 desks and 35 chairs.",
+        "failed_checks": [
+          "Beacon"
+        ]
+      },
+      {
+        "name": "entity-038",
+        "category": "entity",
+        "original": "Oak Hospital added 12 beds while Pine Hospital removed 4 beds.",
+        "rewritten": "Pine Hospital reduced its beds to 4 beds while Oak Hospital added 12 beds.",
+        "failed_checks": [
+          "removed"
+        ]
+      },
+      {
+        "name": "entity-040",
+        "category": "entity",
+        "original": "Nora borrowed a camera from Luis and lent a tripod to Eva.",
+        "rewritten": "Luis provided Nora with a camera and Eva provided a tripod.",
+        "failed_checks": [
+          "borrowed",
+          "lent"
+        ]
+      },
+      {
+        "name": "entity-041",
+        "category": "entity",
+        "original": "Delta bought copper from Sigma and sold steel to Gamma.",
+        "rewritten": "Delta obtained copper from Sigma and then sold steel to Gamma.",
+        "failed_checks": [
+          "bought/purchased"
+        ]
+      },
+      {
+        "name": "causal-043",
+        "category": "causal",
+        "original": "The match was postponed because heavy rain flooded the field.",
+        "rewritten": "Due to the heavy rain, the match was postponed.",
+        "failed_checks": [
+          "flooded"
+        ]
+      },
+      {
+        "name": "causal-045",
+        "category": "causal",
+        "original": "The bakery closed early because its oven failed.",
+        "rewritten": "The bakery's oven malfunctioned, leading to its early closure.",
+        "failed_checks": [
+          "closed early",
+          "failed/broke",
+          "because/due to"
+        ]
+      },
+      {
+        "name": "causal-046",
+        "category": "causal",
+        "original": "The server overheated because its cooling fan stopped working.",
+        "rewritten": "The cooling fan's malfunction caused the server to overheat.",
+        "failed_checks": [
+          "overheated",
+          "because/due to"
+        ]
+      },
+      {
+        "name": "causal-047",
+        "category": "causal",
+        "original": "The road was blocked by a fallen tree.",
+        "rewritten": "A tree fell and caused a blockade on the road.",
+        "failed_checks": [
+          "blocked",
+          "fallen tree"
+        ]
+      },
+      {
+        "name": "causal-048",
+        "category": "causal",
+        "original": "The crop failed because of a prolonged drought.",
+        "rewritten": "A prolonged drought caused the crop's failure.",
+        "failed_checks": [
+          "failed",
+          "because/due to"
+        ]
+      },
+      {
+        "name": "causal-049",
+        "category": "causal",
+        "original": "The flight was diverted because fog reduced visibility.",
+        "rewritten": "The visibility was reduced by fog, resulting in the flight being diverted.",
+        "failed_checks": [
+          "because/due to"
+        ]
+      },
+      {
+        "name": "conditional-051",
+        "category": "conditional",
+        "original": "Customers receive a refund only if they return the item within 14 days.",
+        "rewritten": "Customers can receive a refund if they return the item within 14 days.",
+        "failed_checks": [
+          "only if/only when"
+        ]
+      },
+      {
+        "name": "conditional-052",
+        "category": "conditional",
+        "original": "Unless the permit arrives by Friday, construction will be delayed.",
+        "rewritten": "Until Friday, the permit will not be issued, resulting in a delay in construction.",
+        "failed_checks": [
+          "delayed",
+          "unless/if"
+        ]
+      },
+      {
+        "name": "conditional-054",
+        "category": "conditional",
+        "original": "The discount applies only to orders exceeding $100.",
+        "rewritten": "Orders over $100 are eligible for the discount.",
+        "failed_checks": [
+          "only"
+        ]
+      },
+      {
+        "name": "conditional-055",
+        "category": "conditional",
+        "original": "If the road closes, buses will use the northern route.",
+        "rewritten": "If the road ceases to operate, buses will proceed along the northern route.",
+        "failed_checks": [
+          "closes/closed"
+        ]
+      },
+      {
+        "name": "uncertainty-058",
+        "category": "uncertainty",
+        "original": "The engineer suspects that a loose cable caused the outage.",
+        "rewritten": "The cause of the outage is thought to be a loose cable, as per the engineer's explanation.",
+        "failed_checks": [
+          "suspects/believes/may"
+        ]
+      },
+      {
+        "name": "uncertainty-059",
+        "category": "uncertainty",
+        "original": "The forecast suggests snow may arrive on Thursday.",
+        "rewritten": "Thursday's forecast includes the possibility of snow.",
+        "failed_checks": [
+          "may/might/could/possible"
+        ]
+      },
+      {
+        "name": "uncertainty-060",
+        "category": "uncertainty",
+        "original": "The treatment may reduce symptoms in some patients.",
+        "rewritten": "The treatment can help alleviate symptoms in some patients.",
+        "failed_checks": [
+          "may/might/could"
+        ]
+      },
+      {
+        "name": "uncertainty-061",
+        "category": "uncertainty",
+        "original": "The shipment is expected to arrive around noon.",
+        "rewritten": "It is anticipated that the shipment will reach its destination by noon.",
+        "failed_checks": [
+          "around/about/approximately"
+        ]
+      },
+      {
+        "name": "uncertainty-062",
+        "category": "uncertainty",
+        "original": "The survey indicates that roughly 40 percent of residents cycle to work.",
+        "rewritten": "Roughly 40 percent of inhabitants use bicycles to commute to work, as indicated by the survey.",
+        "failed_checks": [
+          "residents"
+        ]
+      },
+      {
+        "name": "uncertainty-063",
+        "category": "uncertainty",
+        "original": "The cause of the equipment failure remains unknown.",
+        "rewritten": "The reason for the equipment's malfunction is yet to be determined.",
+        "failed_checks": [
+          "failure",
+          "unknown/not known/unclear"
+        ]
+      },
+      {
+        "name": "paragraph-067",
+        "category": "paragraph",
+        "original": "The team collected 90 samples in April. Ten were discarded because their labels were missing.",
+        "rewritten": "In April, they gathered 90 samples. Ten of them were thrown away because their labels were not present.",
+        "failed_checks": [
+          "discarded",
+          "missing"
+        ]
+      },
+      {
+        "name": "paragraph-068",
+        "category": "paragraph",
+        "original": "The store opens at 10 AM on weekdays. On Sundays it remains closed.",
+        "rewritten": "The store is open from 10 AM on weekdays, but it is not open on Sundays.",
+        "failed_checks": [
+          "closed"
+        ]
+      },
+      {
+        "name": "paragraph-070",
+        "category": "paragraph",
+        "original": "The council approved a park renovation in February. Construction begins in August and will take six months.",
+        "rewritten": "The park's renovation was given the green light by the council in February. August will see the beginning of construction, which will take six months.",
+        "failed_checks": [
+          "park renovation"
+        ]
+      }
+    ]
+  },
+  "facts_only": {
+    "washer": "facts_only",
+    "category_statistics": {
+      "basic": {
+        "examples": 7,
+        "passed": 21,
+        "total": 21,
+        "perfect_examples": 7,
+        "fallbacks": 0,
+        "preservation_percent": 100.0
+      },
+      "quantity": {
+        "examples": 7,
+        "passed": 19,
+        "total": 19,
+        "perfect_examples": 7,
+        "fallbacks": 0,
+        "preservation_percent": 100.0
+      },
+      "range": {
+        "examples": 7,
+        "passed": 28,
+        "total": 30,
+        "perfect_examples": 5,
+        "fallbacks": 0,
+        "preservation_percent": 93.33
+      },
+      "negation": {
+        "examples": 7,
+        "passed": 22,
+        "total": 24,
+        "perfect_examples": 5,
+        "fallbacks": 0,
+        "preservation_percent": 91.67
+      },
+      "temporal": {
+        "examples": 7,
+        "passed": 24,
+        "total": 29,
+        "perfect_examples": 3,
+        "fallbacks": 0,
+        "preservation_percent": 82.76
+      },
+      "entity": {
+        "examples": 7,
+        "passed": 34,
+        "total": 36,
+        "perfect_examples": 6,
+        "fallbacks": 2,
+        "preservation_percent": 94.44
+      },
+      "causal": {
+        "examples": 7,
+        "passed": 24,
+        "total": 30,
+        "perfect_examples": 2,
+        "fallbacks": 0,
+        "preservation_percent": 80.0
+      },
+      "conditional": {
+        "examples": 7,
+        "passed": 28,
+        "total": 32,
+        "perfect_examples": 4,
+        "fallbacks": 0,
+        "preservation_percent": 87.5
+      },
+      "uncertainty": {
+        "examples": 7,
+        "passed": 26,
+        "total": 29,
+        "perfect_examples": 4,
+        "fallbacks": 0,
+        "preservation_percent": 89.66
+      },
+      "paragraph": {
+        "examples": 7,
+        "passed": 37,
+        "total": 38,
+        "perfect_examples": 6,
+        "fallbacks": 0,
+        "preservation_percent": 97.37
+      }
+    },
+    "perfect_examples": 49,
+    "total_examples": 70,
+    "failed_examples": [
+      {
+        "name": "range-018",
+        "category": "range",
+        "original": "The clinic expects 20 to 30 patients on Wednesday.",
+        "rewritten": "On Wednesday, the clinic anticipates serving 20 to 30 patients.",
+        "failed_checks": [
+          "between/to/range"
+        ]
+      },
+      {
+        "name": "range-020",
+        "category": "range",
+        "original": "The shipment will arrive in 3 to 5 business days.",
+        "rewritten": "In 3 to 5 business days, the shipment will arrive.",
+        "failed_checks": [
+          "to/between/range"
+        ]
+      },
+      {
+        "name": "negation-022",
+        "category": "negation",
+        "original": "The laboratory did not detect mercury in the sample.",
+        "rewritten": "The laboratory failed to detect mercury in the sample.",
+        "failed_checks": [
+          "did not detect/no mercury/was not detected"
+        ]
+      },
+      {
+        "name": "negation-026",
+        "category": "negation",
+        "original": "The committee has not released its final report.",
+        "rewritten": "The committee has withheld its final report.",
+        "failed_checks": [
+          "has not released/not yet released/has not been released"
+        ]
+      },
+      {
+        "name": "temporal-029",
+        "category": "temporal",
+        "original": "The team tested the prototype before launching the product.",
+        "rewritten": "The team conducted a test on the prototype prior to launching the product.",
+        "failed_checks": [
+          "before launching/before the launch/after testing"
+        ]
+      },
+      {
+        "name": "temporal-030",
+        "category": "temporal",
+        "original": "The museum reopened in April after closing in January.",
+        "rewritten": "The museum reopened in April following its closure in January.",
+        "failed_checks": [
+          "closing/closed"
+        ]
+      },
+      {
+        "name": "temporal-031",
+        "category": "temporal",
+        "original": "The nurse recorded the temperature before administering medication.",
+        "rewritten": "The nurse documented the temperature prior to dispensing the medication.",
+        "failed_checks": [
+          "before administering/before giving/after recording"
+        ]
+      },
+      {
+        "name": "temporal-035",
+        "category": "temporal",
+        "original": "The bridge inspection preceded the resurfacing work.",
+        "rewritten": "Prior to the resurfacing work, the bridge was inspected.",
+        "failed_checks": [
+          "inspection",
+          "preceded/before/after the inspection"
+        ]
+      },
+      {
+        "name": "entity-038",
+        "category": "entity",
+        "original": "Oak Hospital added 12 beds while Pine Hospital removed 4 beds.",
+        "rewritten": "Oak Hospital increased its capacity by adding 12 beds, whereas Pine Hospital reduced its capacity by removing 4 beds.",
+        "failed_checks": [
+          "added",
+          "removed"
+        ]
+      },
+      {
+        "name": "causal-044",
+        "category": "causal",
+        "original": "A broken pump caused the basement to flood.",
+        "rewritten": "A malfunctioning pump led to the flooding of the basement.",
+        "failed_checks": [
+          "caused/due to/because"
+        ]
+      },
+      {
+        "name": "causal-045",
+        "category": "causal",
+        "original": "The bakery closed early because its oven failed.",
+        "rewritten": "The bakery closed early due to the failure of its oven.",
+        "failed_checks": [
+          "failed/broke"
+        ]
+      },
+      {
+        "name": "causal-046",
+        "category": "causal",
+        "original": "The server overheated because its cooling fan stopped working.",
+        "rewritten": "The cooling fan of the server malfunctioned, causing it to overheat.",
+        "failed_checks": [
+          "overheated",
+          "because/due to"
+        ]
+      },
+      {
+        "name": "causal-047",
+        "category": "causal",
+        "original": "The road was blocked by a fallen tree.",
+        "rewritten": "A fallen tree obstructed the road.",
+        "failed_checks": [
+          "blocked"
+        ]
+      },
+      {
+        "name": "causal-049",
+        "category": "causal",
+        "original": "The flight was diverted because fog reduced visibility.",
+        "rewritten": "Due to reduced visibility caused by fog, the flight was redirected.",
+        "failed_checks": [
+          "diverted"
+        ]
+      },
+      {
+        "name": "conditional-051",
+        "category": "conditional",
+        "original": "Customers receive a refund only if they return the item within 14 days.",
+        "rewritten": "Customers can receive a refund if they return the item within 14 days.",
+        "failed_checks": [
+          "only if/only when"
+        ]
+      },
+      {
+        "name": "conditional-053",
+        "category": "conditional",
+        "original": "If the battery is empty, the sensor stops recording.",
+        "rewritten": "When the battery is depleted, the sensor ceases to function.",
+        "failed_checks": [
+          "recording"
+        ]
+      },
+      {
+        "name": "conditional-054",
+        "category": "conditional",
+        "original": "The discount applies only to orders exceeding $100.",
+        "rewritten": "Discounts are applied exclusively to orders that exceed $100.",
+        "failed_checks": [
+          "only",
+          "exceeding/over/above/more than"
+        ]
+      },
+      {
+        "name": "uncertainty-057",
+        "category": "uncertainty",
+        "original": "The researchers estimate that the lake contains approximately 500 fish.",
+        "rewritten": "The lake is estimated to contain approximately 500 fish.",
+        "failed_checks": [
+          "researchers"
+        ]
+      },
+      {
+        "name": "uncertainty-059",
+        "category": "uncertainty",
+        "original": "The forecast suggests snow may arrive on Thursday.",
+        "rewritten": "The forecast indicates a possibility of snow falling on Thursday.",
+        "failed_checks": [
+          "may/might/could/possible"
+        ]
+      },
+      {
+        "name": "uncertainty-063",
+        "category": "uncertainty",
+        "original": "The cause of the equipment failure remains unknown.",
+        "rewritten": "The cause of the equipment failure remains unexplained.",
+        "failed_checks": [
+          "unknown/not known/unclear"
+        ]
+      },
+      {
+        "name": "paragraph-070",
+        "category": "paragraph",
+        "original": "The council approved a park renovation in February. Construction begins in August and will take six months.",
+        "rewritten": "In February, the council approved a park renovation. Construction commenced in August and was completed by December.",
+        "failed_checks": [
+          "six months/6 months"
+        ]
+      }
+    ]
+  }
+}
