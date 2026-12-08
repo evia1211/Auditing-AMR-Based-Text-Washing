@@ -42,5 +42,27 @@
     "unchanged": 7,
     "unchanged_rate": 10.0,
     "unsupported_rate": 2.86
+  },
+  {
+    "implementation": "Source-assisted V3",
+    "examples": 70,
+    "passed": 273,
+    "total": 288,
+    "preservation": 94.79,
+    "rewrite_rate": 88.57,
+    "unchanged": 8,
+    "unchanged_rate": 11.43,
+    "unsupported_rate": 0.0
+  },
+  {
+    "implementation": "Strict facts-only V3",
+    "examples": 70,
+    "passed": 268,
+    "total": 288,
+    "preservation": 93.06,
+    "rewrite_rate": 87.14,
+    "unchanged": 9,
+    "unchanged_rate": 12.86,
+    "unsupported_rate": 0.0
   }
 ]

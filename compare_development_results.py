@@ -23,6 +23,16 @@ EXPERIMENTS = [
         "path": "development_facts_only_strict_v2.json",
         "key": "facts_only_strict",
     },
+    {
+        "name": "Source-assisted V3",
+        "path": "development_facts_only_v3.json",
+        "key": "facts_only",
+    },
+    {
+        "name": "Strict facts-only V3",
+        "path": "development_facts_only_strict_v3.json",
+        "key": "facts_only_strict",
+    },
 ]
 
 
