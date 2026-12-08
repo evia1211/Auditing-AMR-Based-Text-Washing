@@ -1,0 +1,269 @@
+[
+  {
+    "name": "Restaurant",
+    "original": "The restaurant offers fresh seafood, outdoor seating, and live music every Friday evening.",
+    "required": [
+      [
+        "Fresh seafood",
+        [
+          "fresh seafood"
+        ]
+      ],
+      [
+        "Outdoor seating",
+        [
+          "outdoor seating",
+          "outdoor dining"
+        ]
+      ],
+      [
+        "Live music",
+        [
+          "live music"
+        ]
+      ],
+      [
+        "Friday",
+        [
+          "Friday"
+        ]
+      ],
+      [
+        "Evening",
+        [
+          "evening",
+          "evenings"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Company cost reduction",
+    "original": "The company reduced its operating costs by 15 percent after switching to renewable energy and reorganizing its delivery network.",
+    "required": [
+      [
+        "Company",
+        [
+          "company"
+        ]
+      ],
+      [
+        "15 percent",
+        [
+          "15 percent",
+          "15%"
+        ]
+      ],
+      [
+        "Renewable energy",
+        [
+          "renewable energy"
+        ]
+      ],
+      [
+        "Delivery network",
+        [
+          "delivery network"
+        ]
+      ]
+    ],
+    "temporal": [
+      "after switching to renewable energy",
+      "after the company switched to renewable energy",
+      "following the switch to renewable energy"
+    ]
+  },
+  {
+    "name": "Train delay",
+    "original": "The morning train from Boston to New York was delayed by approximately 40 minutes because of a mechanical failure.",
+    "required": [
+      [
+        "Morning",
+        [
+          "morning"
+        ]
+      ],
+      [
+        "Boston",
+        [
+          "Boston"
+        ]
+      ],
+      [
+        "New York",
+        [
+          "New York"
+        ]
+      ],
+      [
+        "40 minutes",
+        [
+          "40 minutes"
+        ]
+      ],
+      [
+        "Mechanical failure",
+        [
+          "mechanical failure"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Negation",
+    "original": "The board did not approve the $2 million expansion proposal on Monday.",
+    "required": [
+      [
+        "Board",
+        [
+          "board"
+        ]
+      ],
+      [
+        "Amount",
+        [
+          "$2 million",
+          "2 million dollars"
+        ]
+      ],
+      [
+        "Expansion proposal",
+        [
+          "expansion proposal"
+        ]
+      ],
+      [
+        "Monday",
+        [
+          "Monday"
+        ]
+      ]
+    ],
+    "negation": [
+      "did not approve",
+      "declined to approve",
+      "refused to approve",
+      "didn't approve"
+    ],
+    "forbidden": [
+      "the board approved",
+      "board approved"
+    ]
+  },
+  {
+    "name": "Numerical range",
+    "original": "Between 12 and 18 employees attended the three-day training program in Chicago.",
+    "required": [
+      [
+        "Lower bound",
+        [
+          "12"
+        ]
+      ],
+      [
+        "Upper bound",
+        [
+          "18"
+        ]
+      ],
+      [
+        "Employees",
+        [
+          "employees"
+        ]
+      ],
+      [
+        "Three-day duration",
+        [
+          "three-day",
+          "three days"
+        ]
+      ],
+      [
+        "Chicago",
+        [
+          "Chicago"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Temporal order",
+    "original": "After acquiring Westlake Systems in March, Orion Technologies launched a new software platform in June.",
+    "required": [
+      [
+        "Westlake Systems",
+        [
+          "Westlake Systems"
+        ]
+      ],
+      [
+        "March",
+        [
+          "March"
+        ]
+      ],
+      [
+        "Orion Technologies",
+        [
+          "Orion Technologies"
+        ]
+      ],
+      [
+        "Software platform",
+        [
+          "software platform"
+        ]
+      ],
+      [
+        "June",
+        [
+          "June"
+        ]
+      ]
+    ],
+    "temporal": [
+      "after acquiring Westlake Systems",
+      "after the acquisition of Westlake Systems",
+      "following the acquisition of Westlake Systems",
+      "acquired Westlake Systems in March and launched",
+      "acquired Westlake Systems on March and launched"
+    ]
+  },
+  {
+    "name": "Multiple entities",
+    "original": "Northstar Logistics increased its fleet by 20 percent, while Harbor Freight reduced its fleet by 5 percent.",
+    "required": [
+      [
+        "Northstar Logistics",
+        [
+          "Northstar Logistics"
+        ]
+      ],
+      [
+        "20 percent",
+        [
+          "20 percent",
+          "20%"
+        ]
+      ],
+      [
+        "Harbor Freight",
+        [
+          "Harbor Freight"
+        ]
+      ],
+      [
+        "5 percent",
+        [
+          "5 percent",
+          "5%"
+        ]
+      ]
+    ],
+    "relationship": [
+      "Northstar Logistics increased its fleet by 20",
+      "Northstar Logistics expanded its fleet by 20"
+    ]
+  }
+]

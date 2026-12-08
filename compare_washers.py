@@ -1,4 +1,3 @@
-
 import gc
 import json
 import re
@@ -165,7 +164,12 @@ def unsupported_terms(text):
     return [term for term in UNSUPPORTED_TERMS if term in text.lower()]
 
 
-def run_evaluation(washer_name, washer):
+def run_evaluation(washer_name, washer, examples=None):
+    if examples is None:
+        examples = EXAMPLES
+    if not examples:
+        raise ValueError("Dataset must not be empty.")
+
     results = []
     total_checks = 0
     passed_checks = 0
@@ -173,7 +177,7 @@ def run_evaluation(washer_name, washer):
     rewrites = 0
     unsupported_outputs = 0
 
-    for example in EXAMPLES:
+    for example in examples:
         original = example["original"]
         rewritten = washer.rewrite(original)
 
@@ -209,7 +213,7 @@ def run_evaluation(washer_name, washer):
             "unsupported_terms": unsupported,
         })
 
-    count = len(EXAMPLES)
+    count = len(examples)
 
     return {
         "washer": washer_name,
@@ -288,4 +292,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

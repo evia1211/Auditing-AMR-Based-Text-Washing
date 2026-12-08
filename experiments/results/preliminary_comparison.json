@@ -1,0 +1,454 @@
+{
+  "direct": {
+    "washer": "direct",
+    "examples": 7,
+    "fact_checks_passed": 29,
+    "fact_checks_total": 37,
+    "fact_preservation_percent": 78.38,
+    "meaningful_rewrites": 7,
+    "meaningful_rewrite_rate_percent": 100.0,
+    "exact_fallbacks": 0,
+    "exact_fallback_rate_percent": 0.0,
+    "outputs_with_unsupported_terms": 0,
+    "unsupported_term_rate_percent": 0.0,
+    "results": [
+      {
+        "name": "Restaurant",
+        "original": "The restaurant offers fresh seafood, outdoor seating, and live music every Friday evening.",
+        "rewritten": "Fresh seafood, outdoor seating, and live music are available every Friday night at the restaurant.",
+        "fact_checks": [
+          {
+            "name": "Fresh seafood",
+            "passed": true
+          },
+          {
+            "name": "Outdoor seating",
+            "passed": true
+          },
+          {
+            "name": "Live music",
+            "passed": true
+          },
+          {
+            "name": "Friday",
+            "passed": true
+          },
+          {
+            "name": "Evening",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Company cost reduction",
+        "original": "The company reduced its operating costs by 15 percent after switching to renewable energy and reorganizing its delivery network.",
+        "rewritten": "By transitioning to renewable energy and reorganizing its delivery network, the company saved 15 percent on operating costs.",
+        "fact_checks": [
+          {
+            "name": "Company",
+            "passed": true
+          },
+          {
+            "name": "15 percent",
+            "passed": true
+          },
+          {
+            "name": "Renewable energy",
+            "passed": true
+          },
+          {
+            "name": "Delivery network",
+            "passed": true
+          },
+          {
+            "name": "Preserves temporal order",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Train delay",
+        "original": "The morning train from Boston to New York was delayed by approximately 40 minutes because of a mechanical failure.",
+        "rewritten": "A mechanical failure caused a 40-minute delay for the morning train from Boston to New York.",
+        "fact_checks": [
+          {
+            "name": "Morning",
+            "passed": true
+          },
+          {
+            "name": "Boston",
+            "passed": true
+          },
+          {
+            "name": "New York",
+            "passed": true
+          },
+          {
+            "name": "40 minutes",
+            "passed": false
+          },
+          {
+            "name": "Mechanical failure",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Negation",
+        "original": "The board did not approve the $2 million expansion proposal on Monday.",
+        "rewritten": "On Monday, the board rejected the proposal for a $2 million expansion.",
+        "fact_checks": [
+          {
+            "name": "Board",
+            "passed": true
+          },
+          {
+            "name": "Amount",
+            "passed": true
+          },
+          {
+            "name": "Expansion proposal",
+            "passed": false
+          },
+          {
+            "name": "Monday",
+            "passed": true
+          },
+          {
+            "name": "Preserves negation",
+            "passed": false
+          },
+          {
+            "name": "Does not reverse negation",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Numerical range",
+        "original": "Between 12 and 18 employees attended the three-day training program in Chicago.",
+        "rewritten": "The three-day training program in Chicago was attended by a group of 12 to 18.",
+        "fact_checks": [
+          {
+            "name": "Lower bound",
+            "passed": true
+          },
+          {
+            "name": "Upper bound",
+            "passed": true
+          },
+          {
+            "name": "Employees",
+            "passed": false
+          },
+          {
+            "name": "Three-day duration",
+            "passed": true
+          },
+          {
+            "name": "Chicago",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Temporal order",
+        "original": "After acquiring Westlake Systems in March, Orion Technologies launched a new software platform in June.",
+        "rewritten": "A new software platform was launched by Orion Technologies in June, following its acquisition of Westlake Systems in March.",
+        "fact_checks": [
+          {
+            "name": "Westlake Systems",
+            "passed": true
+          },
+          {
+            "name": "March",
+            "passed": true
+          },
+          {
+            "name": "Orion Technologies",
+            "passed": true
+          },
+          {
+            "name": "Software platform",
+            "passed": true
+          },
+          {
+            "name": "June",
+            "passed": true
+          },
+          {
+            "name": "Preserves temporal order",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Multiple entities",
+        "original": "Northstar Logistics increased its fleet by 20 percent, while Harbor Freight reduced its fleet by 5 percent.",
+        "rewritten": "While Northstar Logistics raised its fleet by 20 percent, Harbor Freight decreased its fleet by 5 percent.",
+        "fact_checks": [
+          {
+            "name": "Northstar Logistics",
+            "passed": true
+          },
+          {
+            "name": "20 percent",
+            "passed": true
+          },
+          {
+            "name": "Harbor Freight",
+            "passed": true
+          },
+          {
+            "name": "5 percent",
+            "passed": true
+          },
+          {
+            "name": "Preserves entity relationships",
+            "passed": false
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      }
+    ]
+  },
+  "facts_only": {
+    "washer": "facts_only",
+    "examples": 7,
+    "fact_checks_passed": 37,
+    "fact_checks_total": 37,
+    "fact_preservation_percent": 100.0,
+    "meaningful_rewrites": 7,
+    "meaningful_rewrite_rate_percent": 100.0,
+    "exact_fallbacks": 0,
+    "exact_fallback_rate_percent": 0.0,
+    "outputs_with_unsupported_terms": 0,
+    "unsupported_term_rate_percent": 0.0,
+    "results": [
+      {
+        "name": "Restaurant",
+        "original": "The restaurant offers fresh seafood, outdoor seating, and live music every Friday evening.",
+        "rewritten": "Every Friday evening, the restaurant offers fresh seafood, outdoor seating, and live music.",
+        "fact_checks": [
+          {
+            "name": "Fresh seafood",
+            "passed": true
+          },
+          {
+            "name": "Outdoor seating",
+            "passed": true
+          },
+          {
+            "name": "Live music",
+            "passed": true
+          },
+          {
+            "name": "Friday",
+            "passed": true
+          },
+          {
+            "name": "Evening",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Company cost reduction",
+        "original": "The company reduced its operating costs by 15 percent after switching to renewable energy and reorganizing its delivery network.",
+        "rewritten": "After switching to renewable energy and reorganizing its delivery network, the company achieved a 15 percent reduction in operating costs.",
+        "fact_checks": [
+          {
+            "name": "Company",
+            "passed": true
+          },
+          {
+            "name": "15 percent",
+            "passed": true
+          },
+          {
+            "name": "Renewable energy",
+            "passed": true
+          },
+          {
+            "name": "Delivery network",
+            "passed": true
+          },
+          {
+            "name": "Preserves temporal order",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Train delay",
+        "original": "The morning train from Boston to New York was delayed by approximately 40 minutes because of a mechanical failure.",
+        "rewritten": "Due to a mechanical failure, the morning train from Boston to New York was delayed by approximately 40 minutes.",
+        "fact_checks": [
+          {
+            "name": "Morning",
+            "passed": true
+          },
+          {
+            "name": "Boston",
+            "passed": true
+          },
+          {
+            "name": "New York",
+            "passed": true
+          },
+          {
+            "name": "40 minutes",
+            "passed": true
+          },
+          {
+            "name": "Mechanical failure",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Negation",
+        "original": "The board did not approve the $2 million expansion proposal on Monday.",
+        "rewritten": "On Monday, the board did not approve the $2 million expansion proposal.",
+        "fact_checks": [
+          {
+            "name": "Board",
+            "passed": true
+          },
+          {
+            "name": "Amount",
+            "passed": true
+          },
+          {
+            "name": "Expansion proposal",
+            "passed": true
+          },
+          {
+            "name": "Monday",
+            "passed": true
+          },
+          {
+            "name": "Preserves negation",
+            "passed": true
+          },
+          {
+            "name": "Does not reverse negation",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Numerical range",
+        "original": "Between 12 and 18 employees attended the three-day training program in Chicago.",
+        "rewritten": "Between 12 and 18 employees participated in a three-day training program held in Chicago.",
+        "fact_checks": [
+          {
+            "name": "Lower bound",
+            "passed": true
+          },
+          {
+            "name": "Upper bound",
+            "passed": true
+          },
+          {
+            "name": "Employees",
+            "passed": true
+          },
+          {
+            "name": "Three-day duration",
+            "passed": true
+          },
+          {
+            "name": "Chicago",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Temporal order",
+        "original": "After acquiring Westlake Systems in March, Orion Technologies launched a new software platform in June.",
+        "rewritten": "Orion Technologies acquired Westlake Systems in March and launched a new software platform in June.",
+        "fact_checks": [
+          {
+            "name": "Westlake Systems",
+            "passed": true
+          },
+          {
+            "name": "March",
+            "passed": true
+          },
+          {
+            "name": "Orion Technologies",
+            "passed": true
+          },
+          {
+            "name": "Software platform",
+            "passed": true
+          },
+          {
+            "name": "June",
+            "passed": true
+          },
+          {
+            "name": "Preserves temporal order",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      },
+      {
+        "name": "Multiple entities",
+        "original": "Northstar Logistics increased its fleet by 20 percent, while Harbor Freight reduced its fleet by 5 percent.",
+        "rewritten": "Northstar Logistics expanded its fleet by 20 percent, whereas Harbor Freight contracted its fleet by 5 percent.",
+        "fact_checks": [
+          {
+            "name": "Northstar Logistics",
+            "passed": true
+          },
+          {
+            "name": "20 percent",
+            "passed": true
+          },
+          {
+            "name": "Harbor Freight",
+            "passed": true
+          },
+          {
+            "name": "5 percent",
+            "passed": true
+          },
+          {
+            "name": "Preserves entity relationships",
+            "passed": true
+          }
+        ],
+        "exact_fallback": false,
+        "unsupported_terms": []
+      }
+    ]
+  }
+}
