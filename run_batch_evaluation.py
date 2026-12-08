@@ -5,22 +5,48 @@ from pathlib import Path
 
 import torch
 
-from src.washer import create_washer
+from src.washer import FactsOnlyConfig, create_washer
 from compare_washers import run_evaluation
+
+
+def initialize_washer(name):
+    if name == "facts_only_strict":
+        config = FactsOnlyConfig(
+            strict_facts_only=True
+        )
+
+        return create_washer(
+            "facts_only",
+            config,
+        )
+
+    return create_washer(name)
 
 
 def main():
     parser = argparse.ArgumentParser()
 
-    parser.add_argument("--dataset", required=True)
+    parser.add_argument(
+        "--dataset",
+        required=True,
+    )
 
     parser.add_argument(
         "--washer",
-        choices=["direct", "facts_only", "both"],
+        choices=[
+            "direct",
+            "facts_only",
+            "facts_only_strict",
+            "both",
+            "all",
+        ],
         default="both",
     )
 
-    parser.add_argument("--output", required=True)
+    parser.add_argument(
+        "--output",
+        required=True,
+    )
 
     args = parser.parse_args()
 
@@ -33,33 +59,23 @@ def main():
     if not examples:
         raise ValueError("Dataset must not be empty.")
 
-    washer_names = (
-        ["direct", "facts_only"]
-        if args.washer == "both"
-        else [args.washer]
-    )
+    if args.washer == "both":
+        washer_names = [
+            "direct",
+            "facts_only",
+        ]
+
+    elif args.washer == "all":
+        washer_names = [
+            "direct",
+            "facts_only",
+            "facts_only_strict",
+        ]
+
+    else:
+        washer_names = [args.washer]
 
     all_results = {}
-
-    print(f"Dataset: {dataset_path}")
-    print(f"Examples: {len(examples)}")
-
-    for name in washer_names:
-        print(f"\n========== {name.upper()} ==========")
-
-        washer = create_washer(name)
-
-        all_results[name] = run_evaluation(
-            name,
-            washer,
-            examples,
-        )
-
-        del washer
-        gc.collect()
-
-        if torch.cuda.is_available():
-            torch.cuda.empty_cache()
 
     output_path = Path(args.output)
 
@@ -68,36 +84,70 @@ def main():
         exist_ok=True,
     )
 
-    output_path.write_text(
-        json.dumps(all_results, indent=2),
-        encoding="utf-8",
-    )
+    print(f"Dataset: {dataset_path}")
+    print(f"Examples: {len(examples)}")
 
-    print("\n========== FINAL SUMMARY ==========")
+    for name in washer_names:
+        print(f"\nWasher: {name}")
+
+        washer = initialize_washer(name)
+
+        evaluation_name = (
+            "facts_only"
+            if name == "facts_only_strict"
+            else name
+        )
+
+        result = run_evaluation(
+            evaluation_name,
+            washer,
+            examples,
+        )
+
+        result["washer"] = name
+
+        all_results[name] = result
+
+        output_path.write_text(
+            json.dumps(all_results, indent=2),
+            encoding="utf-8",
+        )
+
+        del washer
+
+        gc.collect()
+
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+
+    print("\nFinal summary:")
 
     for name, result in all_results.items():
-        print(f"\n{name.upper()}")
-        print(f"Examples: {result['examples']}")
+        print(f"\nWasher: {name}")
 
         print(
-            f"Fact preservation: "
+            f"Examples: {result['examples']}"
+        )
+
+        print(
+            "Fact preservation: "
             f"{result['fact_checks_passed']}/"
             f"{result['fact_checks_total']} "
             f"({result['fact_preservation_percent']}%)"
         )
 
         print(
-            f"Rewrite rate: "
+            "Rewrite rate: "
             f"{result['meaningful_rewrite_rate_percent']}%"
         )
 
         print(
-            f"Exact fallback rate: "
+            "Exact fallback rate: "
             f"{result['exact_fallback_rate_percent']}%"
         )
 
         print(
-            f"Unsupported-term rate: "
+            "Unsupported-term rate: "
             f"{result['unsupported_term_rate_percent']}%"
         )
 

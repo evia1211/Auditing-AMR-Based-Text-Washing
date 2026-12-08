@@ -1,0 +1,46 @@
+[
+  {
+    "implementation": "Direct baseline",
+    "examples": 70,
+    "passed": 236,
+    "total": 288,
+    "preservation": 81.94,
+    "rewrite_rate": 98.57,
+    "unchanged": 1,
+    "unchanged_rate": 1.43,
+    "unsupported_rate": 0.0
+  },
+  {
+    "implementation": "Facts-only V1",
+    "examples": 70,
+    "passed": 263,
+    "total": 288,
+    "preservation": 91.32,
+    "rewrite_rate": 97.14,
+    "unchanged": 2,
+    "unchanged_rate": 2.86,
+    "unsupported_rate": 0.0
+  },
+  {
+    "implementation": "Source-assisted V2",
+    "examples": 70,
+    "passed": 278,
+    "total": 288,
+    "preservation": 96.53,
+    "rewrite_rate": 74.29,
+    "unchanged": 18,
+    "unchanged_rate": 25.71,
+    "unsupported_rate": 2.86
+  },
+  {
+    "implementation": "Strict facts-only V2",
+    "examples": 70,
+    "passed": 267,
+    "total": 288,
+    "preservation": 92.71,
+    "rewrite_rate": 90.0,
+    "unchanged": 7,
+    "unchanged_rate": 10.0,
+    "unsupported_rate": 2.86
+  }
+]
