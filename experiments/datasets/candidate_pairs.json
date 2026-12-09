@@ -1,0 +1,562 @@
+[
+  {
+    "id": "basic-001",
+    "category": "basic",
+    "anchor": "The museum opens at 7 AM on Monday.",
+    "candidate_a": "On Monday, the museum opens at 7 AM.",
+    "candidate_b": "Opening time for the museum on Monday is 7 AM."
+  },
+  {
+    "id": "basic-002",
+    "category": "basic",
+    "anchor": "The library opens at 8 AM on Tuesday.",
+    "candidate_a": "On Tuesday, the library opens at 8 AM.",
+    "candidate_b": "Opening time for the library on Tuesday is 8 AM."
+  },
+  {
+    "id": "basic-003",
+    "category": "basic",
+    "anchor": "The community center opens at 9 AM on Wednesday.",
+    "candidate_a": "On Wednesday, the community center opens at 9 AM.",
+    "candidate_b": "Opening time for the community center on Wednesday is 9 AM."
+  },
+  {
+    "id": "basic-004",
+    "category": "basic",
+    "anchor": "The clinic opens at 10 AM on Thursday.",
+    "candidate_a": "On Thursday, the clinic opens at 10 AM.",
+    "candidate_b": "Opening time for the clinic on Thursday is 10 AM."
+  },
+  {
+    "id": "basic-005",
+    "category": "basic",
+    "anchor": "The school opens at 11 AM on Friday.",
+    "candidate_a": "On Friday, the school opens at 11 AM.",
+    "candidate_b": "Opening time for the school on Friday is 11 AM."
+  },
+  {
+    "id": "basic-006",
+    "category": "basic",
+    "anchor": "The research institute opens at 7 AM on Saturday.",
+    "candidate_a": "On Saturday, the research institute opens at 7 AM.",
+    "candidate_b": "Opening time for the research institute on Saturday is 7 AM."
+  },
+  {
+    "id": "basic-007",
+    "category": "basic",
+    "anchor": "The arts council opens at 8 AM on Sunday.",
+    "candidate_a": "On Sunday, the arts council opens at 8 AM.",
+    "candidate_b": "Opening time for the arts council on Sunday is 8 AM."
+  },
+  {
+    "id": "basic-008",
+    "category": "basic",
+    "anchor": "The training center opens at 9 AM on Monday.",
+    "candidate_a": "On Monday, the training center opens at 9 AM.",
+    "candidate_b": "Opening time for the training center on Monday is 9 AM."
+  },
+  {
+    "id": "quantity-001",
+    "category": "quantity",
+    "anchor": "The museum purchased 12 chairs on Monday.",
+    "candidate_a": "On Monday, the museum bought 12 chairs.",
+    "candidate_b": "A purchase of 12 chairs was made by the museum on Monday."
+  },
+  {
+    "id": "quantity-002",
+    "category": "quantity",
+    "anchor": "The library purchased 19 chairs on Tuesday.",
+    "candidate_a": "On Tuesday, the library bought 19 chairs.",
+    "candidate_b": "A purchase of 19 chairs was made by the library on Tuesday."
+  },
+  {
+    "id": "quantity-003",
+    "category": "quantity",
+    "anchor": "The community center purchased 26 chairs on Wednesday.",
+    "candidate_a": "On Wednesday, the community center bought 26 chairs.",
+    "candidate_b": "A purchase of 26 chairs was made by the community center on Wednesday."
+  },
+  {
+    "id": "quantity-004",
+    "category": "quantity",
+    "anchor": "The clinic purchased 33 chairs on Thursday.",
+    "candidate_a": "On Thursday, the clinic bought 33 chairs.",
+    "candidate_b": "A purchase of 33 chairs was made by the clinic on Thursday."
+  },
+  {
+    "id": "quantity-005",
+    "category": "quantity",
+    "anchor": "The school purchased 40 chairs on Friday.",
+    "candidate_a": "On Friday, the school bought 40 chairs.",
+    "candidate_b": "A purchase of 40 chairs was made by the school on Friday."
+  },
+  {
+    "id": "quantity-006",
+    "category": "quantity",
+    "anchor": "The research institute purchased 47 chairs on Saturday.",
+    "candidate_a": "On Saturday, the research institute bought 47 chairs.",
+    "candidate_b": "A purchase of 47 chairs was made by the research institute on Saturday."
+  },
+  {
+    "id": "quantity-007",
+    "category": "quantity",
+    "anchor": "The arts council purchased 54 chairs on Sunday.",
+    "candidate_a": "On Sunday, the arts council bought 54 chairs.",
+    "candidate_b": "A purchase of 54 chairs was made by the arts council on Sunday."
+  },
+  {
+    "id": "quantity-008",
+    "category": "quantity",
+    "anchor": "The training center purchased 61 chairs on Monday.",
+    "candidate_a": "On Monday, the training center bought 61 chairs.",
+    "candidate_b": "A purchase of 61 chairs was made by the training center on Monday."
+  },
+  {
+    "id": "range-001",
+    "category": "range",
+    "anchor": "Between 12 and 18 volunteers attended the museum meeting on Monday.",
+    "candidate_a": "On Monday, between 12 and 18 volunteers attended the museum meeting.",
+    "candidate_b": "Attendance by volunteers at the museum meeting on Monday ranged from 12 to 18."
+  },
+  {
+    "id": "range-002",
+    "category": "range",
+    "anchor": "Between 19 and 25 volunteers attended the library meeting on Tuesday.",
+    "candidate_a": "On Tuesday, between 19 and 25 volunteers attended the library meeting.",
+    "candidate_b": "Attendance by volunteers at the library meeting on Tuesday ranged from 19 to 25."
+  },
+  {
+    "id": "range-003",
+    "category": "range",
+    "anchor": "Between 26 and 32 volunteers attended the community center meeting on Wednesday.",
+    "candidate_a": "On Wednesday, between 26 and 32 volunteers attended the community center meeting.",
+    "candidate_b": "Attendance by volunteers at the community center meeting on Wednesday ranged from 26 to 32."
+  },
+  {
+    "id": "range-004",
+    "category": "range",
+    "anchor": "Between 33 and 39 volunteers attended the clinic meeting on Thursday.",
+    "candidate_a": "On Thursday, between 33 and 39 volunteers attended the clinic meeting.",
+    "candidate_b": "Attendance by volunteers at the clinic meeting on Thursday ranged from 33 to 39."
+  },
+  {
+    "id": "range-005",
+    "category": "range",
+    "anchor": "Between 40 and 46 volunteers attended the school meeting on Friday.",
+    "candidate_a": "On Friday, between 40 and 46 volunteers attended the school meeting.",
+    "candidate_b": "Attendance by volunteers at the school meeting on Friday ranged from 40 to 46."
+  },
+  {
+    "id": "range-006",
+    "category": "range",
+    "anchor": "Between 47 and 53 volunteers attended the research institute meeting on Saturday.",
+    "candidate_a": "On Saturday, between 47 and 53 volunteers attended the research institute meeting.",
+    "candidate_b": "Attendance by volunteers at the research institute meeting on Saturday ranged from 47 to 53."
+  },
+  {
+    "id": "range-007",
+    "category": "range",
+    "anchor": "Between 54 and 60 volunteers attended the arts council meeting on Sunday.",
+    "candidate_a": "On Sunday, between 54 and 60 volunteers attended the arts council meeting.",
+    "candidate_b": "Attendance by volunteers at the arts council meeting on Sunday ranged from 54 to 60."
+  },
+  {
+    "id": "range-008",
+    "category": "range",
+    "anchor": "Between 61 and 67 volunteers attended the training center meeting on Monday.",
+    "candidate_a": "On Monday, between 61 and 67 volunteers attended the training center meeting.",
+    "candidate_b": "Attendance by volunteers at the training center meeting on Monday ranged from 61 to 67."
+  },
+  {
+    "id": "negation-001",
+    "category": "negation",
+    "anchor": "The museum did not publish its report on Monday.",
+    "candidate_a": "On Monday, the museum did not release its report.",
+    "candidate_b": "The report was not published by the museum on Monday."
+  },
+  {
+    "id": "negation-002",
+    "category": "negation",
+    "anchor": "The library did not publish its report on Tuesday.",
+    "candidate_a": "On Tuesday, the library did not release its report.",
+    "candidate_b": "The report was not published by the library on Tuesday."
+  },
+  {
+    "id": "negation-003",
+    "category": "negation",
+    "anchor": "The community center did not publish its report on Wednesday.",
+    "candidate_a": "On Wednesday, the community center did not release its report.",
+    "candidate_b": "The report was not published by the community center on Wednesday."
+  },
+  {
+    "id": "negation-004",
+    "category": "negation",
+    "anchor": "The clinic did not publish its report on Thursday.",
+    "candidate_a": "On Thursday, the clinic did not release its report.",
+    "candidate_b": "The report was not published by the clinic on Thursday."
+  },
+  {
+    "id": "negation-005",
+    "category": "negation",
+    "anchor": "The school did not publish its report on Friday.",
+    "candidate_a": "On Friday, the school did not release its report.",
+    "candidate_b": "The report was not published by the school on Friday."
+  },
+  {
+    "id": "negation-006",
+    "category": "negation",
+    "anchor": "The research institute did not publish its report on Saturday.",
+    "candidate_a": "On Saturday, the research institute did not release its report.",
+    "candidate_b": "The report was not published by the research institute on Saturday."
+  },
+  {
+    "id": "negation-007",
+    "category": "negation",
+    "anchor": "The arts council did not publish its report on Sunday.",
+    "candidate_a": "On Sunday, the arts council did not release its report.",
+    "candidate_b": "The report was not published by the arts council on Sunday."
+  },
+  {
+    "id": "negation-008",
+    "category": "negation",
+    "anchor": "The training center did not publish its report on Monday.",
+    "candidate_a": "On Monday, the training center did not release its report.",
+    "candidate_b": "The report was not published by the training center on Monday."
+  },
+  {
+    "id": "temporal-001",
+    "category": "temporal",
+    "anchor": "The museum inspected the equipment before repairing it on Monday.",
+    "candidate_a": "Before repairing the equipment on Monday, the museum inspected it.",
+    "candidate_b": "The equipment was inspected by the museum prior to its repair on Monday."
+  },
+  {
+    "id": "temporal-002",
+    "category": "temporal",
+    "anchor": "The library inspected the equipment before repairing it on Tuesday.",
+    "candidate_a": "Before repairing the equipment on Tuesday, the library inspected it.",
+    "candidate_b": "The equipment was inspected by the library prior to its repair on Tuesday."
+  },
+  {
+    "id": "temporal-003",
+    "category": "temporal",
+    "anchor": "The community center inspected the equipment before repairing it on Wednesday.",
+    "candidate_a": "Before repairing the equipment on Wednesday, the community center inspected it.",
+    "candidate_b": "The equipment was inspected by the community center prior to its repair on Wednesday."
+  },
+  {
+    "id": "temporal-004",
+    "category": "temporal",
+    "anchor": "The clinic inspected the equipment before repairing it on Thursday.",
+    "candidate_a": "Before repairing the equipment on Thursday, the clinic inspected it.",
+    "candidate_b": "The equipment was inspected by the clinic prior to its repair on Thursday."
+  },
+  {
+    "id": "temporal-005",
+    "category": "temporal",
+    "anchor": "The school inspected the equipment before repairing it on Friday.",
+    "candidate_a": "Before repairing the equipment on Friday, the school inspected it.",
+    "candidate_b": "The equipment was inspected by the school prior to its repair on Friday."
+  },
+  {
+    "id": "temporal-006",
+    "category": "temporal",
+    "anchor": "The research institute inspected the equipment before repairing it on Saturday.",
+    "candidate_a": "Before repairing the equipment on Saturday, the research institute inspected it.",
+    "candidate_b": "The equipment was inspected by the research institute prior to its repair on Saturday."
+  },
+  {
+    "id": "temporal-007",
+    "category": "temporal",
+    "anchor": "The arts council inspected the equipment before repairing it on Sunday.",
+    "candidate_a": "Before repairing the equipment on Sunday, the arts council inspected it.",
+    "candidate_b": "The equipment was inspected by the arts council prior to its repair on Sunday."
+  },
+  {
+    "id": "temporal-008",
+    "category": "temporal",
+    "anchor": "The training center inspected the equipment before repairing it on Monday.",
+    "candidate_a": "Before repairing the equipment on Monday, the training center inspected it.",
+    "candidate_b": "The equipment was inspected by the training center prior to its repair on Monday."
+  },
+  {
+    "id": "entity-001",
+    "category": "entity",
+    "anchor": "The museum lent 12 tables to the clinic on Monday.",
+    "candidate_a": "On Monday, the museum loaned 12 tables to the clinic.",
+    "candidate_b": "The clinic borrowed 12 tables from the museum on Monday."
+  },
+  {
+    "id": "entity-002",
+    "category": "entity",
+    "anchor": "The library lent 19 tables to the school on Tuesday.",
+    "candidate_a": "On Tuesday, the library loaned 19 tables to the school.",
+    "candidate_b": "The school borrowed 19 tables from the library on Tuesday."
+  },
+  {
+    "id": "entity-003",
+    "category": "entity",
+    "anchor": "The community center lent 26 tables to the research institute on Wednesday.",
+    "candidate_a": "On Wednesday, the community center loaned 26 tables to the research institute.",
+    "candidate_b": "The research institute borrowed 26 tables from the community center on Wednesday."
+  },
+  {
+    "id": "entity-004",
+    "category": "entity",
+    "anchor": "The clinic lent 33 tables to the arts council on Thursday.",
+    "candidate_a": "On Thursday, the clinic loaned 33 tables to the arts council.",
+    "candidate_b": "The arts council borrowed 33 tables from the clinic on Thursday."
+  },
+  {
+    "id": "entity-005",
+    "category": "entity",
+    "anchor": "The school lent 40 tables to the training center on Friday.",
+    "candidate_a": "On Friday, the school loaned 40 tables to the training center.",
+    "candidate_b": "The training center borrowed 40 tables from the school on Friday."
+  },
+  {
+    "id": "entity-006",
+    "category": "entity",
+    "anchor": "The research institute lent 47 tables to the museum on Saturday.",
+    "candidate_a": "On Saturday, the research institute loaned 47 tables to the museum.",
+    "candidate_b": "The museum borrowed 47 tables from the research institute on Saturday."
+  },
+  {
+    "id": "entity-007",
+    "category": "entity",
+    "anchor": "The arts council lent 54 tables to the library on Sunday.",
+    "candidate_a": "On Sunday, the arts council loaned 54 tables to the library.",
+    "candidate_b": "The library borrowed 54 tables from the arts council on Sunday."
+  },
+  {
+    "id": "entity-008",
+    "category": "entity",
+    "anchor": "The training center lent 61 tables to the community center on Monday.",
+    "candidate_a": "On Monday, the training center loaned 61 tables to the community center.",
+    "candidate_b": "The community center borrowed 61 tables from the training center on Monday."
+  },
+  {
+    "id": "causal-001",
+    "category": "causal",
+    "anchor": "The museum canceled its outdoor meeting on Monday because of heavy rain.",
+    "candidate_a": "Because of heavy rain, the museum canceled its outdoor meeting on Monday.",
+    "candidate_b": "Heavy rain caused the museum to cancel its outdoor meeting on Monday."
+  },
+  {
+    "id": "causal-002",
+    "category": "causal",
+    "anchor": "The library canceled its outdoor meeting on Tuesday because of heavy rain.",
+    "candidate_a": "Because of heavy rain, the library canceled its outdoor meeting on Tuesday.",
+    "candidate_b": "Heavy rain caused the library to cancel its outdoor meeting on Tuesday."
+  },
+  {
+    "id": "causal-003",
+    "category": "causal",
+    "anchor": "The community center canceled its outdoor meeting on Wednesday because of heavy rain.",
+    "candidate_a": "Because of heavy rain, the community center canceled its outdoor meeting on Wednesday.",
+    "candidate_b": "Heavy rain caused the community center to cancel its outdoor meeting on Wednesday."
+  },
+  {
+    "id": "causal-004",
+    "category": "causal",
+    "anchor": "The clinic canceled its outdoor meeting on Thursday because of heavy rain.",
+    "candidate_a": "Because of heavy rain, the clinic canceled its outdoor meeting on Thursday.",
+    "candidate_b": "Heavy rain caused the clinic to cancel its outdoor meeting on Thursday."
+  },
+  {
+    "id": "causal-005",
+    "category": "causal",
+    "anchor": "The school canceled its outdoor meeting on Friday because of heavy rain.",
+    "candidate_a": "Because of heavy rain, the school canceled its outdoor meeting on Friday.",
+    "candidate_b": "Heavy rain caused the school to cancel its outdoor meeting on Friday."
+  },
+  {
+    "id": "causal-006",
+    "category": "causal",
+    "anchor": "The research institute canceled its outdoor meeting on Saturday because of heavy rain.",
+    "candidate_a": "Because of heavy rain, the research institute canceled its outdoor meeting on Saturday.",
+    "candidate_b": "Heavy rain caused the research institute to cancel its outdoor meeting on Saturday."
+  },
+  {
+    "id": "causal-007",
+    "category": "causal",
+    "anchor": "The arts council canceled its outdoor meeting on Sunday because of heavy rain.",
+    "candidate_a": "Because of heavy rain, the arts council canceled its outdoor meeting on Sunday.",
+    "candidate_b": "Heavy rain caused the arts council to cancel its outdoor meeting on Sunday."
+  },
+  {
+    "id": "causal-008",
+    "category": "causal",
+    "anchor": "The training center canceled its outdoor meeting on Monday because of heavy rain.",
+    "candidate_a": "Because of heavy rain, the training center canceled its outdoor meeting on Monday.",
+    "candidate_b": "Heavy rain caused the training center to cancel its outdoor meeting on Monday."
+  },
+  {
+    "id": "conditional-001",
+    "category": "conditional",
+    "anchor": "The museum permits entry only if visitors show identification.",
+    "candidate_a": "Visitors may enter the museum only if they show identification.",
+    "candidate_b": "Showing identification is required for visitors to enter the museum."
+  },
+  {
+    "id": "conditional-002",
+    "category": "conditional",
+    "anchor": "The library permits entry only if visitors show identification.",
+    "candidate_a": "Visitors may enter the library only if they show identification.",
+    "candidate_b": "Showing identification is required for visitors to enter the library."
+  },
+  {
+    "id": "conditional-003",
+    "category": "conditional",
+    "anchor": "The community center permits entry only if visitors show identification.",
+    "candidate_a": "Visitors may enter the community center only if they show identification.",
+    "candidate_b": "Showing identification is required for visitors to enter the community center."
+  },
+  {
+    "id": "conditional-004",
+    "category": "conditional",
+    "anchor": "The clinic permits entry only if visitors show identification.",
+    "candidate_a": "Visitors may enter the clinic only if they show identification.",
+    "candidate_b": "Showing identification is required for visitors to enter the clinic."
+  },
+  {
+    "id": "conditional-005",
+    "category": "conditional",
+    "anchor": "The school permits entry only if visitors show identification.",
+    "candidate_a": "Visitors may enter the school only if they show identification.",
+    "candidate_b": "Showing identification is required for visitors to enter the school."
+  },
+  {
+    "id": "conditional-006",
+    "category": "conditional",
+    "anchor": "The research institute permits entry only if visitors show identification.",
+    "candidate_a": "Visitors may enter the research institute only if they show identification.",
+    "candidate_b": "Showing identification is required for visitors to enter the research institute."
+  },
+  {
+    "id": "conditional-007",
+    "category": "conditional",
+    "anchor": "The arts council permits entry only if visitors show identification.",
+    "candidate_a": "Visitors may enter the arts council only if they show identification.",
+    "candidate_b": "Showing identification is required for visitors to enter the arts council."
+  },
+  {
+    "id": "conditional-008",
+    "category": "conditional",
+    "anchor": "The training center permits entry only if visitors show identification.",
+    "candidate_a": "Visitors may enter the training center only if they show identification.",
+    "candidate_b": "Showing identification is required for visitors to enter the training center."
+  },
+  {
+    "id": "uncertainty-001",
+    "category": "uncertainty",
+    "anchor": "The museum estimates that approximately 12 people will attend the event on Monday.",
+    "candidate_a": "According to the museum, about 12 people are expected to attend the event on Monday.",
+    "candidate_b": "The estimated attendance for the event on Monday, according to the museum, is approximately 12 people."
+  },
+  {
+    "id": "uncertainty-002",
+    "category": "uncertainty",
+    "anchor": "The library estimates that approximately 19 people will attend the event on Tuesday.",
+    "candidate_a": "According to the library, about 19 people are expected to attend the event on Tuesday.",
+    "candidate_b": "The estimated attendance for the event on Tuesday, according to the library, is approximately 19 people."
+  },
+  {
+    "id": "uncertainty-003",
+    "category": "uncertainty",
+    "anchor": "The community center estimates that approximately 26 people will attend the event on Wednesday.",
+    "candidate_a": "According to the community center, about 26 people are expected to attend the event on Wednesday.",
+    "candidate_b": "The estimated attendance for the event on Wednesday, according to the community center, is approximately 26 people."
+  },
+  {
+    "id": "uncertainty-004",
+    "category": "uncertainty",
+    "anchor": "The clinic estimates that approximately 33 people will attend the event on Thursday.",
+    "candidate_a": "According to the clinic, about 33 people are expected to attend the event on Thursday.",
+    "candidate_b": "The estimated attendance for the event on Thursday, according to the clinic, is approximately 33 people."
+  },
+  {
+    "id": "uncertainty-005",
+    "category": "uncertainty",
+    "anchor": "The school estimates that approximately 40 people will attend the event on Friday.",
+    "candidate_a": "According to the school, about 40 people are expected to attend the event on Friday.",
+    "candidate_b": "The estimated attendance for the event on Friday, according to the school, is approximately 40 people."
+  },
+  {
+    "id": "uncertainty-006",
+    "category": "uncertainty",
+    "anchor": "The research institute estimates that approximately 47 people will attend the event on Saturday.",
+    "candidate_a": "According to the research institute, about 47 people are expected to attend the event on Saturday.",
+    "candidate_b": "The estimated attendance for the event on Saturday, according to the research institute, is approximately 47 people."
+  },
+  {
+    "id": "uncertainty-007",
+    "category": "uncertainty",
+    "anchor": "The arts council estimates that approximately 54 people will attend the event on Sunday.",
+    "candidate_a": "According to the arts council, about 54 people are expected to attend the event on Sunday.",
+    "candidate_b": "The estimated attendance for the event on Sunday, according to the arts council, is approximately 54 people."
+  },
+  {
+    "id": "uncertainty-008",
+    "category": "uncertainty",
+    "anchor": "The training center estimates that approximately 61 people will attend the event on Monday.",
+    "candidate_a": "According to the training center, about 61 people are expected to attend the event on Monday.",
+    "candidate_b": "The estimated attendance for the event on Monday, according to the training center, is approximately 61 people."
+  },
+  {
+    "id": "paragraph-001",
+    "category": "paragraph",
+    "anchor": "The museum opened a new office on Monday. It hired 12 employees for that office.",
+    "candidate_a": "On Monday, the museum opened a new office. It recruited 12 employees for the office.",
+    "candidate_b": "A new office was opened by the museum on Monday. The museum hired 12 employees for this office."
+  },
+  {
+    "id": "paragraph-002",
+    "category": "paragraph",
+    "anchor": "The library opened a new office on Tuesday. It hired 19 employees for that office.",
+    "candidate_a": "On Tuesday, the library opened a new office. It recruited 19 employees for the office.",
+    "candidate_b": "A new office was opened by the library on Tuesday. The library hired 19 employees for this office."
+  },
+  {
+    "id": "paragraph-003",
+    "category": "paragraph",
+    "anchor": "The community center opened a new office on Wednesday. It hired 26 employees for that office.",
+    "candidate_a": "On Wednesday, the community center opened a new office. It recruited 26 employees for the office.",
+    "candidate_b": "A new office was opened by the community center on Wednesday. The community center hired 26 employees for this office."
+  },
+  {
+    "id": "paragraph-004",
+    "category": "paragraph",
+    "anchor": "The clinic opened a new office on Thursday. It hired 33 employees for that office.",
+    "candidate_a": "On Thursday, the clinic opened a new office. It recruited 33 employees for the office.",
+    "candidate_b": "A new office was opened by the clinic on Thursday. The clinic hired 33 employees for this office."
+  },
+  {
+    "id": "paragraph-005",
+    "category": "paragraph",
+    "anchor": "The school opened a new office on Friday. It hired 40 employees for that office.",
+    "candidate_a": "On Friday, the school opened a new office. It recruited 40 employees for the office.",
+    "candidate_b": "A new office was opened by the school on Friday. The school hired 40 employees for this office."
+  },
+  {
+    "id": "paragraph-006",
+    "category": "paragraph",
+    "anchor": "The research institute opened a new office on Saturday. It hired 47 employees for that office.",
+    "candidate_a": "On Saturday, the research institute opened a new office. It recruited 47 employees for the office.",
+    "candidate_b": "A new office was opened by the research institute on Saturday. The research institute hired 47 employees for this office."
+  },
+  {
+    "id": "paragraph-007",
+    "category": "paragraph",
+    "anchor": "The arts council opened a new office on Sunday. It hired 54 employees for that office.",
+    "candidate_a": "On Sunday, the arts council opened a new office. It recruited 54 employees for the office.",
+    "candidate_b": "A new office was opened by the arts council on Sunday. The arts council hired 54 employees for this office."
+  },
+  {
+    "id": "paragraph-008",
+    "category": "paragraph",
+    "anchor": "The training center opened a new office on Monday. It hired 61 employees for that office.",
+    "candidate_a": "On Monday, the training center opened a new office. It recruited 61 employees for the office.",
+    "candidate_b": "A new office was opened by the training center on Monday. The training center hired 61 employees for this office."
+  }
+]
