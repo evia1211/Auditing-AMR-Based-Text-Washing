@@ -6,7 +6,7 @@ from pathlib import Path
 import torch
 
 from src.washer import FactsOnlyConfig, create_washer
-from compare_washers import run_evaluation
+from scripts.evaluation.compare_washers import run_evaluation
 
 
 def initialize_washer(name):

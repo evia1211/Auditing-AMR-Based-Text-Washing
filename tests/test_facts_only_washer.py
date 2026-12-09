@@ -1,4 +1,3 @@
-
 import json
 import re
 from pathlib import Path
@@ -293,7 +292,7 @@ def main():
         meaningful_rewrites += int(meaningful_rewrite)
         unsupported_outputs += int(bool(unsupported))
 
-        print(f"\n========== {example['name']} ==========")
+        print(f"\n{example['name']}:")
         print("Original:", example["original"])
         print("Extracted facts:", washer.last_facts)
         print("Rewritten:", rewritten)
@@ -349,13 +348,13 @@ def main():
         "results": results,
     }
 
-    output_path = Path("facts_only_evaluation.json")
+    output_path = Path("experiments/results/facts_only_evaluation.json")
     output_path.write_text(
         json.dumps(summary, indent=2),
         encoding="utf-8",
     )
 
-    print("\n========== FINAL EVALUATION ==========")
+    print("\nFINAL EVALUATION:")
     print(f"Fact preservation: {passed_checks}/{total_checks} ({preservation_score:.1f}%)")
     print(f"Meaningful rewrite rate: {rewrite_rate:.1f}%")
     print(f"Exact fallback rate: {fallback_rate:.1f}%")

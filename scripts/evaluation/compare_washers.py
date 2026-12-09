@@ -191,7 +191,7 @@ def run_evaluation(washer_name, washer, examples=None):
         rewrites += int(not fallback)
         unsupported_outputs += int(bool(unsupported))
 
-        print(f"\n--- {washer_name}: {example['name']} ---")
+        print(f"\nExample: {washer_name}: {example['name']}")
         print("Original:", original)
         print("Rewritten:", rewritten)
 
@@ -242,7 +242,7 @@ def run_evaluation(washer_name, washer, examples=None):
 def main():
     all_results = {}
 
-    print("\n========== DIRECT WASHER ==========")
+    print("\nDIRECT WASHER:")
     direct = DirectWasher()
     all_results["direct"] = run_evaluation("direct", direct)
 
@@ -252,19 +252,19 @@ def main():
     if torch.cuda.is_available():
         torch.cuda.empty_cache()
 
-    print("\n========== FACTS-ONLY WASHER ==========")
+    print("\nFACTS-ONLY WASHER:")
     facts_only = FactsOnlyWasher(FactsOnlyConfig())
     all_results["facts_only"] = run_evaluation(
         "facts_only", facts_only
     )
 
-    output_path = Path("washer_comparison.json")
+    output_path = Path("experiments/results/washer_comparison.json")
     output_path.write_text(
         json.dumps(all_results, indent=2),
         encoding="utf-8",
     )
 
-    print("\n========== COMPARISON SUMMARY ==========")
+    print("\nCOMPARISON SUMMARY:")
 
     for name, result in all_results.items():
         print(f"\n{name.upper()}")

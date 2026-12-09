@@ -1,19 +1,33 @@
+# Python environment
 .venv/
 __pycache__/
 *.py[cod]
 .env
 
+# Local backups
+*_backup.py
+
+# Datasets
 data/*
 !data/evaluation/
 data/evaluation/*
 !data/evaluation/*.json
 
+# Experimental checkpoints
 experiments/checkpoints/
+
+# Experimental results
 experiments/results/*
 !experiments/results/
 !experiments/results/*.json
 !experiments/results/*.csv
 !experiments/results/*.txt
+!experiments/results/*.md
 
+# Temporary evaluation results
+experiments/results/*_test.json
+experiments/results/*_test.csv
+
+# IDE settings
 .vscode/
 .idea/

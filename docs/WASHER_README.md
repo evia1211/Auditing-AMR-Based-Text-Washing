@@ -14,7 +14,7 @@ Three washer configurations are available:
 
 ### Direct Paraphrasing
 
-Input text → Paraphrasing model → Rewritten text
+Input text -> Paraphrasing model -> Rewritten text
 
 Model: `humarin/chatgpt_paraphraser_on_T5_base`
 
@@ -22,7 +22,7 @@ The direct washer serves as the conventional paraphrasing baseline.
 
 ### Source-Assisted Facts-Only Rewriting
 
-Input text → Fact extraction → Factual representation → Source-assisted generation → Rewritten text
+Input text -> Fact extraction -> Factual representation -> Source-assisted generation -> Rewritten text
 
 Extractor and writer: `Qwen/Qwen2.5-1.5B-Instruct`
 
@@ -30,7 +30,7 @@ The writer receives both the extracted factual representation and the original t
 
 ### Strict Facts-Only Rewriting
 
-Input text → Fact extraction → Factual representation → Facts-only generation → Rewritten text
+Input text -> Fact extraction -> Factual representation -> Facts-only generation -> Rewritten text
 
 Extractor and writer: `Qwen/Qwen2.5-1.5B-Instruct`
 
@@ -143,31 +143,33 @@ These results describe development-set performance, not independent held-out per
 
 ## Testing
 
+Run all commands from the repository root.
+
 Run the integration tests:
 
 ```bash
-python test_washer_integration.py
+python -m tests.test_washer_integration
 ```
 
 Run an individual washer test:
 
 ```bash
-python test_washer_integration.py --washer direct
-python test_washer_integration.py --washer assisted
-python test_washer_integration.py --washer strict
+python -m tests.test_washer_integration --washer direct
+python -m tests.test_washer_integration --washer assisted
+python -m tests.test_washer_integration --washer strict
 ```
 
 Run semantic evaluation on saved development outputs:
 
 ```bash
-python evaluate_semantics.py
-python analyze_semantic_failures.py
+python -m scripts.evaluation.evaluate_semantics
+python -m scripts.analysis.analyze_semantic_failures
 ```
 
 Generate the development comparison:
 
 ```bash
-python compare_development_results.py
+python -m scripts.analysis.compare_development_results
 ```
 
 ## Version History
