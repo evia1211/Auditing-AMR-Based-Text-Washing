@@ -1,0 +1,5689 @@
+{
+  "model": "cross-encoder/nli-deberta-v3-base",
+  "rule": "six entailment labels",
+  "total": 80,
+  "admitted": 76,
+  "rejected": 4,
+  "results": [
+    {
+      "id": "final-basic-001",
+      "category": "basic",
+      "anchor": "The aquarium closes at 6 PM on Sundays.",
+      "candidate_a": "On Sundays, the aquarium shuts at 6 PM.",
+      "candidate_b": "The aquarium's Sunday closing time is 6 PM.",
+      "admitted": true,
+      "min_entailment": 0.9979410767555237,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.076736488263123e-05,
+            "entailment": 0.998501181602478,
+            "neutral": 0.0014480341924354434
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.209118873812258e-05,
+            "entailment": 0.9981957077980042,
+            "neutral": 0.0017421977827325463
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.207366823218763e-05,
+            "entailment": 0.998018741607666,
+            "neutral": 0.0019191823666915298
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.428268948686309e-05,
+            "entailment": 0.9979410767555237,
+            "neutral": 0.002014603465795517
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.667574077961035e-05,
+            "entailment": 0.998115062713623,
+            "neutral": 0.0018282580422237515
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.9824575651437044e-05,
+            "entailment": 0.9982523322105408,
+            "neutral": 0.0017078262753784657
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-basic-002",
+      "category": "basic",
+      "anchor": "The bakery sells sourdough bread every morning.",
+      "candidate_a": "Every morning, the bakery sells sourdough bread.",
+      "candidate_b": "Sourdough bread is sold each morning by the bakery.",
+      "admitted": true,
+      "min_entailment": 0.9982230067253113,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.567042560665868e-05,
+            "entailment": 0.9985342025756836,
+            "neutral": 0.0014201400335878134
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.634647848433815e-05,
+            "entailment": 0.9983239769935608,
+            "neutral": 0.0016296786488965154
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.421457586227916e-05,
+            "entailment": 0.9982230067253113,
+            "neutral": 0.0017427747370675206
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.539752990240231e-05,
+            "entailment": 0.9983235001564026,
+            "neutral": 0.0016311371000483632
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.309604653622955e-05,
+            "entailment": 0.9983530044555664,
+            "neutral": 0.0016139097278937697
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.591854667523876e-05,
+            "entailment": 0.9984642267227173,
+            "neutral": 0.0014898411463946104
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-basic-003",
+      "category": "basic",
+      "anchor": "The workshop takes place in Room 204.",
+      "candidate_a": "Room 204 is where the workshop takes place.",
+      "candidate_b": "The location of the workshop is Room 204.",
+      "admitted": true,
+      "min_entailment": 0.9976773858070374,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.556086398428306e-05,
+            "entailment": 0.9985032081604004,
+            "neutral": 0.0014412787277251482
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.620623778668232e-05,
+            "entailment": 0.9981582760810852,
+            "neutral": 0.001785562257282436
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.025514110457152e-05,
+            "entailment": 0.9983207583427429,
+            "neutral": 0.0016289951745420694
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.135138391982764e-05,
+            "entailment": 0.9976773858070374,
+            "neutral": 0.002261296147480607
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.248898742138408e-05,
+            "entailment": 0.9985294342041016,
+            "neutral": 0.0014181085862219334
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.49400395154953e-05,
+            "entailment": 0.9982876181602478,
+            "neutral": 0.0016674436628818512
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-basic-004",
+      "category": "basic",
+      "anchor": "The ferry departs from Pier 7.",
+      "candidate_a": "From Pier 7, the ferry departs.",
+      "candidate_b": "Pier 7 is the departure point for the ferry.",
+      "admitted": true,
+      "min_entailment": 0.9956413507461548,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.402404010761529e-05,
+            "entailment": 0.9983785152435303,
+            "neutral": 0.0015774376224726439
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.224548269528896e-05,
+            "entailment": 0.9983046054840088,
+            "neutral": 0.001633128966204822
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.585801409324631e-05,
+            "entailment": 0.9981557726860046,
+            "neutral": 0.0017883968539536
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.672645733691752e-05,
+            "entailment": 0.9956413507461548,
+            "neutral": 0.004281922243535519
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.258140638237819e-05,
+            "entailment": 0.9980388283729553,
+            "neutral": 0.0018985967617481947
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.9542937631485984e-05,
+            "entailment": 0.996819019317627,
+            "neutral": 0.0031313938088715076
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-basic-005",
+      "category": "basic",
+      "anchor": "The gallery displays sculptures made of bronze.",
+      "candidate_a": "Bronze sculptures are displayed in the gallery.",
+      "candidate_b": "The gallery's exhibits include sculptures made of bronze.",
+      "admitted": true,
+      "min_entailment": 0.9983202815055847,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.661364437197335e-05,
+            "entailment": 0.9986116886138916,
+            "neutral": 0.0013416248839348555
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.576328840106726e-05,
+            "entailment": 0.9985120892524719,
+            "neutral": 0.0014321545604616404
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.987840318586677e-05,
+            "entailment": 0.9983202815055847,
+            "neutral": 0.001639832742512226
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.709664401365444e-05,
+            "entailment": 0.9985553622245789,
+            "neutral": 0.0013875525910407305
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.5944703995482996e-05,
+            "entailment": 0.9983717799186707,
+            "neutral": 0.001592341111972928
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.3893378460779786e-05,
+            "entailment": 0.9985625147819519,
+            "neutral": 0.0013936016475781798
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-basic-006",
+      "category": "basic",
+      "anchor": "The cafeteria serves breakfast until 11 AM.",
+      "candidate_a": "Until 11 AM, the cafeteria serves breakfast.",
+      "candidate_b": "Breakfast service at the cafeteria ends at 11 AM.",
+      "admitted": true,
+      "min_entailment": 0.9971047043800354,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.119383760960773e-05,
+            "entailment": 0.9984758496284485,
+            "neutral": 0.0014629557263106108
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.435995601350442e-05,
+            "entailment": 0.9979832172393799,
+            "neutral": 0.001952383085153997
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00034940976183861494,
+            "entailment": 0.997403085231781,
+            "neutral": 0.0022475002333521843
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0003257528878748417,
+            "entailment": 0.9971047043800354,
+            "neutral": 0.0025695122312754393
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00012308436271268874,
+            "entailment": 0.9975797533988953,
+            "neutral": 0.002297158818691969
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.636169852456078e-05,
+            "entailment": 0.9977874755859375,
+            "neutral": 0.0021161094773560762
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-basic-007",
+      "category": "basic",
+      "anchor": "The pharmacy is located beside the train station.",
+      "candidate_a": "Beside the train station is the pharmacy.",
+      "candidate_b": "The pharmacy's location is next to the train station.",
+      "admitted": true,
+      "min_entailment": 0.9978710412979126,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.160371412988752e-05,
+            "entailment": 0.9984015822410583,
+            "neutral": 0.0015368731692433357
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.374231790890917e-05,
+            "entailment": 0.9982933402061462,
+            "neutral": 0.0016329718055203557
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.382462015608326e-05,
+            "entailment": 0.9984951019287109,
+            "neutral": 0.0014410257572308183
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.752780220471323e-05,
+            "entailment": 0.9982395172119141,
+            "neutral": 0.0016829121159389615
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.832116196164861e-05,
+            "entailment": 0.9982320666313171,
+            "neutral": 0.0016996406484395266
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.042749737389386e-05,
+            "entailment": 0.9978710412979126,
+            "neutral": 0.002068562665954232
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-basic-008",
+      "category": "basic",
+      "anchor": "The orchestra rehearses every Wednesday.",
+      "candidate_a": "Every Wednesday, the orchestra rehearses.",
+      "candidate_b": "Wednesday is the orchestra's weekly rehearsal day.",
+      "admitted": true,
+      "min_entailment": 0.9873119592666626,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.9696609494276345e-05,
+            "entailment": 0.9984797835350037,
+            "neutral": 0.0014705114299431443
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.389097688952461e-05,
+            "entailment": 0.9982757568359375,
+            "neutral": 0.0016604085685685277
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0005503393476828933,
+            "entailment": 0.991683840751648,
+            "neutral": 0.007765771821141243
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0011405168334022164,
+            "entailment": 0.9873119592666626,
+            "neutral": 0.01154759619385004
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001289819338126108,
+            "entailment": 0.9946271777153015,
+            "neutral": 0.005243816878646612
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.823477451689541e-05,
+            "entailment": 0.9973520040512085,
+            "neutral": 0.002579763298854232
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-quantity-001",
+      "category": "quantity",
+      "anchor": "The hospital purchased 42 wheelchairs.",
+      "candidate_a": "A total of 42 wheelchairs were purchased by the hospital.",
+      "candidate_b": "The hospital's purchase consisted of 42 wheelchairs.",
+      "admitted": true,
+      "min_entailment": 0.9981537461280823,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.9219099562615156e-05,
+            "entailment": 0.9981537461280823,
+            "neutral": 0.0018070427468046546
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.711636524414644e-05,
+            "entailment": 0.998578667640686,
+            "neutral": 0.0013542741071432829
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.167867104522884e-05,
+            "entailment": 0.99859219789505,
+            "neutral": 0.0013461543712764978
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.401361315511167e-05,
+            "entailment": 0.9986230134963989,
+            "neutral": 0.0013129698345437646
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.568901881109923e-05,
+            "entailment": 0.9986240863800049,
+            "neutral": 0.0013101783115416765
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.504351818468422e-05,
+            "entailment": 0.9985235333442688,
+            "neutral": 0.0014313975116237998
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-quantity-002",
+      "category": "quantity",
+      "anchor": "The charity collected 850 dollars in donations.",
+      "candidate_a": "In donations, the charity collected 850 dollars.",
+      "candidate_b": "The charity's donations totaled 850 dollars.",
+      "admitted": true,
+      "min_entailment": 0.9980354905128479,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.765049354522489e-05,
+            "entailment": 0.998566210269928,
+            "neutral": 0.0013761083828285336
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.236417877720669e-05,
+            "entailment": 0.9984133243560791,
+            "neutral": 0.001514267991296947
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.229875336633995e-05,
+            "entailment": 0.9985596537590027,
+            "neutral": 0.0013680109987035394
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.251563197816722e-05,
+            "entailment": 0.9984076619148254,
+            "neutral": 0.0015398996183648705
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.940223440527916e-05,
+            "entailment": 0.9984064698219299,
+            "neutral": 0.0015141983749344945
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.598321538651362e-05,
+            "entailment": 0.9980354905128479,
+            "neutral": 0.00191858212929219
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-quantity-003",
+      "category": "quantity",
+      "anchor": "The factory produced 120 bicycles in May.",
+      "candidate_a": "During May, the factory manufactured 120 bicycles.",
+      "candidate_b": "The factory's bicycle production in May totaled 120.",
+      "admitted": true,
+      "min_entailment": 0.9979909658432007,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.6277222281787544e-05,
+            "entailment": 0.9986342787742615,
+            "neutral": 0.0013194562634453177
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.1625349442474544e-05,
+            "entailment": 0.9984946250915527,
+            "neutral": 0.0014537947718054056
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.64125512028113e-05,
+            "entailment": 0.9985066056251526,
+            "neutral": 0.0014369419077411294
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.267724580131471e-05,
+            "entailment": 0.9979909658432007,
+            "neutral": 0.00196631345897913
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.1101607823511586e-05,
+            "entailment": 0.9984754920005798,
+            "neutral": 0.0014734368305653334
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.487615686026402e-05,
+            "entailment": 0.9983600974082947,
+            "neutral": 0.0016049818368628621
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-quantity-004",
+      "category": "quantity",
+      "anchor": "The flight carried 186 passengers.",
+      "candidate_a": "There were 186 passengers aboard the flight.",
+      "candidate_b": "The passenger count for the flight was 186.",
+      "admitted": true,
+      "min_entailment": 0.9980633854866028,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.548369517782703e-05,
+            "entailment": 0.998505711555481,
+            "neutral": 0.0014388877898454666
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.93358020321466e-05,
+            "entailment": 0.9984039664268494,
+            "neutral": 0.0015466532204300165
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.3778298024553806e-05,
+            "entailment": 0.9984336495399475,
+            "neutral": 0.0015125126810744405
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.200773011893034e-05,
+            "entailment": 0.9980633854866028,
+            "neutral": 0.0018846004968509078
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.4119591620983556e-05,
+            "entailment": 0.9983494281768799,
+            "neutral": 0.001606484642252326
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.2970390242990106e-05,
+            "entailment": 0.9982277750968933,
+            "neutral": 0.0017192343948408961
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-quantity-005",
+      "category": "quantity",
+      "anchor": "The farmer planted 75 apple trees.",
+      "candidate_a": "Seventy-five apple trees were planted by the farmer.",
+      "candidate_b": "The farmer's planting consisted of 75 apple trees.",
+      "admitted": true,
+      "min_entailment": 0.998299777507782,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.3363448387244716e-05,
+            "entailment": 0.9984353184700012,
+            "neutral": 0.0015113126719370484
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.51149423699826e-05,
+            "entailment": 0.998299777507782,
+            "neutral": 0.0016451355768367648
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.2327541197882965e-05,
+            "entailment": 0.998498797416687,
+            "neutral": 0.0014488499145954847
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.974837742745876e-05,
+            "entailment": 0.9984385371208191,
+            "neutral": 0.0014916709624230862
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.723561116610654e-05,
+            "entailment": 0.9986496567726135,
+            "neutral": 0.0012931405799463391
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.302398494677618e-05,
+            "entailment": 0.9985156655311584,
+            "neutral": 0.001431264798156917
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-quantity-006",
+      "category": "quantity",
+      "anchor": "The subscription costs 24 dollars per month.",
+      "candidate_a": "Each month, the subscription costs 24 dollars.",
+      "candidate_b": "The monthly subscription price is 24 dollars.",
+      "admitted": true,
+      "min_entailment": 0.9982870221138,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.4465479732025415e-05,
+            "entailment": 0.9983499050140381,
+            "neutral": 0.0016055955784395337
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.0566311731236055e-05,
+            "entailment": 0.9982870221138,
+            "neutral": 0.0016523465747013688
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.123250957694836e-05,
+            "entailment": 0.9984303116798401,
+            "neutral": 0.0015183839714154601
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.719019489130005e-05,
+            "entailment": 0.998501181602478,
+            "neutral": 0.001451678341254592
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.75178676424548e-05,
+            "entailment": 0.9984058737754822,
+            "neutral": 0.0015466398326680064
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.7342400901252404e-05,
+            "entailment": 0.998432457447052,
+            "neutral": 0.0015301384264603257
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-quantity-007",
+      "category": "quantity",
+      "anchor": "The building has nine elevators.",
+      "candidate_a": "Nine elevators are located in the building.",
+      "candidate_b": "The building contains a total of nine elevators.",
+      "admitted": true,
+      "min_entailment": 0.9977508187294006,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.999341399525292e-05,
+            "entailment": 0.9983072280883789,
+            "neutral": 0.0016427993541583419
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.604434747714549e-05,
+            "entailment": 0.9983332753181458,
+            "neutral": 0.0016007062513381243
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.641858297167346e-05,
+            "entailment": 0.9977508187294006,
+            "neutral": 0.0021927303168922663
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.619108848506585e-05,
+            "entailment": 0.9981726408004761,
+            "neutral": 0.0017412174493074417
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.733676127623767e-05,
+            "entailment": 0.9979909658432007,
+            "neutral": 0.0019417082658037543
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.29746718914248e-05,
+            "entailment": 0.9985145926475525,
+            "neutral": 0.0014224048936739564
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-quantity-008",
+      "category": "quantity",
+      "anchor": "The laboratory received 320 samples.",
+      "candidate_a": "A total of 320 samples arrived at the laboratory.",
+      "candidate_b": "The laboratory's received sample count was 320.",
+      "admitted": true,
+      "min_entailment": 0.9982677698135376,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.605411959346384e-05,
+            "entailment": 0.9982940554618835,
+            "neutral": 0.0016599379014223814
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.590641714865342e-05,
+            "entailment": 0.9984941482543945,
+            "neutral": 0.0014399357605725527
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.597730680368841e-05,
+            "entailment": 0.9982677698135376,
+            "neutral": 0.0016661770641803741
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.095922460895963e-05,
+            "entailment": 0.9983452558517456,
+            "neutral": 0.001603784621693194
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.79462609696202e-05,
+            "entailment": 0.998504638671875,
+            "neutral": 0.0014274934073910117
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.179845564067364e-05,
+            "entailment": 0.9982934594154358,
+            "neutral": 0.001664713490754366
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-range-001",
+      "category": "range",
+      "anchor": "The package weighs between 4 and 6 kilograms.",
+      "candidate_a": "The package weighs no less than 4 and no more than 6 kilograms.",
+      "candidate_b": "The package's weight ranges from 4 to 6 kilograms.",
+      "admitted": false,
+      "min_entailment": 0.0001401493645971641,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9886119961738586,
+            "entailment": 0.0020343256182968616,
+            "neutral": 0.009353644214570522
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0014333159197121859,
+            "entailment": 0.9633825421333313,
+            "neutral": 0.035184185951948166
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.385401502484456e-05,
+            "entailment": 0.9983806610107422,
+            "neutral": 0.0015555012505501509
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.858252891106531e-05,
+            "entailment": 0.997945249080658,
+            "neutral": 0.0019861666951328516
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.004959426820278168,
+            "entailment": 0.9900590777397156,
+            "neutral": 0.004981556907296181
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.9994766116142273,
+            "entailment": 0.0001401493645971641,
+            "neutral": 0.0003832360671367496
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-range-002",
+      "category": "range",
+      "anchor": "The journey takes between 35 and 50 minutes.",
+      "candidate_a": "Travel time for the journey is between 35 and 50 minutes.",
+      "candidate_b": "The journey's duration ranges from 35 to 50 minutes.",
+      "admitted": true,
+      "min_entailment": 0.9958178400993347,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.392287807306275e-05,
+            "entailment": 0.9976388216018677,
+            "neutral": 0.0022872358094900846
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00014934857608750463,
+            "entailment": 0.9958178400993347,
+            "neutral": 0.004032853990793228
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.110782073345035e-05,
+            "entailment": 0.9982372522354126,
+            "neutral": 0.0016816321294754744
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.841283513698727e-05,
+            "entailment": 0.9973453879356384,
+            "neutral": 0.00257621961645782
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.943469972815365e-05,
+            "entailment": 0.9982917904853821,
+            "neutral": 0.0016287388280034065
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.587030657101423e-05,
+            "entailment": 0.9965869188308716,
+            "neutral": 0.003347220364958048
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-range-003",
+      "category": "range",
+      "anchor": "The tank holds between 80 and 90 liters.",
+      "candidate_a": "Between 80 and 90 liters are held in the tank.",
+      "candidate_b": "The volume held in the tank ranges from 80 to 90 liters.",
+      "admitted": true,
+      "min_entailment": 0.9974367022514343,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.3703068260801956e-05,
+            "entailment": 0.9984203577041626,
+            "neutral": 0.0015259354840964079
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.357980889035389e-05,
+            "entailment": 0.9981233477592468,
+            "neutral": 0.0017831081058830023
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.660248305299319e-05,
+            "entailment": 0.9979099631309509,
+            "neutral": 0.002043393673375249
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.42942827148363e-05,
+            "entailment": 0.997775137424469,
+            "neutral": 0.002140496391803026
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.061725460109301e-05,
+            "entailment": 0.9977214932441711,
+            "neutral": 0.0022278963588178158
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.11075884080492e-05,
+            "entailment": 0.9974367022514343,
+            "neutral": 0.0025022258050739765
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-range-004",
+      "category": "range",
+      "anchor": "The survey included between 200 and 250 respondents.",
+      "candidate_a": "Between 200 and 250 people responded to the survey.",
+      "candidate_b": "The survey's respondent count was between 200 and 250.",
+      "admitted": true,
+      "min_entailment": 0.9979116320610046,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.375653174472973e-05,
+            "entailment": 0.9982140064239502,
+            "neutral": 0.0017222976312041283
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00010363198089180514,
+            "entailment": 0.9979116320610046,
+            "neutral": 0.0019847117364406586
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.085701847448945e-05,
+            "entailment": 0.9983024597167969,
+            "neutral": 0.0016166478162631392
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.733598562888801e-05,
+            "entailment": 0.998356282711029,
+            "neutral": 0.0015463057206943631
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.720272697042674e-05,
+            "entailment": 0.998222291469574,
+            "neutral": 0.0017004614928737283
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.797126505058259e-05,
+            "entailment": 0.9981465339660645,
+            "neutral": 0.0017955460352823138
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-range-005",
+      "category": "range",
+      "anchor": "The room temperature stayed between 18 and 22 degrees Celsius.",
+      "candidate_a": "The room remained between 18 and 22 degrees Celsius.",
+      "candidate_b": "The room's temperature remained within the range of 18 to 22 degrees Celsius.",
+      "admitted": true,
+      "min_entailment": 0.9975413084030151,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.828007462900132e-05,
+            "entailment": 0.9978905320167542,
+            "neutral": 0.002041206695139408
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.693419007002376e-05,
+            "entailment": 0.9979749321937561,
+            "neutral": 0.0019681411795318127
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.042545308242552e-05,
+            "entailment": 0.9985060691833496,
+            "neutral": 0.0014435386983677745
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.962207407923415e-05,
+            "entailment": 0.9982208609580994,
+            "neutral": 0.0017095069633796811
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.096830500406213e-05,
+            "entailment": 0.9983851909637451,
+            "neutral": 0.0015638363547623158
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.712051203474402e-05,
+            "entailment": 0.9975413084030151,
+            "neutral": 0.00237156986258924
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-range-006",
+      "category": "range",
+      "anchor": "The repair costs between 90 and 130 dollars.",
+      "candidate_a": "Between 90 and 130 dollars is the cost of the repair.",
+      "candidate_b": "The repair price ranges from 90 to 130 dollars.",
+      "admitted": true,
+      "min_entailment": 0.997309684753418,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.138081127777696e-05,
+            "entailment": 0.9982107877731323,
+            "neutral": 0.0017178768757730722
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011058492964366451,
+            "entailment": 0.997309684753418,
+            "neutral": 0.0025797400157898664
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.123008981579915e-05,
+            "entailment": 0.9981093406677246,
+            "neutral": 0.0018194254953414202
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.949516682652757e-05,
+            "entailment": 0.9978391528129578,
+            "neutral": 0.0020913388580083847
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.824704905739054e-05,
+            "entailment": 0.9982432126998901,
+            "neutral": 0.0016885821241885424
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.845222065341659e-05,
+            "entailment": 0.9979254007339478,
+            "neutral": 0.002026086440309882
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-range-007",
+      "category": "range",
+      "anchor": "The course lasts between six and eight weeks.",
+      "candidate_a": "Between six and eight weeks are required for the course.",
+      "candidate_b": "The course duration ranges from six to eight weeks.",
+      "admitted": false,
+      "min_entailment": 0.35349127650260925,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "neutral",
+          "scores": {
+            "contradiction": 0.010832922533154488,
+            "entailment": 0.35349127650260925,
+            "neutral": 0.6356757879257202
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0006370171904563904,
+            "entailment": 0.9903443455696106,
+            "neutral": 0.0090186707675457
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.384498556144536e-05,
+            "entailment": 0.998358428478241,
+            "neutral": 0.0015777458902448416
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.798244430683553e-05,
+            "entailment": 0.9980658888816833,
+            "neutral": 0.0018661454087123275
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00016515869356226176,
+            "entailment": 0.99710613489151,
+            "neutral": 0.0027287350967526436
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0007054336601868272,
+            "entailment": 0.9674521088600159,
+            "neutral": 0.03184249624609947
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-range-008",
+      "category": "range",
+      "anchor": "The shipment contained between 30 and 40 boxes.",
+      "candidate_a": "There were between 30 and 40 boxes in the shipment.",
+      "candidate_b": "The shipment's box count was between 30 and 40.",
+      "admitted": true,
+      "min_entailment": 0.998193085193634,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.007067663129419e-05,
+            "entailment": 0.9983030557632446,
+            "neutral": 0.0016168021829798818
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.495934162056074e-05,
+            "entailment": 0.9983886480331421,
+            "neutral": 0.00152644794434309
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.485209451057017e-05,
+            "entailment": 0.9983978867530823,
+            "neutral": 0.0015372589696198702
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.373942546313629e-05,
+            "entailment": 0.998193085193634,
+            "neutral": 0.0017232144018635154
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.818832818884403e-05,
+            "entailment": 0.9985792636871338,
+            "neutral": 0.0013425765791907907
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.195500802481547e-05,
+            "entailment": 0.9983792304992676,
+            "neutral": 0.0015488459030166268
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-negation-001",
+      "category": "negation",
+      "anchor": "The airline did not cancel the morning flight.",
+      "candidate_a": "The morning flight was not canceled by the airline.",
+      "candidate_b": "No cancellation of the morning flight was made by the airline.",
+      "admitted": true,
+      "min_entailment": 0.9981254935264587,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.2360777772264555e-05,
+            "entailment": 0.9985061287879944,
+            "neutral": 0.0014414231991395354
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.763365334132686e-05,
+            "entailment": 0.9985706806182861,
+            "neutral": 0.001371684018522501
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.5219036110211164e-05,
+            "entailment": 0.9982321858406067,
+            "neutral": 0.0017225785413756967
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.883197784190997e-05,
+            "entailment": 0.9986020922660828,
+            "neutral": 0.0013290919596329331
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.075755689176731e-05,
+            "entailment": 0.9981254935264587,
+            "neutral": 0.0018237727927044034
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.279471174115315e-05,
+            "entailment": 0.9985048770904541,
+            "neutral": 0.0014223788166418672
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-negation-002",
+      "category": "negation",
+      "anchor": "The technician has not replaced the battery.",
+      "candidate_a": "The battery has not been replaced by the technician.",
+      "candidate_b": "The technician has yet to replace the battery.",
+      "admitted": true,
+      "min_entailment": 0.9980862140655518,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.42921804683283e-05,
+            "entailment": 0.9982433319091797,
+            "neutral": 0.0016924079973250628
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.679416739847511e-05,
+            "entailment": 0.9982967972755432,
+            "neutral": 0.0016263985307887197
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.51141454000026e-05,
+            "entailment": 0.9982214570045471,
+            "neutral": 0.0017134520458057523
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001412117126164958,
+            "entailment": 0.9982404708862305,
+            "neutral": 0.0016183389816433191
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.497178739868104e-05,
+            "entailment": 0.9982421398162842,
+            "neutral": 0.0016829358646646142
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00019899214385077357,
+            "entailment": 0.9980862140655518,
+            "neutral": 0.0017148521728813648
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-negation-003",
+      "category": "negation",
+      "anchor": "The restaurant does not serve alcoholic drinks.",
+      "candidate_a": "Alcoholic drinks are not served at the restaurant.",
+      "candidate_b": "The restaurant's beverage service excludes alcoholic drinks.",
+      "admitted": true,
+      "min_entailment": 0.9967431426048279,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.9868529711384326e-05,
+            "entailment": 0.9984958171844482,
+            "neutral": 0.0014643389731645584
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.824830102734268e-05,
+            "entailment": 0.9985275268554688,
+            "neutral": 0.0014241688186302781
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.1532366594765335e-05,
+            "entailment": 0.9967431426048279,
+            "neutral": 0.0032153280917555094
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.548091914737597e-05,
+            "entailment": 0.9981935620307922,
+            "neutral": 0.0017409458523616195
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.1903495002770796e-05,
+            "entailment": 0.9969925880432129,
+            "neutral": 0.0029655457474291325
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.122639413457364e-05,
+            "entailment": 0.9980512857437134,
+            "neutral": 0.0018975109560415149
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-negation-004",
+      "category": "negation",
+      "anchor": "The museum did not charge admission on Friday.",
+      "candidate_a": "On Friday, the museum charged no admission fee.",
+      "candidate_b": "No admission fee was charged by the museum on Friday.",
+      "admitted": true,
+      "min_entailment": 0.9981465339660645,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.6962679334683344e-05,
+            "entailment": 0.9983920454978943,
+            "neutral": 0.0015610181726515293
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.087869769544341e-05,
+            "entailment": 0.9985663294792175,
+            "neutral": 0.0013728237245231867
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.199770773993805e-05,
+            "entailment": 0.9981465339660645,
+            "neutral": 0.0018114743288606405
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.074655902921222e-05,
+            "entailment": 0.9985059499740601,
+            "neutral": 0.00143338437192142
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.504749085754156e-05,
+            "entailment": 0.9985553622245789,
+            "neutral": 0.0013996405759826303
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.892770034028217e-05,
+            "entailment": 0.998664140701294,
+            "neutral": 0.001266965176910162
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-negation-005",
+      "category": "negation",
+      "anchor": "The landlord has not signed the agreement.",
+      "candidate_a": "The agreement has not been signed by the landlord.",
+      "candidate_b": "The landlord has yet to sign the agreement.",
+      "admitted": true,
+      "min_entailment": 0.9983935952186584,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.276759424712509e-05,
+            "entailment": 0.9985585808753967,
+            "neutral": 0.0013686938909813762
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.715657218592241e-05,
+            "entailment": 0.9985823631286621,
+            "neutral": 0.001350493635982275
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.706349500338547e-05,
+            "entailment": 0.9983935952186584,
+            "neutral": 0.0015593504067510366
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.355407771887258e-05,
+            "entailment": 0.998467743396759,
+            "neutral": 0.0014486812287941575
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.608231731457636e-05,
+            "entailment": 0.9984225034713745,
+            "neutral": 0.0015213985461741686
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.185328235616907e-05,
+            "entailment": 0.9985062479972839,
+            "neutral": 0.0014018440851941705
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-negation-006",
+      "category": "negation",
+      "anchor": "The shipment did not contain glass bottles.",
+      "candidate_a": "There were no glass bottles in the shipment.",
+      "candidate_b": "Glass bottles were absent from the shipment.",
+      "admitted": true,
+      "min_entailment": 0.9984163045883179,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.38251590821892e-05,
+            "entailment": 0.998515784740448,
+            "neutral": 0.0014403844252228737
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.956692282576114e-05,
+            "entailment": 0.9985350370407104,
+            "neutral": 0.0014154405798763037
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.65272314613685e-05,
+            "entailment": 0.9984644651412964,
+            "neutral": 0.0014890176244080067
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.478032471728511e-05,
+            "entailment": 0.9985591769218445,
+            "neutral": 0.0013860275503247976
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.383216557675041e-05,
+            "entailment": 0.9984163045883179,
+            "neutral": 0.001529867178760469
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.418918590294197e-05,
+            "entailment": 0.9984993934631348,
+            "neutral": 0.0014464767882600427
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-negation-007",
+      "category": "negation",
+      "anchor": "The software update did not fix the login problem.",
+      "candidate_a": "The login problem was not fixed by the software update.",
+      "candidate_b": "The software update failed to resolve the login problem.",
+      "admitted": true,
+      "min_entailment": 0.9984562397003174,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.990063073113561e-05,
+            "entailment": 0.9984920024871826,
+            "neutral": 0.0014481217367574573
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.461112884106115e-05,
+            "entailment": 0.9984985589981079,
+            "neutral": 0.0014168474590405822
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.61197884962894e-05,
+            "entailment": 0.9985694885253906,
+            "neutral": 0.0013743320014327765
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.777943053748459e-05,
+            "entailment": 0.998598039150238,
+            "neutral": 0.0013341587036848068
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.545271364506334e-05,
+            "entailment": 0.9984562397003174,
+            "neutral": 0.0014683620538562536
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.36321962904185e-05,
+            "entailment": 0.9985722303390503,
+            "neutral": 0.0013541452353820205
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-negation-008",
+      "category": "negation",
+      "anchor": "The committee did not discuss the budget on Monday.",
+      "candidate_a": "On Monday, the committee held no discussion of the budget.",
+      "candidate_b": "The budget was not discussed by the committee on Monday.",
+      "admitted": true,
+      "min_entailment": 0.9985736608505249,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.1950192098738626e-05,
+            "entailment": 0.9986253976821899,
+            "neutral": 0.0013326392509043217
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.896798054687679e-05,
+            "entailment": 0.9986287355422974,
+            "neutral": 0.0013223644345998764
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.9277194193564355e-05,
+            "entailment": 0.9986044764518738,
+            "neutral": 0.001346261939033866
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.619459211127833e-05,
+            "entailment": 0.9986615180969238,
+            "neutral": 0.0012622735230252147
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.360248931334354e-05,
+            "entailment": 0.9985736608505249,
+            "neutral": 0.0013827107613906264
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.614793553831987e-05,
+            "entailment": 0.9986836314201355,
+            "neutral": 0.0012602572096511722
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-temporal-001",
+      "category": "temporal",
+      "anchor": "The mechanic drained the oil before replacing the filter.",
+      "candidate_a": "Before replacing the filter, the mechanic drained the oil.",
+      "candidate_b": "The mechanic's oil drainage preceded the filter replacement.",
+      "admitted": true,
+      "min_entailment": 0.998128354549408,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.469624637858942e-05,
+            "entailment": 0.9986057877540588,
+            "neutral": 0.0012995593715459108
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00012265097757335752,
+            "entailment": 0.998128354549408,
+            "neutral": 0.0017490553436800838
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.368111204821616e-05,
+            "entailment": 0.9984102249145508,
+            "neutral": 0.001496040029451251
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.116376218618825e-05,
+            "entailment": 0.9983227849006653,
+            "neutral": 0.0016059960471466184
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.661741594551131e-05,
+            "entailment": 0.998339056968689,
+            "neutral": 0.001574331196025014
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.086915866238996e-05,
+            "entailment": 0.998611330986023,
+            "neutral": 0.001317828195169568
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-temporal-002",
+      "category": "temporal",
+      "anchor": "The concert began after the doors opened.",
+      "candidate_a": "After the doors opened, the concert began.",
+      "candidate_b": "The opening of the doors preceded the start of the concert.",
+      "admitted": false,
+      "min_entailment": 0.03814375400543213,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.5903754653409123e-05,
+            "entailment": 0.9980863332748413,
+            "neutral": 0.0018678100313991308
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.828362216358073e-05,
+            "entailment": 0.9979414343833923,
+            "neutral": 0.002010290278121829
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.006271468475461006,
+            "entailment": 0.9820791482925415,
+            "neutral": 0.01164933294057846
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "contradiction",
+          "scores": {
+            "contradiction": 0.955585777759552,
+            "entailment": 0.03814375400543213,
+            "neutral": 0.0062704142183065414
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.1159028485417366,
+            "entailment": 0.8658692240715027,
+            "neutral": 0.018227852880954742
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.03186611831188202,
+            "entailment": 0.9548733234405518,
+            "neutral": 0.013260535895824432
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-temporal-003",
+      "category": "temporal",
+      "anchor": "The company launched the website before publishing the advertisement.",
+      "candidate_a": "Before publishing the advertisement, the company launched the website.",
+      "candidate_b": "The company's website launch preceded its publication of the advertisement.",
+      "admitted": true,
+      "min_entailment": 0.9979584217071533,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.144368232227862e-05,
+            "entailment": 0.998559296131134,
+            "neutral": 0.0013493082951754332
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001110342564061284,
+            "entailment": 0.9979584217071533,
+            "neutral": 0.001930538914166391
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.305763236014172e-05,
+            "entailment": 0.9982084035873413,
+            "neutral": 0.001728489645756781
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.777360588079318e-05,
+            "entailment": 0.9984014630317688,
+            "neutral": 0.0015207180986180902
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00010005333024309948,
+            "entailment": 0.9981212019920349,
+            "neutral": 0.0017787052784115076
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.887652463978156e-05,
+            "entailment": 0.9986572265625,
+            "neutral": 0.0012638622429221869
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-temporal-004",
+      "category": "temporal",
+      "anchor": "The chef washed the vegetables before chopping them.",
+      "candidate_a": "Before chopping the vegetables, the chef washed them.",
+      "candidate_b": "The chef's washing of the vegetables preceded their chopping.",
+      "admitted": true,
+      "min_entailment": 0.9980289340019226,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.895304977660999e-05,
+            "entailment": 0.9985962510108948,
+            "neutral": 0.0013347918866202235
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.171740046236664e-05,
+            "entailment": 0.998108983039856,
+            "neutral": 0.001809345674701035
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.93361580488272e-05,
+            "entailment": 0.9981551766395569,
+            "neutral": 0.001775433192960918
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.897518662502989e-05,
+            "entailment": 0.998202919960022,
+            "neutral": 0.0017180920112878084
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.651838677702472e-05,
+            "entailment": 0.9980289340019226,
+            "neutral": 0.0018944995244964957
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.329049210762605e-05,
+            "entailment": 0.9986016154289246,
+            "neutral": 0.0013351154047995806
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-temporal-005",
+      "category": "temporal",
+      "anchor": "The bus arrived after the train departed.",
+      "candidate_a": "After the train departed, the bus arrived.",
+      "candidate_b": "The train's departure preceded the bus's arrival.",
+      "admitted": true,
+      "min_entailment": 0.7220295667648315,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.6194800233934075e-05,
+            "entailment": 0.9983417987823486,
+            "neutral": 0.0016119825886562467
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.567650416400284e-05,
+            "entailment": 0.9981576800346375,
+            "neutral": 0.0017766316886991262
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.004576009698212147,
+            "entailment": 0.9876125454902649,
+            "neutral": 0.007811457850039005
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.2675248086452484,
+            "entailment": 0.7220295667648315,
+            "neutral": 0.010445650666952133
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.007773503661155701,
+            "entailment": 0.9844108819961548,
+            "neutral": 0.007815644145011902
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.23735375702381134,
+            "entailment": 0.739119291305542,
+            "neutral": 0.023526892066001892
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-temporal-006",
+      "category": "temporal",
+      "anchor": "The student submitted the application before paying the fee.",
+      "candidate_a": "Before paying the fee, the student submitted the application.",
+      "candidate_b": "The student's application submission preceded payment of the fee.",
+      "admitted": true,
+      "min_entailment": 0.9982031583786011,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.475848542526364e-05,
+            "entailment": 0.9986624717712402,
+            "neutral": 0.0012627122923731804
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.370767318410799e-05,
+            "entailment": 0.998237133026123,
+            "neutral": 0.0016791055677458644
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.304971611825749e-05,
+            "entailment": 0.998343825340271,
+            "neutral": 0.0015931130619719625
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.254416414070874e-05,
+            "entailment": 0.9984903335571289,
+            "neutral": 0.0014370987191796303
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.213696178747341e-05,
+            "entailment": 0.9982031583786011,
+            "neutral": 0.0017347410321235657
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.32531227893196e-05,
+            "entailment": 0.9986880421638489,
+            "neutral": 0.0012486594496294856
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-temporal-007",
+      "category": "temporal",
+      "anchor": "The gardener watered the plants after removing the weeds.",
+      "candidate_a": "After removing the weeds, the gardener watered the plants.",
+      "candidate_b": "The gardener's weed removal preceded the watering of the plants.",
+      "admitted": true,
+      "min_entailment": 0.9943473935127258,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.1200266170781106e-05,
+            "entailment": 0.998306393623352,
+            "neutral": 0.001642411109060049
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.576532905455679e-05,
+            "entailment": 0.9981587529182434,
+            "neutral": 0.0017754666041582823
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0004239489499013871,
+            "entailment": 0.9958570599555969,
+            "neutral": 0.0037190141156315804
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00019586924463510513,
+            "entailment": 0.9967178702354431,
+            "neutral": 0.003086242126300931
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0011343464720994234,
+            "entailment": 0.9952032566070557,
+            "neutral": 0.0036624381318688393
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0002318079787073657,
+            "entailment": 0.9943473935127258,
+            "neutral": 0.005420751869678497
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-temporal-008",
+      "category": "temporal",
+      "anchor": "The director reviewed the footage before editing the film.",
+      "candidate_a": "Before editing the film, the director reviewed the footage.",
+      "candidate_b": "The director's review of the footage preceded the film editing.",
+      "admitted": true,
+      "min_entailment": 0.9981446266174316,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.014748891582713e-05,
+            "entailment": 0.9985862970352173,
+            "neutral": 0.0013335748808458447
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.589116285089403e-05,
+            "entailment": 0.9983225464820862,
+            "neutral": 0.0016015730798244476
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.215095683932304e-05,
+            "entailment": 0.9985198378562927,
+            "neutral": 0.0014080257387831807
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.941833685734309e-05,
+            "entailment": 0.9981446266174316,
+            "neutral": 0.001805927138775587
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.78775759297423e-05,
+            "entailment": 0.9985241293907166,
+            "neutral": 0.0014080398250371218
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.013893289491534e-05,
+            "entailment": 0.9985380172729492,
+            "neutral": 0.0014018552610650659
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-entity-001",
+      "category": "entity",
+      "anchor": "Maya sold a bicycle to Daniel.",
+      "candidate_a": "Daniel bought a bicycle from Maya.",
+      "candidate_b": "A bicycle was sold by Maya to Daniel.",
+      "admitted": true,
+      "min_entailment": 0.9973612427711487,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.275609434349462e-05,
+            "entailment": 0.9973612427711487,
+            "neutral": 0.002555947285145521
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00013669708278030157,
+            "entailment": 0.9975388050079346,
+            "neutral": 0.002324491972103715
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.770724262925796e-05,
+            "entailment": 0.9980762004852295,
+            "neutral": 0.0018760915845632553
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.886498183826916e-05,
+            "entailment": 0.9978628754615784,
+            "neutral": 0.0020783168729394674
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.443648064509034e-05,
+            "entailment": 0.9981966614723206,
+            "neutral": 0.0017289300449192524
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.402230352861807e-05,
+            "entailment": 0.9979268312454224,
+            "neutral": 0.001979104708880186
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-entity-002",
+      "category": "entity",
+      "anchor": "The publisher sent three books to the school.",
+      "candidate_a": "The school received three books from the publisher.",
+      "candidate_b": "Three books were sent to the school by the publisher.",
+      "admitted": true,
+      "min_entailment": 0.9984459280967712,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.158983574598096e-05,
+            "entailment": 0.9985164999961853,
+            "neutral": 0.0014419330982491374
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.813075065612793e-05,
+            "entailment": 0.9984734654426575,
+            "neutral": 0.001478450489230454
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.432039349921979e-05,
+            "entailment": 0.9984661340713501,
+            "neutral": 0.001489542773924768
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.776263424195349e-05,
+            "entailment": 0.9984459280967712,
+            "neutral": 0.001496360288001597
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.208927202853374e-05,
+            "entailment": 0.9984869956970215,
+            "neutral": 0.001470907125622034
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.50766492576804e-05,
+            "entailment": 0.9985530972480774,
+            "neutral": 0.0014018750516697764
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-entity-003",
+      "category": "entity",
+      "anchor": "Olivia lent her camera to Ethan.",
+      "candidate_a": "Ethan borrowed Olivia's camera from her.",
+      "candidate_b": "Olivia's camera was lent to Ethan by Olivia.",
+      "admitted": true,
+      "min_entailment": 0.9927054047584534,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00019605853594839573,
+            "entailment": 0.9954695701599121,
+            "neutral": 0.0043343533761799335
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00018564249330665916,
+            "entailment": 0.9970663189888,
+            "neutral": 0.0027481066063046455
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.408503784565255e-05,
+            "entailment": 0.9977043271064758,
+            "neutral": 0.002241668291389942
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.485636575031094e-05,
+            "entailment": 0.998026430606842,
+            "neutral": 0.0019186901627108455
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011616575648076832,
+            "entailment": 0.9978195428848267,
+            "neutral": 0.002064309548586607
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0004350883245933801,
+            "entailment": 0.9927054047584534,
+            "neutral": 0.006859485525637865
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-entity-004",
+      "category": "entity",
+      "anchor": "The bank transferred 500 dollars to the supplier.",
+      "candidate_a": "The supplier received a 500-dollar transfer from the bank.",
+      "candidate_b": "A transfer of 500 dollars was made by the bank to the supplier.",
+      "admitted": true,
+      "min_entailment": 0.9983141422271729,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.790527575300075e-05,
+            "entailment": 0.9985308647155762,
+            "neutral": 0.001411214703693986
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.631584983551875e-05,
+            "entailment": 0.9983141422271729,
+            "neutral": 0.0016195445787161589
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.647753278026357e-05,
+            "entailment": 0.9986029267311096,
+            "neutral": 0.0013406137004494667
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.346612255787477e-05,
+            "entailment": 0.9984105825424194,
+            "neutral": 0.0015159406466409564
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.549868365051225e-05,
+            "entailment": 0.9985296726226807,
+            "neutral": 0.0014148647896945477
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.881224544486031e-05,
+            "entailment": 0.9985623955726624,
+            "neutral": 0.0013687735190615058
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-entity-005",
+      "category": "entity",
+      "anchor": "The architect gave the drawings to the contractor.",
+      "candidate_a": "The contractor received the drawings from the architect.",
+      "candidate_b": "The drawings were given to the contractor by the architect.",
+      "admitted": true,
+      "min_entailment": 0.9982327222824097,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.001832298352383e-05,
+            "entailment": 0.9985017776489258,
+            "neutral": 0.0014381955843418837
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00011324949446134269,
+            "entailment": 0.9982327222824097,
+            "neutral": 0.001653995830565691
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.454803249449469e-05,
+            "entailment": 0.9983898401260376,
+            "neutral": 0.0015555903082713485
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.545545668108389e-05,
+            "entailment": 0.998349666595459,
+            "neutral": 0.001574871246702969
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.767792365280911e-05,
+            "entailment": 0.9985718727111816,
+            "neutral": 0.0013604596024379134
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.583907816093415e-05,
+            "entailment": 0.9986341595649719,
+            "neutral": 0.0012999712489545345
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-entity-006",
+      "category": "entity",
+      "anchor": "Sophia taught Lucas how to operate the printer.",
+      "candidate_a": "Lucas was taught by Sophia how to operate the printer.",
+      "candidate_b": "Instruction on operating the printer was provided to Lucas by Sophia.",
+      "admitted": true,
+      "min_entailment": 0.9978772401809692,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.071116124279797e-05,
+            "entailment": 0.9983311295509338,
+            "neutral": 0.0015981143806129694
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.580451296642423e-05,
+            "entailment": 0.9978772401809692,
+            "neutral": 0.002026923932135105
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.180866355658509e-05,
+            "entailment": 0.9985629916191101,
+            "neutral": 0.0013852677075192332
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.914288001600653e-05,
+            "entailment": 0.9982036352157593,
+            "neutral": 0.0017471957253292203
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.08715893374756e-05,
+            "entailment": 0.9985054731369019,
+            "neutral": 0.0014436962082982063
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.73499089316465e-05,
+            "entailment": 0.9984990358352661,
+            "neutral": 0.0014335823943838477
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-entity-007",
+      "category": "entity",
+      "anchor": "The clinic referred the patient to the specialist.",
+      "candidate_a": "The patient was referred by the clinic to the specialist.",
+      "candidate_b": "A referral of the patient to the specialist was made by the clinic.",
+      "admitted": true,
+      "min_entailment": 0.9983507394790649,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.920286978129297e-05,
+            "entailment": 0.9984733462333679,
+            "neutral": 0.0014574042288586497
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.361452248413116e-05,
+            "entailment": 0.9983507394790649,
+            "neutral": 0.001555624301545322
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.429485463537276e-05,
+            "entailment": 0.9986200332641602,
+            "neutral": 0.0013256194069981575
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.418871195521206e-05,
+            "entailment": 0.9985877275466919,
+            "neutral": 0.0013181017711758614
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.8516197896096855e-05,
+            "entailment": 0.998583197593689,
+            "neutral": 0.0013582560932263732
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.88488139025867e-05,
+            "entailment": 0.9984170198440552,
+            "neutral": 0.0014941367553547025
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-entity-008",
+      "category": "entity",
+      "anchor": "The photographer returned the keys to the hotel manager.",
+      "candidate_a": "The hotel manager received the returned keys from the photographer.",
+      "candidate_b": "The keys were returned to the hotel manager by the photographer.",
+      "admitted": true,
+      "min_entailment": 0.9979602098464966,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.762303382856771e-05,
+            "entailment": 0.9980455636978149,
+            "neutral": 0.001886839047074318
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.62126364861615e-05,
+            "entailment": 0.9979602098464966,
+            "neutral": 0.0019635865464806557
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.085248605813831e-05,
+            "entailment": 0.9983830451965332,
+            "neutral": 0.0015561243053525686
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.169664943125099e-05,
+            "entailment": 0.9980858564376831,
+            "neutral": 0.0018324434058740735
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.734339356422424e-05,
+            "entailment": 0.9984637498855591,
+            "neutral": 0.0014789027627557516
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.596136128995568e-05,
+            "entailment": 0.998490571975708,
+            "neutral": 0.0014335046289488673
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-causal-001",
+      "category": "causal",
+      "anchor": "The match was postponed because the field flooded.",
+      "candidate_a": "Because the field flooded, the match was postponed.",
+      "candidate_b": "Flooding of the field caused the postponement of the match.",
+      "admitted": true,
+      "min_entailment": 0.9973950386047363,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.6612327423645183e-05,
+            "entailment": 0.9982473850250244,
+            "neutral": 0.0017059920355677605
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.442572364700027e-05,
+            "entailment": 0.9982814788818359,
+            "neutral": 0.0016640601679682732
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.7521716624032706e-05,
+            "entailment": 0.997798502445221,
+            "neutral": 0.0021538976579904556
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.932494655600749e-05,
+            "entailment": 0.9983195662498474,
+            "neutral": 0.0016410322859883308
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.6683253458468243e-05,
+            "entailment": 0.9973950386047363,
+            "neutral": 0.0025582213420420885
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.8435398892033845e-05,
+            "entailment": 0.9982286095619202,
+            "neutral": 0.001732919248752296
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-causal-002",
+      "category": "causal",
+      "anchor": "The machine stopped because its motor overheated.",
+      "candidate_a": "Because its motor overheated, the machine stopped.",
+      "candidate_b": "Overheating of the motor caused the machine to stop.",
+      "admitted": true,
+      "min_entailment": 0.9975469708442688,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.954245741828345e-05,
+            "entailment": 0.9981793165206909,
+            "neutral": 0.0017711315304040909
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.048508294043131e-05,
+            "entailment": 0.9982733726501465,
+            "neutral": 0.001666121301241219
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.678021286963485e-05,
+            "entailment": 0.9975469708442688,
+            "neutral": 0.0024062017910182476
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.264568633516319e-05,
+            "entailment": 0.9982596039772034,
+            "neutral": 0.0016977915074676275
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.1341292671859264e-05,
+            "entailment": 0.9978995323181152,
+            "neutral": 0.002059072721749544
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.773127536987886e-05,
+            "entailment": 0.9980993866920471,
+            "neutral": 0.0018628588877618313
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-causal-003",
+      "category": "causal",
+      "anchor": "The road was closed because a tree fell across it.",
+      "candidate_a": "Because a tree fell across the road, it was closed.",
+      "candidate_b": "A fallen tree across the road caused its closure.",
+      "admitted": true,
+      "min_entailment": 0.9959859251976013,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.250691199558787e-05,
+            "entailment": 0.9977535605430603,
+            "neutral": 0.0022039629984647036
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.907561767846346e-05,
+            "entailment": 0.997635006904602,
+            "neutral": 0.0023259613662958145
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.821191760129295e-05,
+            "entailment": 0.9965981841087341,
+            "neutral": 0.0033536055125296116
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.2830488635227084e-05,
+            "entailment": 0.997589111328125,
+            "neutral": 0.002378087490797043
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.991795089561492e-05,
+            "entailment": 0.9959859251976013,
+            "neutral": 0.0039441646076738834
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.1615050829714164e-05,
+            "entailment": 0.9976949095726013,
+            "neutral": 0.0022734589874744415
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-causal-004",
+      "category": "causal",
+      "anchor": "The flight was delayed because visibility was poor.",
+      "candidate_a": "Because visibility was poor, the flight was delayed.",
+      "candidate_b": "Poor visibility caused the delay of the flight.",
+      "admitted": true,
+      "min_entailment": 0.9909558892250061,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.6774806833127514e-05,
+            "entailment": 0.9981890320777893,
+            "neutral": 0.001764178043231368
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.274607610772364e-05,
+            "entailment": 0.9979994893074036,
+            "neutral": 0.0019477627938613296
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.638983854325488e-05,
+            "entailment": 0.9967013001441956,
+            "neutral": 0.003212272422388196
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.4323540350887924e-05,
+            "entailment": 0.9981009364128113,
+            "neutral": 0.0018548136577010155
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00016424834029749036,
+            "entailment": 0.9909558892250061,
+            "neutral": 0.008879859000444412
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.6242897951742634e-05,
+            "entailment": 0.9979992508888245,
+            "neutral": 0.0019544907845556736
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-causal-005",
+      "category": "causal",
+      "anchor": "The computer shut down because the battery ran out.",
+      "candidate_a": "Because the battery ran out, the computer shut down.",
+      "candidate_b": "Battery depletion caused the computer's shutdown.",
+      "admitted": true,
+      "min_entailment": 0.9969674944877625,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.099063517060131e-05,
+            "entailment": 0.998161256313324,
+            "neutral": 0.0017978204414248466
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.399786095949821e-05,
+            "entailment": 0.9981550574302673,
+            "neutral": 0.0017908891895785928
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.591893568634987e-05,
+            "entailment": 0.9969674944877625,
+            "neutral": 0.0029766601510345936
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.033621007693e-05,
+            "entailment": 0.9979520440101624,
+            "neutral": 0.002007692353799939
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.4306951167527586e-05,
+            "entailment": 0.9973002076148987,
+            "neutral": 0.002655504271388054
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.80698184017092e-05,
+            "entailment": 0.9982901215553284,
+            "neutral": 0.001671793288551271
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-causal-006",
+      "category": "causal",
+      "anchor": "The festival was canceled because of strong winds.",
+      "candidate_a": "Because of strong winds, the festival was canceled.",
+      "candidate_b": "Strong winds caused the cancellation of the festival.",
+      "admitted": true,
+      "min_entailment": 0.995524525642395,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.46128542535007e-05,
+            "entailment": 0.9983552098274231,
+            "neutral": 0.0016001354670152068
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.0125443522119895e-05,
+            "entailment": 0.9980621933937073,
+            "neutral": 0.0018876570975407958
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.11758912075311e-05,
+            "entailment": 0.9969058632850647,
+            "neutral": 0.003022945486009121
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.658547575469129e-05,
+            "entailment": 0.9982536435127258,
+            "neutral": 0.0017097407253459096
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.812054875306785e-05,
+            "entailment": 0.995524525642395,
+            "neutral": 0.004387331195175648
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.4514676372054964e-05,
+            "entailment": 0.998216450214386,
+            "neutral": 0.0017490163445472717
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-causal-007",
+      "category": "causal",
+      "anchor": "The pipes burst because the water froze.",
+      "candidate_a": "Because the water froze, the pipes burst.",
+      "candidate_b": "The freezing of the water caused the pipes to burst.",
+      "admitted": true,
+      "min_entailment": 0.9935077428817749,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.660035847336985e-05,
+            "entailment": 0.9980881810188293,
+            "neutral": 0.0018652218859642744
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.03788105561398e-05,
+            "entailment": 0.9980706572532654,
+            "neutral": 0.001878939801827073
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.398209320148453e-05,
+            "entailment": 0.9948622584342957,
+            "neutral": 0.005053740926086903
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.438556788954884e-05,
+            "entailment": 0.99800044298172,
+            "neutral": 0.001955208834260702
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.303307888330892e-05,
+            "entailment": 0.9935077428817749,
+            "neutral": 0.006399225443601608
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.3137573811691254e-05,
+            "entailment": 0.9980266690254211,
+            "neutral": 0.0019301370484754443
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-causal-008",
+      "category": "causal",
+      "anchor": "The alarm sounded because smoke entered the detector.",
+      "candidate_a": "Because smoke entered the detector, the alarm sounded.",
+      "candidate_b": "Smoke entering the detector caused the alarm to sound.",
+      "admitted": true,
+      "min_entailment": 0.9975036978721619,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.1065282605122775e-05,
+            "entailment": 0.9982835054397583,
+            "neutral": 0.001665431191213429
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.891407924238592e-05,
+            "entailment": 0.9979934692382812,
+            "neutral": 0.0019175867782905698
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.960616181255318e-05,
+            "entailment": 0.9975036978721619,
+            "neutral": 0.0024367650039494038
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.03384141868446e-05,
+            "entailment": 0.9981232285499573,
+            "neutral": 0.0018164411885663867
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.0167400079080835e-05,
+            "entailment": 0.9978423118591309,
+            "neutral": 0.002097451826557517
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.10762986575719e-05,
+            "entailment": 0.998126208782196,
+            "neutral": 0.0018327080179005861
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-conditional-001",
+      "category": "conditional",
+      "anchor": "Visitors may enter only if they have a valid ticket.",
+      "candidate_a": "Only visitors with valid tickets may enter.",
+      "candidate_b": "A valid ticket is required for visitor entry.",
+      "admitted": true,
+      "min_entailment": 0.9921154379844666,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.084051033714786e-05,
+            "entailment": 0.9973892569541931,
+            "neutral": 0.002569871721789241
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.372805778984912e-05,
+            "entailment": 0.9980494976043701,
+            "neutral": 0.0019067481625825167
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.277980744722299e-05,
+            "entailment": 0.99727863073349,
+            "neutral": 0.0026686633937060833
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.6425637517822906e-05,
+            "entailment": 0.9979422688484192,
+            "neutral": 0.0020212435629218817
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.442789915832691e-05,
+            "entailment": 0.9968543648719788,
+            "neutral": 0.003091226564720273
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.208174843573943e-05,
+            "entailment": 0.9921154379844666,
+            "neutral": 0.00783242005854845
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-conditional-002",
+      "category": "conditional",
+      "anchor": "The refund is available only if the receipt is provided.",
+      "candidate_a": "Only customers who provide the receipt can obtain the refund.",
+      "candidate_b": "Providing the receipt is a requirement for receiving the refund.",
+      "admitted": true,
+      "min_entailment": 0.9296776652336121,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001293027598876506,
+            "entailment": 0.9889190793037415,
+            "neutral": 0.010951614007353783
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.520481110783294e-05,
+            "entailment": 0.9971158504486084,
+            "neutral": 0.002818960463628173
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.128339737188071e-05,
+            "entailment": 0.9966498017311096,
+            "neutral": 0.0032888876739889383
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.60892658540979e-05,
+            "entailment": 0.9974155426025391,
+            "neutral": 0.00252829072996974
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.834963278379291e-05,
+            "entailment": 0.9951626062393188,
+            "neutral": 0.004769005812704563
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 1.9843040718114935e-05,
+            "entailment": 0.9296776652336121,
+            "neutral": 0.07030253112316132
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-conditional-003",
+      "category": "conditional",
+      "anchor": "If the temperature falls below zero, the heater activates.",
+      "candidate_a": "When the temperature falls below zero, the heater activates.",
+      "candidate_b": "A temperature drop below zero triggers heater activation.",
+      "admitted": true,
+      "min_entailment": 0.9979203343391418,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.33724916446954e-05,
+            "entailment": 0.9979561567306519,
+            "neutral": 0.0019604277331382036
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.227778067113832e-05,
+            "entailment": 0.998058021068573,
+            "neutral": 0.0018796786898747087
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.528567685862072e-05,
+            "entailment": 0.9979648590087891,
+            "neutral": 0.001999900210648775
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.995643030270003e-05,
+            "entailment": 0.9980987906455994,
+            "neutral": 0.0018512221286073327
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.416253821342252e-05,
+            "entailment": 0.9979203343391418,
+            "neutral": 0.0020454884506762028
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.8500496632186696e-05,
+            "entailment": 0.9980721473693848,
+            "neutral": 0.001879355637356639
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-conditional-004",
+      "category": "conditional",
+      "anchor": "Employees may access the server only with authorization.",
+      "candidate_a": "Only authorized employees may access the server.",
+      "candidate_b": "Authorization is required for employee access to the server.",
+      "admitted": true,
+      "min_entailment": 0.9916545152664185,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.854049620917067e-05,
+            "entailment": 0.996242880821228,
+            "neutral": 0.003708649892359972
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.117594602983445e-05,
+            "entailment": 0.9972324967384338,
+            "neutral": 0.00270630419254303
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.801471706945449e-05,
+            "entailment": 0.9972936511039734,
+            "neutral": 0.002648284425958991
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.3049687267048284e-05,
+            "entailment": 0.9974765181541443,
+            "neutral": 0.002470411127433181
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.712740287184715e-05,
+            "entailment": 0.9956673383712769,
+            "neutral": 0.004265476018190384
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.429781958810054e-05,
+            "entailment": 0.9916545152664185,
+            "neutral": 0.008291198872029781
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-conditional-005",
+      "category": "conditional",
+      "anchor": "If the sensor detects movement, the light turns on.",
+      "candidate_a": "When movement is detected by the sensor, the light turns on.",
+      "candidate_b": "Movement detection by the sensor triggers the light.",
+      "admitted": true,
+      "min_entailment": 0.9968680739402771,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.133103306638077e-05,
+            "entailment": 0.9982713460922241,
+            "neutral": 0.0016673292266204953
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.308615411398932e-05,
+            "entailment": 0.9982142448425293,
+            "neutral": 0.001722746412269771
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.509898670017719e-05,
+            "entailment": 0.9972164630889893,
+            "neutral": 0.0027484260499477386
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.693968003266491e-05,
+            "entailment": 0.9973884224891663,
+            "neutral": 0.002564659807831049
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.9148839025292546e-05,
+            "entailment": 0.9968680739402771,
+            "neutral": 0.0030827403534203768
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.534160325420089e-05,
+            "entailment": 0.9971582889556885,
+            "neutral": 0.00279637542553246
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-conditional-006",
+      "category": "conditional",
+      "anchor": "The application is accepted only if it includes a signature.",
+      "candidate_a": "Only applications containing a signature are accepted.",
+      "candidate_b": "A signature is required for application acceptance.",
+      "admitted": false,
+      "min_entailment": 0.05976302549242973,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.477830200106837e-05,
+            "entailment": 0.9954284429550171,
+            "neutral": 0.0045167263597249985
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.7835379518801346e-05,
+            "entailment": 0.9979262351989746,
+            "neutral": 0.002025928581133485
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.054499241756275e-05,
+            "entailment": 0.9953151941299438,
+            "neutral": 0.004594258964061737
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.685772677883506e-05,
+            "entailment": 0.9945333003997803,
+            "neutral": 0.005399863235652447
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.604897059034556e-05,
+            "entailment": 0.9931967258453369,
+            "neutral": 0.006707195192575455
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "neutral",
+          "scores": {
+            "contradiction": 2.1328080038074404e-05,
+            "entailment": 0.05976302549242973,
+            "neutral": 0.9402156472206116
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-conditional-007",
+      "category": "conditional",
+      "anchor": "If the river rises above the barrier, the warning sounds.",
+      "candidate_a": "When the river rises above the barrier, the warning sounds.",
+      "candidate_b": "A rise of the river above the barrier triggers the warning.",
+      "admitted": true,
+      "min_entailment": 0.9971880316734314,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00010438534081913531,
+            "entailment": 0.9982097148895264,
+            "neutral": 0.0016858705785125494
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.303188224090263e-05,
+            "entailment": 0.9982869029045105,
+            "neutral": 0.0016300625866279006
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.057678885757923e-05,
+            "entailment": 0.9975568056106567,
+            "neutral": 0.002372580813243985
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.670840255334042e-05,
+            "entailment": 0.9979952573776245,
+            "neutral": 0.0019480990013107657
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.813232903368771e-05,
+            "entailment": 0.9971880316734314,
+            "neutral": 0.0027438225224614143
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.975752719677985e-05,
+            "entailment": 0.9977142810821533,
+            "neutral": 0.0022259466350078583
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-conditional-008",
+      "category": "conditional",
+      "anchor": "Students may borrow equipment only with written permission.",
+      "candidate_a": "Only students with written permission may borrow equipment.",
+      "candidate_b": "Written permission is required for students to borrow equipment.",
+      "admitted": true,
+      "min_entailment": 0.9904649257659912,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.964131585438736e-05,
+            "entailment": 0.9964655637741089,
+            "neutral": 0.0034847429487854242
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.639482333208434e-05,
+            "entailment": 0.9976142644882202,
+            "neutral": 0.0023293516132980585
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.629426959785633e-05,
+            "entailment": 0.9974664449691772,
+            "neutral": 0.00247723376378417
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.946648550685495e-05,
+            "entailment": 0.9973465204238892,
+            "neutral": 0.002604032400995493
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.522263720398769e-05,
+            "entailment": 0.9966287016868591,
+            "neutral": 0.003306060563772917
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.0579572163987905e-05,
+            "entailment": 0.9904649257659912,
+            "neutral": 0.009474486112594604
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-uncertainty-001",
+      "category": "uncertainty",
+      "anchor": "Researchers estimate that the repair may take three weeks.",
+      "candidate_a": "According to researchers, the repair may take three weeks.",
+      "candidate_b": "The researchers' estimate is that the repair could take three weeks.",
+      "admitted": true,
+      "min_entailment": 0.998127281665802,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.789556598756462e-05,
+            "entailment": 0.9984948635101318,
+            "neutral": 0.001447260263375938
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.496727317222394e-05,
+            "entailment": 0.9982415437698364,
+            "neutral": 0.0017035313649103045
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.293183105299249e-05,
+            "entailment": 0.99852055311203,
+            "neutral": 0.001416534068994224
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.818760473630391e-05,
+            "entailment": 0.9984690546989441,
+            "neutral": 0.0014727769885212183
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.28785897383932e-05,
+            "entailment": 0.998127281665802,
+            "neutral": 0.001829814282245934
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.668088513426483e-05,
+            "entailment": 0.9985302686691284,
+            "neutral": 0.001423001871444285
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-uncertainty-002",
+      "category": "uncertainty",
+      "anchor": "The forecast suggests that snow may fall overnight.",
+      "candidate_a": "According to the forecast, snow may fall overnight.",
+      "candidate_b": "The forecast indicates a possibility of overnight snowfall.",
+      "admitted": true,
+      "min_entailment": 0.9985314607620239,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.091006798669696e-05,
+            "entailment": 0.9985589385032654,
+            "neutral": 0.0013801436871290207
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.519303860841319e-05,
+            "entailment": 0.9985696077346802,
+            "neutral": 0.001365147647447884
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.544429222936742e-05,
+            "entailment": 0.9985314607620239,
+            "neutral": 0.0014130686176940799
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.518267789739184e-05,
+            "entailment": 0.9985710382461548,
+            "neutral": 0.0013737666886299849
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.427578435046598e-05,
+            "entailment": 0.9985455274581909,
+            "neutral": 0.0014002076350152493
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.931315197609365e-05,
+            "entailment": 0.998591959476471,
+            "neutral": 0.0013586593559011817
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-uncertainty-003",
+      "category": "uncertainty",
+      "anchor": "The engineer suspects that moisture damaged the circuit.",
+      "candidate_a": "According to the engineer's suspicion, moisture damaged the circuit.",
+      "candidate_b": "The engineer suspects moisture was responsible for the circuit damage.",
+      "admitted": true,
+      "min_entailment": 0.9977790713310242,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.28833581181243e-05,
+            "entailment": 0.9983227849006653,
+            "neutral": 0.0015943371690809727
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.00010310109792044386,
+            "entailment": 0.9985833168029785,
+            "neutral": 0.001313597778789699
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.166811312548816e-05,
+            "entailment": 0.9977790713310242,
+            "neutral": 0.0021392465569078922
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.774139132583514e-05,
+            "entailment": 0.9978442192077637,
+            "neutral": 0.0020680681336671114
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.609061140101403e-05,
+            "entailment": 0.9982883334159851,
+            "neutral": 0.001635510241612792
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.565306830452755e-05,
+            "entailment": 0.998304009437561,
+            "neutral": 0.001630315207876265
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-uncertainty-004",
+      "category": "uncertainty",
+      "anchor": "The organizers expect approximately 450 visitors.",
+      "candidate_a": "According to the organizers, about 450 visitors are expected.",
+      "candidate_b": "The organizers' expected visitor count is approximately 450.",
+      "admitted": true,
+      "min_entailment": 0.9983003735542297,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.2676754421554506e-05,
+            "entailment": 0.9985620379447937,
+            "neutral": 0.0013852459378540516
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.611430970020592e-05,
+            "entailment": 0.9985520243644714,
+            "neutral": 0.001391839818097651
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.023453897796571e-05,
+            "entailment": 0.9984519481658936,
+            "neutral": 0.0014877506764605641
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.844936433481053e-05,
+            "entailment": 0.9983003735542297,
+            "neutral": 0.0016312431544065475
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.8385791160399094e-05,
+            "entailment": 0.9985092282295227,
+            "neutral": 0.0014423256507143378
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.9441263399785385e-05,
+            "entailment": 0.9985962510108948,
+            "neutral": 0.001354255247861147
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-uncertainty-005",
+      "category": "uncertainty",
+      "anchor": "The doctor believes the symptoms may be temporary.",
+      "candidate_a": "According to the doctor, the symptoms may be temporary.",
+      "candidate_b": "The doctor believes that the symptoms could be temporary.",
+      "admitted": true,
+      "min_entailment": 0.998267412185669,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.382840754464269e-05,
+            "entailment": 0.99853515625,
+            "neutral": 0.0014110659249126911
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.732616045861505e-05,
+            "entailment": 0.998267412185669,
+            "neutral": 0.001675217761658132
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.806218177895062e-05,
+            "entailment": 0.998454213142395,
+            "neutral": 0.0014877093490213156
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.821413262514398e-05,
+            "entailment": 0.9983043670654297,
+            "neutral": 0.0016274272929877043
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.2066767239011824e-05,
+            "entailment": 0.9983943104743958,
+            "neutral": 0.001553575973957777
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.4857024224475026e-05,
+            "entailment": 0.9985450506210327,
+            "neutral": 0.0014001461677253246
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-uncertainty-006",
+      "category": "uncertainty",
+      "anchor": "Analysts predict that sales may increase next quarter.",
+      "candidate_a": "According to analysts, sales may increase next quarter.",
+      "candidate_b": "The analysts' prediction is that sales could rise next quarter.",
+      "admitted": true,
+      "min_entailment": 0.9983475208282471,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.5759050155756995e-05,
+            "entailment": 0.9985809326171875,
+            "neutral": 0.0013632699847221375
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.4957774409558624e-05,
+            "entailment": 0.9984079003334045,
+            "neutral": 0.0015371886547654867
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.032030094298534e-05,
+            "entailment": 0.9985289573669434,
+            "neutral": 0.0014207090716809034
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.905684934579767e-05,
+            "entailment": 0.998426079750061,
+            "neutral": 0.0015348639572039247
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.465387974050827e-05,
+            "entailment": 0.9983475208282471,
+            "neutral": 0.001607849495485425
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.07961560995318e-05,
+            "entailment": 0.9985137581825256,
+            "neutral": 0.001445441972464323
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-uncertainty-007",
+      "category": "uncertainty",
+      "anchor": "The guide estimates that the hike takes about four hours.",
+      "candidate_a": "According to the guide, the hike takes approximately four hours.",
+      "candidate_b": "The guide's estimated hiking duration is about four hours.",
+      "admitted": true,
+      "min_entailment": 0.9984588623046875,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.863700087298639e-05,
+            "entailment": 0.9985349178314209,
+            "neutral": 0.0014164687599986792
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.085873635835014e-05,
+            "entailment": 0.9984588623046875,
+            "neutral": 0.0014903063420206308
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.345417932607234e-05,
+            "entailment": 0.9985696077346802,
+            "neutral": 0.0013669454492628574
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.43576422589831e-05,
+            "entailment": 0.9985309839248657,
+            "neutral": 0.0014046382857486606
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.372970554162748e-05,
+            "entailment": 0.9985889792442322,
+            "neutral": 0.001357226981781423
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.4992746552452445e-05,
+            "entailment": 0.998490571975708,
+            "neutral": 0.001464457018300891
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-uncertainty-008",
+      "category": "uncertainty",
+      "anchor": "The investigator suspects that the lock was damaged deliberately.",
+      "candidate_a": "According to the investigator's suspicion, the lock was deliberately damaged.",
+      "candidate_b": "The investigator suspects deliberate damage to the lock.",
+      "admitted": true,
+      "min_entailment": 0.9982311129570007,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.243080810643733e-05,
+            "entailment": 0.998335063457489,
+            "neutral": 0.0015825786394998431
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.183424168033525e-05,
+            "entailment": 0.9985846281051636,
+            "neutral": 0.0013436026638373733
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.991599755361676e-05,
+            "entailment": 0.9982311129570007,
+            "neutral": 0.0017090061446651816
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.841025944799185e-05,
+            "entailment": 0.9983508586883545,
+            "neutral": 0.0015707782004028559
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.4463285272941e-05,
+            "entailment": 0.9985492825508118,
+            "neutral": 0.0013762551825493574
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 0.0001011725835269317,
+            "entailment": 0.998397171497345,
+            "neutral": 0.0015016566030681133
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-paragraph-001",
+      "category": "paragraph",
+      "anchor": "The bookstore opened a second branch in April. It hired six employees for the branch.",
+      "candidate_a": "In April, the bookstore opened another branch and hired six employees for it.",
+      "candidate_b": "The bookstore's second branch opened in April. Six employees were hired by the bookstore for that branch.",
+      "admitted": true,
+      "min_entailment": 0.9950957298278809,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.9868231397122145e-05,
+            "entailment": 0.9982836246490479,
+            "neutral": 0.0016765538603067398
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.10002716712188e-05,
+            "entailment": 0.9981873631477356,
+            "neutral": 0.0017515717772766948
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.241157148499042e-05,
+            "entailment": 0.997982382774353,
+            "neutral": 0.0019752182997763157
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.764906771015376e-05,
+            "entailment": 0.9985145926475525,
+            "neutral": 0.0014377114130184054
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.869536107638851e-05,
+            "entailment": 0.9950957298278809,
+            "neutral": 0.004845561925321817
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.539899236988276e-05,
+            "entailment": 0.9984450936317444,
+            "neutral": 0.0015095039270818233
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-paragraph-002",
+      "category": "paragraph",
+      "anchor": "The train left Boston at noon. It reached Hartford at 3 PM.",
+      "candidate_a": "At noon, the train departed Boston and arrived in Hartford at 3 PM.",
+      "candidate_b": "The train's departure from Boston was at noon, and its arrival in Hartford was at 3 PM.",
+      "admitted": true,
+      "min_entailment": 0.9977157115936279,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.7682246076874435e-05,
+            "entailment": 0.9982422590255737,
+            "neutral": 0.0017100302502512932
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.575091563514434e-05,
+            "entailment": 0.9977157115936279,
+            "neutral": 0.002228530589491129
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.219511412084103e-05,
+            "entailment": 0.9980180263519287,
+            "neutral": 0.001889808801934123
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.452831389149651e-05,
+            "entailment": 0.9978029131889343,
+            "neutral": 0.0021125220227986574
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.096187957562506e-05,
+            "entailment": 0.9981378316879272,
+            "neutral": 0.0017811377765610814
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.648465230478905e-05,
+            "entailment": 0.9983478784561157,
+            "neutral": 0.0015956313582137227
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-paragraph-003",
+      "category": "paragraph",
+      "anchor": "The museum purchased a painting in June. It displayed the painting in August.",
+      "candidate_a": "In June, the museum bought a painting and displayed it in August.",
+      "candidate_b": "The museum's purchase of the painting occurred in June, followed by its display in August.",
+      "admitted": true,
+      "min_entailment": 0.9979216456413269,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.938630809192546e-05,
+            "entailment": 0.9980133771896362,
+            "neutral": 0.0019372203387320042
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.364434425951913e-05,
+            "entailment": 0.9979682564735413,
+            "neutral": 0.0019880637992173433
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.501209670910612e-05,
+            "entailment": 0.9981870055198669,
+            "neutral": 0.0017579678678885102
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 7.05960628692992e-05,
+            "entailment": 0.9979216456413269,
+            "neutral": 0.002007760340347886
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.9057085561798885e-05,
+            "entailment": 0.9983013868331909,
+            "neutral": 0.00164958112873137
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.150137440068647e-05,
+            "entailment": 0.9983812570571899,
+            "neutral": 0.0015672229928895831
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-paragraph-004",
+      "category": "paragraph",
+      "anchor": "The farm harvested 90 pumpkins. It donated 20 of them to a food bank.",
+      "candidate_a": "After harvesting 90 pumpkins, the farm donated 20 of those pumpkins to a food bank.",
+      "candidate_b": "The farm's harvest consisted of 90 pumpkins, 20 of which were donated by the farm to a food bank.",
+      "admitted": true,
+      "min_entailment": 0.9976933598518372,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.308649658923969e-05,
+            "entailment": 0.9978864789009094,
+            "neutral": 0.0020704478956758976
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.9035894587868825e-05,
+            "entailment": 0.9976933598518372,
+            "neutral": 0.0022675299551337957
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.360621824162081e-05,
+            "entailment": 0.9984267950057983,
+            "neutral": 0.0015295949997380376
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.9277456380659714e-05,
+            "entailment": 0.9980291724205017,
+            "neutral": 0.0019315792014822364
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.375421485747211e-05,
+            "entailment": 0.9984645843505859,
+            "neutral": 0.00149166292976588
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.1350747778778896e-05,
+            "entailment": 0.9982733726501465,
+            "neutral": 0.001685221679508686
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-paragraph-005",
+      "category": "paragraph",
+      "anchor": "The university renovated two classrooms in July. Both classrooms received new projectors.",
+      "candidate_a": "In July, the university renovated two classrooms. Each received a new projector.",
+      "candidate_b": "Two classrooms underwent renovation by the university in July, and both received new projectors.",
+      "admitted": true,
+      "min_entailment": 0.997657060623169,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.814003452542238e-05,
+            "entailment": 0.9978725910186768,
+            "neutral": 0.0020693037658929825
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 9.247237903764471e-05,
+            "entailment": 0.997657060623169,
+            "neutral": 0.00225041713565588
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.049473864142783e-05,
+            "entailment": 0.9984080195426941,
+            "neutral": 0.0015514784026890993
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.339388007996604e-05,
+            "entailment": 0.9982105493545532,
+            "neutral": 0.0017360909841954708
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.810818427358754e-05,
+            "entailment": 0.9982280135154724,
+            "neutral": 0.0017238350119441748
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.333105582394637e-05,
+            "entailment": 0.9983890056610107,
+            "neutral": 0.0015577044105157256
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-paragraph-006",
+      "category": "paragraph",
+      "anchor": "The company opened a warehouse in Nevada. The warehouse contains 12 loading docks.",
+      "candidate_a": "In Nevada, the company opened a warehouse with 12 loading docks.",
+      "candidate_b": "The company's newly opened warehouse is located in Nevada and contains 12 loading docks.",
+      "admitted": true,
+      "min_entailment": 0.9974387884140015,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.325505480868742e-05,
+            "entailment": 0.9985438585281372,
+            "neutral": 0.0014028671430423856
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.886409391881898e-05,
+            "entailment": 0.9983727931976318,
+            "neutral": 0.0015583114000037313
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.632565858424641e-05,
+            "entailment": 0.9974387884140015,
+            "neutral": 0.002524901647120714
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.089042315375991e-05,
+            "entailment": 0.9980257749557495,
+            "neutral": 0.0019234211649745703
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 3.1811014196136966e-05,
+            "entailment": 0.998050332069397,
+            "neutral": 0.0019178185611963272
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.30162253906019e-05,
+            "entailment": 0.9984990358352661,
+            "neutral": 0.001457900507375598
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-paragraph-007",
+      "category": "paragraph",
+      "anchor": "The library received 300 books in September. It distributed 80 of them to local schools.",
+      "candidate_a": "In September, the library received 300 books and distributed 80 of those books to local schools.",
+      "candidate_b": "The library's September book delivery totaled 300 books. Of these, 80 were distributed by the library to local schools.",
+      "admitted": true,
+      "min_entailment": 0.9979276657104492,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.14739949721843e-05,
+            "entailment": 0.9982407093048096,
+            "neutral": 0.0017078259261325002
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.561870446195826e-05,
+            "entailment": 0.9979276657104492,
+            "neutral": 0.0020267546642571688
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.9410966312279925e-05,
+            "entailment": 0.9984564781188965,
+            "neutral": 0.0014941103290766478
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.7635123337386176e-05,
+            "entailment": 0.9985137581825256,
+            "neutral": 0.0014385874383151531
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.858256215811707e-05,
+            "entailment": 0.9984002709388733,
+            "neutral": 0.0015511098317801952
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.5513246479677036e-05,
+            "entailment": 0.9985841512680054,
+            "neutral": 0.0013603277038782835
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-paragraph-008",
+      "category": "paragraph",
+      "anchor": "The theater installed a new sound system in March. The first performance using it took place in April.",
+      "candidate_a": "In March, the theater installed a new sound system, which was first used in a performance in April.",
+      "candidate_b": "The theater's new sound system was installed in March. Its first use in a performance occurred in April.",
+      "admitted": true,
+      "min_entailment": 0.9979830980300903,
+      "checks": [
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.578225707518868e-05,
+            "entailment": 0.9983214735984802,
+            "neutral": 0.0016326963668689132
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.997187690809369e-05,
+            "entailment": 0.9979830980300903,
+            "neutral": 0.001956924796104431
+          }
+        },
+        {
+          "premise": "anchor",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 6.310227036010474e-05,
+            "entailment": 0.9984111785888672,
+            "neutral": 0.0015256718033924699
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "anchor",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 5.8013887610286474e-05,
+            "entailment": 0.9980376362800598,
+            "neutral": 0.001904335687868297
+          }
+        },
+        {
+          "premise": "candidate_a",
+          "hypothesis": "candidate_b",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 8.890304161468521e-05,
+            "entailment": 0.998405396938324,
+            "neutral": 0.001505705644376576
+          }
+        },
+        {
+          "premise": "candidate_b",
+          "hypothesis": "candidate_a",
+          "label": "entailment",
+          "scores": {
+            "contradiction": 4.217883906676434e-05,
+            "entailment": 0.9984174966812134,
+            "neutral": 0.0015403577126562595
+          }
+        }
+      ]
+    }
+  ]
+}

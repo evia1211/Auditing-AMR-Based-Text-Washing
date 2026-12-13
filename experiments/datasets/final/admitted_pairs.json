@@ -1,0 +1,534 @@
+[
+  {
+    "id": "final-basic-001",
+    "category": "basic",
+    "anchor": "The aquarium closes at 6 PM on Sundays.",
+    "candidate_a": "On Sundays, the aquarium shuts at 6 PM.",
+    "candidate_b": "The aquarium's Sunday closing time is 6 PM."
+  },
+  {
+    "id": "final-basic-002",
+    "category": "basic",
+    "anchor": "The bakery sells sourdough bread every morning.",
+    "candidate_a": "Every morning, the bakery sells sourdough bread.",
+    "candidate_b": "Sourdough bread is sold each morning by the bakery."
+  },
+  {
+    "id": "final-basic-003",
+    "category": "basic",
+    "anchor": "The workshop takes place in Room 204.",
+    "candidate_a": "Room 204 is where the workshop takes place.",
+    "candidate_b": "The location of the workshop is Room 204."
+  },
+  {
+    "id": "final-basic-004",
+    "category": "basic",
+    "anchor": "The ferry departs from Pier 7.",
+    "candidate_a": "From Pier 7, the ferry departs.",
+    "candidate_b": "Pier 7 is the departure point for the ferry."
+  },
+  {
+    "id": "final-basic-005",
+    "category": "basic",
+    "anchor": "The gallery displays sculptures made of bronze.",
+    "candidate_a": "Bronze sculptures are displayed in the gallery.",
+    "candidate_b": "The gallery's exhibits include sculptures made of bronze."
+  },
+  {
+    "id": "final-basic-006",
+    "category": "basic",
+    "anchor": "The cafeteria serves breakfast until 11 AM.",
+    "candidate_a": "Until 11 AM, the cafeteria serves breakfast.",
+    "candidate_b": "Breakfast service at the cafeteria ends at 11 AM."
+  },
+  {
+    "id": "final-basic-007",
+    "category": "basic",
+    "anchor": "The pharmacy is located beside the train station.",
+    "candidate_a": "Beside the train station is the pharmacy.",
+    "candidate_b": "The pharmacy's location is next to the train station."
+  },
+  {
+    "id": "final-basic-008",
+    "category": "basic",
+    "anchor": "The orchestra rehearses every Wednesday.",
+    "candidate_a": "Every Wednesday, the orchestra rehearses.",
+    "candidate_b": "Wednesday is the orchestra's weekly rehearsal day."
+  },
+  {
+    "id": "final-quantity-001",
+    "category": "quantity",
+    "anchor": "The hospital purchased 42 wheelchairs.",
+    "candidate_a": "A total of 42 wheelchairs were purchased by the hospital.",
+    "candidate_b": "The hospital's purchase consisted of 42 wheelchairs."
+  },
+  {
+    "id": "final-quantity-002",
+    "category": "quantity",
+    "anchor": "The charity collected 850 dollars in donations.",
+    "candidate_a": "In donations, the charity collected 850 dollars.",
+    "candidate_b": "The charity's donations totaled 850 dollars."
+  },
+  {
+    "id": "final-quantity-003",
+    "category": "quantity",
+    "anchor": "The factory produced 120 bicycles in May.",
+    "candidate_a": "During May, the factory manufactured 120 bicycles.",
+    "candidate_b": "The factory's bicycle production in May totaled 120."
+  },
+  {
+    "id": "final-quantity-004",
+    "category": "quantity",
+    "anchor": "The flight carried 186 passengers.",
+    "candidate_a": "There were 186 passengers aboard the flight.",
+    "candidate_b": "The passenger count for the flight was 186."
+  },
+  {
+    "id": "final-quantity-005",
+    "category": "quantity",
+    "anchor": "The farmer planted 75 apple trees.",
+    "candidate_a": "Seventy-five apple trees were planted by the farmer.",
+    "candidate_b": "The farmer's planting consisted of 75 apple trees."
+  },
+  {
+    "id": "final-quantity-006",
+    "category": "quantity",
+    "anchor": "The subscription costs 24 dollars per month.",
+    "candidate_a": "Each month, the subscription costs 24 dollars.",
+    "candidate_b": "The monthly subscription price is 24 dollars."
+  },
+  {
+    "id": "final-quantity-007",
+    "category": "quantity",
+    "anchor": "The building has nine elevators.",
+    "candidate_a": "Nine elevators are located in the building.",
+    "candidate_b": "The building contains a total of nine elevators."
+  },
+  {
+    "id": "final-quantity-008",
+    "category": "quantity",
+    "anchor": "The laboratory received 320 samples.",
+    "candidate_a": "A total of 320 samples arrived at the laboratory.",
+    "candidate_b": "The laboratory's received sample count was 320."
+  },
+  {
+    "id": "final-range-002",
+    "category": "range",
+    "anchor": "The journey takes between 35 and 50 minutes.",
+    "candidate_a": "Travel time for the journey is between 35 and 50 minutes.",
+    "candidate_b": "The journey's duration ranges from 35 to 50 minutes."
+  },
+  {
+    "id": "final-range-003",
+    "category": "range",
+    "anchor": "The tank holds between 80 and 90 liters.",
+    "candidate_a": "Between 80 and 90 liters are held in the tank.",
+    "candidate_b": "The volume held in the tank ranges from 80 to 90 liters."
+  },
+  {
+    "id": "final-range-004",
+    "category": "range",
+    "anchor": "The survey included between 200 and 250 respondents.",
+    "candidate_a": "Between 200 and 250 people responded to the survey.",
+    "candidate_b": "The survey's respondent count was between 200 and 250."
+  },
+  {
+    "id": "final-range-005",
+    "category": "range",
+    "anchor": "The room temperature stayed between 18 and 22 degrees Celsius.",
+    "candidate_a": "The room remained between 18 and 22 degrees Celsius.",
+    "candidate_b": "The room's temperature remained within the range of 18 to 22 degrees Celsius."
+  },
+  {
+    "id": "final-range-006",
+    "category": "range",
+    "anchor": "The repair costs between 90 and 130 dollars.",
+    "candidate_a": "Between 90 and 130 dollars is the cost of the repair.",
+    "candidate_b": "The repair price ranges from 90 to 130 dollars."
+  },
+  {
+    "id": "final-range-008",
+    "category": "range",
+    "anchor": "The shipment contained between 30 and 40 boxes.",
+    "candidate_a": "There were between 30 and 40 boxes in the shipment.",
+    "candidate_b": "The shipment's box count was between 30 and 40."
+  },
+  {
+    "id": "final-negation-001",
+    "category": "negation",
+    "anchor": "The airline did not cancel the morning flight.",
+    "candidate_a": "The morning flight was not canceled by the airline.",
+    "candidate_b": "No cancellation of the morning flight was made by the airline."
+  },
+  {
+    "id": "final-negation-002",
+    "category": "negation",
+    "anchor": "The technician has not replaced the battery.",
+    "candidate_a": "The battery has not been replaced by the technician.",
+    "candidate_b": "The technician has yet to replace the battery."
+  },
+  {
+    "id": "final-negation-003",
+    "category": "negation",
+    "anchor": "The restaurant does not serve alcoholic drinks.",
+    "candidate_a": "Alcoholic drinks are not served at the restaurant.",
+    "candidate_b": "The restaurant's beverage service excludes alcoholic drinks."
+  },
+  {
+    "id": "final-negation-004",
+    "category": "negation",
+    "anchor": "The museum did not charge admission on Friday.",
+    "candidate_a": "On Friday, the museum charged no admission fee.",
+    "candidate_b": "No admission fee was charged by the museum on Friday."
+  },
+  {
+    "id": "final-negation-005",
+    "category": "negation",
+    "anchor": "The landlord has not signed the agreement.",
+    "candidate_a": "The agreement has not been signed by the landlord.",
+    "candidate_b": "The landlord has yet to sign the agreement."
+  },
+  {
+    "id": "final-negation-006",
+    "category": "negation",
+    "anchor": "The shipment did not contain glass bottles.",
+    "candidate_a": "There were no glass bottles in the shipment.",
+    "candidate_b": "Glass bottles were absent from the shipment."
+  },
+  {
+    "id": "final-negation-007",
+    "category": "negation",
+    "anchor": "The software update did not fix the login problem.",
+    "candidate_a": "The login problem was not fixed by the software update.",
+    "candidate_b": "The software update failed to resolve the login problem."
+  },
+  {
+    "id": "final-negation-008",
+    "category": "negation",
+    "anchor": "The committee did not discuss the budget on Monday.",
+    "candidate_a": "On Monday, the committee held no discussion of the budget.",
+    "candidate_b": "The budget was not discussed by the committee on Monday."
+  },
+  {
+    "id": "final-temporal-001",
+    "category": "temporal",
+    "anchor": "The mechanic drained the oil before replacing the filter.",
+    "candidate_a": "Before replacing the filter, the mechanic drained the oil.",
+    "candidate_b": "The mechanic's oil drainage preceded the filter replacement."
+  },
+  {
+    "id": "final-temporal-003",
+    "category": "temporal",
+    "anchor": "The company launched the website before publishing the advertisement.",
+    "candidate_a": "Before publishing the advertisement, the company launched the website.",
+    "candidate_b": "The company's website launch preceded its publication of the advertisement."
+  },
+  {
+    "id": "final-temporal-004",
+    "category": "temporal",
+    "anchor": "The chef washed the vegetables before chopping them.",
+    "candidate_a": "Before chopping the vegetables, the chef washed them.",
+    "candidate_b": "The chef's washing of the vegetables preceded their chopping."
+  },
+  {
+    "id": "final-temporal-005",
+    "category": "temporal",
+    "anchor": "The bus arrived after the train departed.",
+    "candidate_a": "After the train departed, the bus arrived.",
+    "candidate_b": "The train's departure preceded the bus's arrival."
+  },
+  {
+    "id": "final-temporal-006",
+    "category": "temporal",
+    "anchor": "The student submitted the application before paying the fee.",
+    "candidate_a": "Before paying the fee, the student submitted the application.",
+    "candidate_b": "The student's application submission preceded payment of the fee."
+  },
+  {
+    "id": "final-temporal-007",
+    "category": "temporal",
+    "anchor": "The gardener watered the plants after removing the weeds.",
+    "candidate_a": "After removing the weeds, the gardener watered the plants.",
+    "candidate_b": "The gardener's weed removal preceded the watering of the plants."
+  },
+  {
+    "id": "final-temporal-008",
+    "category": "temporal",
+    "anchor": "The director reviewed the footage before editing the film.",
+    "candidate_a": "Before editing the film, the director reviewed the footage.",
+    "candidate_b": "The director's review of the footage preceded the film editing."
+  },
+  {
+    "id": "final-entity-001",
+    "category": "entity",
+    "anchor": "Maya sold a bicycle to Daniel.",
+    "candidate_a": "Daniel bought a bicycle from Maya.",
+    "candidate_b": "A bicycle was sold by Maya to Daniel."
+  },
+  {
+    "id": "final-entity-002",
+    "category": "entity",
+    "anchor": "The publisher sent three books to the school.",
+    "candidate_a": "The school received three books from the publisher.",
+    "candidate_b": "Three books were sent to the school by the publisher."
+  },
+  {
+    "id": "final-entity-003",
+    "category": "entity",
+    "anchor": "Olivia lent her camera to Ethan.",
+    "candidate_a": "Ethan borrowed Olivia's camera from her.",
+    "candidate_b": "Olivia's camera was lent to Ethan by Olivia."
+  },
+  {
+    "id": "final-entity-004",
+    "category": "entity",
+    "anchor": "The bank transferred 500 dollars to the supplier.",
+    "candidate_a": "The supplier received a 500-dollar transfer from the bank.",
+    "candidate_b": "A transfer of 500 dollars was made by the bank to the supplier."
+  },
+  {
+    "id": "final-entity-005",
+    "category": "entity",
+    "anchor": "The architect gave the drawings to the contractor.",
+    "candidate_a": "The contractor received the drawings from the architect.",
+    "candidate_b": "The drawings were given to the contractor by the architect."
+  },
+  {
+    "id": "final-entity-006",
+    "category": "entity",
+    "anchor": "Sophia taught Lucas how to operate the printer.",
+    "candidate_a": "Lucas was taught by Sophia how to operate the printer.",
+    "candidate_b": "Instruction on operating the printer was provided to Lucas by Sophia."
+  },
+  {
+    "id": "final-entity-007",
+    "category": "entity",
+    "anchor": "The clinic referred the patient to the specialist.",
+    "candidate_a": "The patient was referred by the clinic to the specialist.",
+    "candidate_b": "A referral of the patient to the specialist was made by the clinic."
+  },
+  {
+    "id": "final-entity-008",
+    "category": "entity",
+    "anchor": "The photographer returned the keys to the hotel manager.",
+    "candidate_a": "The hotel manager received the returned keys from the photographer.",
+    "candidate_b": "The keys were returned to the hotel manager by the photographer."
+  },
+  {
+    "id": "final-causal-001",
+    "category": "causal",
+    "anchor": "The match was postponed because the field flooded.",
+    "candidate_a": "Because the field flooded, the match was postponed.",
+    "candidate_b": "Flooding of the field caused the postponement of the match."
+  },
+  {
+    "id": "final-causal-002",
+    "category": "causal",
+    "anchor": "The machine stopped because its motor overheated.",
+    "candidate_a": "Because its motor overheated, the machine stopped.",
+    "candidate_b": "Overheating of the motor caused the machine to stop."
+  },
+  {
+    "id": "final-causal-003",
+    "category": "causal",
+    "anchor": "The road was closed because a tree fell across it.",
+    "candidate_a": "Because a tree fell across the road, it was closed.",
+    "candidate_b": "A fallen tree across the road caused its closure."
+  },
+  {
+    "id": "final-causal-004",
+    "category": "causal",
+    "anchor": "The flight was delayed because visibility was poor.",
+    "candidate_a": "Because visibility was poor, the flight was delayed.",
+    "candidate_b": "Poor visibility caused the delay of the flight."
+  },
+  {
+    "id": "final-causal-005",
+    "category": "causal",
+    "anchor": "The computer shut down because the battery ran out.",
+    "candidate_a": "Because the battery ran out, the computer shut down.",
+    "candidate_b": "Battery depletion caused the computer's shutdown."
+  },
+  {
+    "id": "final-causal-006",
+    "category": "causal",
+    "anchor": "The festival was canceled because of strong winds.",
+    "candidate_a": "Because of strong winds, the festival was canceled.",
+    "candidate_b": "Strong winds caused the cancellation of the festival."
+  },
+  {
+    "id": "final-causal-007",
+    "category": "causal",
+    "anchor": "The pipes burst because the water froze.",
+    "candidate_a": "Because the water froze, the pipes burst.",
+    "candidate_b": "The freezing of the water caused the pipes to burst."
+  },
+  {
+    "id": "final-causal-008",
+    "category": "causal",
+    "anchor": "The alarm sounded because smoke entered the detector.",
+    "candidate_a": "Because smoke entered the detector, the alarm sounded.",
+    "candidate_b": "Smoke entering the detector caused the alarm to sound."
+  },
+  {
+    "id": "final-conditional-001",
+    "category": "conditional",
+    "anchor": "Visitors may enter only if they have a valid ticket.",
+    "candidate_a": "Only visitors with valid tickets may enter.",
+    "candidate_b": "A valid ticket is required for visitor entry."
+  },
+  {
+    "id": "final-conditional-002",
+    "category": "conditional",
+    "anchor": "The refund is available only if the receipt is provided.",
+    "candidate_a": "Only customers who provide the receipt can obtain the refund.",
+    "candidate_b": "Providing the receipt is a requirement for receiving the refund."
+  },
+  {
+    "id": "final-conditional-003",
+    "category": "conditional",
+    "anchor": "If the temperature falls below zero, the heater activates.",
+    "candidate_a": "When the temperature falls below zero, the heater activates.",
+    "candidate_b": "A temperature drop below zero triggers heater activation."
+  },
+  {
+    "id": "final-conditional-004",
+    "category": "conditional",
+    "anchor": "Employees may access the server only with authorization.",
+    "candidate_a": "Only authorized employees may access the server.",
+    "candidate_b": "Authorization is required for employee access to the server."
+  },
+  {
+    "id": "final-conditional-005",
+    "category": "conditional",
+    "anchor": "If the sensor detects movement, the light turns on.",
+    "candidate_a": "When movement is detected by the sensor, the light turns on.",
+    "candidate_b": "Movement detection by the sensor triggers the light."
+  },
+  {
+    "id": "final-conditional-007",
+    "category": "conditional",
+    "anchor": "If the river rises above the barrier, the warning sounds.",
+    "candidate_a": "When the river rises above the barrier, the warning sounds.",
+    "candidate_b": "A rise of the river above the barrier triggers the warning."
+  },
+  {
+    "id": "final-conditional-008",
+    "category": "conditional",
+    "anchor": "Students may borrow equipment only with written permission.",
+    "candidate_a": "Only students with written permission may borrow equipment.",
+    "candidate_b": "Written permission is required for students to borrow equipment."
+  },
+  {
+    "id": "final-uncertainty-001",
+    "category": "uncertainty",
+    "anchor": "Researchers estimate that the repair may take three weeks.",
+    "candidate_a": "According to researchers, the repair may take three weeks.",
+    "candidate_b": "The researchers' estimate is that the repair could take three weeks."
+  },
+  {
+    "id": "final-uncertainty-002",
+    "category": "uncertainty",
+    "anchor": "The forecast suggests that snow may fall overnight.",
+    "candidate_a": "According to the forecast, snow may fall overnight.",
+    "candidate_b": "The forecast indicates a possibility of overnight snowfall."
+  },
+  {
+    "id": "final-uncertainty-003",
+    "category": "uncertainty",
+    "anchor": "The engineer suspects that moisture damaged the circuit.",
+    "candidate_a": "According to the engineer's suspicion, moisture damaged the circuit.",
+    "candidate_b": "The engineer suspects moisture was responsible for the circuit damage."
+  },
+  {
+    "id": "final-uncertainty-004",
+    "category": "uncertainty",
+    "anchor": "The organizers expect approximately 450 visitors.",
+    "candidate_a": "According to the organizers, about 450 visitors are expected.",
+    "candidate_b": "The organizers' expected visitor count is approximately 450."
+  },
+  {
+    "id": "final-uncertainty-005",
+    "category": "uncertainty",
+    "anchor": "The doctor believes the symptoms may be temporary.",
+    "candidate_a": "According to the doctor, the symptoms may be temporary.",
+    "candidate_b": "The doctor believes that the symptoms could be temporary."
+  },
+  {
+    "id": "final-uncertainty-006",
+    "category": "uncertainty",
+    "anchor": "Analysts predict that sales may increase next quarter.",
+    "candidate_a": "According to analysts, sales may increase next quarter.",
+    "candidate_b": "The analysts' prediction is that sales could rise next quarter."
+  },
+  {
+    "id": "final-uncertainty-007",
+    "category": "uncertainty",
+    "anchor": "The guide estimates that the hike takes about four hours.",
+    "candidate_a": "According to the guide, the hike takes approximately four hours.",
+    "candidate_b": "The guide's estimated hiking duration is about four hours."
+  },
+  {
+    "id": "final-uncertainty-008",
+    "category": "uncertainty",
+    "anchor": "The investigator suspects that the lock was damaged deliberately.",
+    "candidate_a": "According to the investigator's suspicion, the lock was deliberately damaged.",
+    "candidate_b": "The investigator suspects deliberate damage to the lock."
+  },
+  {
+    "id": "final-paragraph-001",
+    "category": "paragraph",
+    "anchor": "The bookstore opened a second branch in April. It hired six employees for the branch.",
+    "candidate_a": "In April, the bookstore opened another branch and hired six employees for it.",
+    "candidate_b": "The bookstore's second branch opened in April. Six employees were hired by the bookstore for that branch."
+  },
+  {
+    "id": "final-paragraph-002",
+    "category": "paragraph",
+    "anchor": "The train left Boston at noon. It reached Hartford at 3 PM.",
+    "candidate_a": "At noon, the train departed Boston and arrived in Hartford at 3 PM.",
+    "candidate_b": "The train's departure from Boston was at noon, and its arrival in Hartford was at 3 PM."
+  },
+  {
+    "id": "final-paragraph-003",
+    "category": "paragraph",
+    "anchor": "The museum purchased a painting in June. It displayed the painting in August.",
+    "candidate_a": "In June, the museum bought a painting and displayed it in August.",
+    "candidate_b": "The museum's purchase of the painting occurred in June, followed by its display in August."
+  },
+  {
+    "id": "final-paragraph-004",
+    "category": "paragraph",
+    "anchor": "The farm harvested 90 pumpkins. It donated 20 of them to a food bank.",
+    "candidate_a": "After harvesting 90 pumpkins, the farm donated 20 of those pumpkins to a food bank.",
+    "candidate_b": "The farm's harvest consisted of 90 pumpkins, 20 of which were donated by the farm to a food bank."
+  },
+  {
+    "id": "final-paragraph-005",
+    "category": "paragraph",
+    "anchor": "The university renovated two classrooms in July. Both classrooms received new projectors.",
+    "candidate_a": "In July, the university renovated two classrooms. Each received a new projector.",
+    "candidate_b": "Two classrooms underwent renovation by the university in July, and both received new projectors."
+  },
+  {
+    "id": "final-paragraph-006",
+    "category": "paragraph",
+    "anchor": "The company opened a warehouse in Nevada. The warehouse contains 12 loading docks.",
+    "candidate_a": "In Nevada, the company opened a warehouse with 12 loading docks.",
+    "candidate_b": "The company's newly opened warehouse is located in Nevada and contains 12 loading docks."
+  },
+  {
+    "id": "final-paragraph-007",
+    "category": "paragraph",
+    "anchor": "The library received 300 books in September. It distributed 80 of them to local schools.",
+    "candidate_a": "In September, the library received 300 books and distributed 80 of those books to local schools.",
+    "candidate_b": "The library's September book delivery totaled 300 books. Of these, 80 were distributed by the library to local schools."
+  },
+  {
+    "id": "final-paragraph-008",
+    "category": "paragraph",
+    "anchor": "The theater installed a new sound system in March. The first performance using it took place in April.",
+    "candidate_a": "In March, the theater installed a new sound system, which was first used in a performance in April.",
+    "candidate_b": "The theater's new sound system was installed in March. Its first use in a performance occurred in April."
+  }
+]
