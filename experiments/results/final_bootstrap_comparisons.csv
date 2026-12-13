@@ -1,0 +1,13 @@
+attacker,metric,first,second,difference_pp,ci_lower,ci_upper,excludes_zero
+similarity,absolute_advantage,direct,assisted,-23.68,-32.89,-14.47,True
+shared,semantic_preservation,direct,assisted,0.0,-4.61,4.61,False
+similarity,absolute_advantage,direct,strict,-15.13,-24.34,-5.92,True
+shared,semantic_preservation,direct,strict,0.66,-4.61,5.94,False
+similarity,absolute_advantage,assisted,strict,8.55,2.63,14.47,True
+shared,semantic_preservation,assisted,strict,0.66,-3.29,5.26,False
+model,absolute_advantage,direct,assisted,-9.87,-15.79,-3.95,True
+model,absolute_advantage,direct,strict,-6.58,-13.16,0.66,False
+model,absolute_advantage,assisted,strict,3.29,-1.97,8.55,False
+likelihood,absolute_advantage,direct,assisted,-36.18,-44.08,-28.29,True
+likelihood,absolute_advantage,direct,strict,-27.63,-36.18,-18.42,True
+likelihood,absolute_advantage,assisted,strict,8.55,3.95,13.82,True

@@ -1,0 +1,5 @@
+configuration,pairs,trials,semantic_preservation,ci_lower,ci_upper
+no_wash,76,152,100,100.0,100.0
+direct,76,152,95.39,92.11,98.03
+assisted,76,152,95.39,92.11,98.68
+strict,76,152,94.74,90.79,98.03

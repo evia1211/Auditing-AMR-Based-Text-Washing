@@ -1,0 +1,13 @@
+attacker,configuration,pairs,trials,accuracy_percent,ci_lower,ci_upper,absolute_advantage_pp
+similarity,no_wash,76,152,100,100.0,100.0,50
+similarity,direct,76,152,40.79,33.55,48.03,9.21
+similarity,assisted,76,152,82.89,77.63,88.16,32.89
+similarity,strict,76,152,74.34,67.76,80.92,24.34
+model,no_wash,76,152,90.79,86.18,94.74,40.79
+model,direct,76,152,53.95,49.34,58.55,3.95
+model,assisted,76,152,63.82,57.89,69.74,13.82
+model,strict,76,152,60.53,55.26,66.45,10.53
+likelihood,no_wash,76,152,94.08,90.13,97.37,44.08
+likelihood,direct,76,152,58.55,51.97,65.13,8.55
+likelihood,assisted,76,152,94.74,90.79,98.03,44.74
+likelihood,strict,76,152,86.18,80.26,91.45,36.18
